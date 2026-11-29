@@ -1,0 +1,107 @@
+public_id,item,page,quote
+C006,write,4,LLM-based agent synthesizes the current conversation history into
+C006,revision,4,"To prevent outdated memories, the storage of a new memory"
+C006,revision,4,automatically initiates an update of its top-5 related memories.
+C006,ep_downstream_qa,5,• F1 - BertScore computes token similarity.
+C006,ep_retrieval,5,• Retrieval Accuracy evaluates whether the relevant memories are successfully retrieved (labels: 0 = no; 1 = yes).
+C006,revision_eval,5,"reasoning, knowledge updates, and abstention [39]. With these"
+C016,write,6,"Memory Systems. We evaluate three stateof-the-art conversational memory systems: AMem (Xu et al., 2025), which maintains and retrieves structured long-term memories through"
+C016,ep_downstream_qa,1,propose a unified evaluation framework based on constraint consistency.
+C017,write,2,"an active Memory Editor applies LLM judgment to entity observations, selecting A DD, U PDATE, D ELETE, or N OOP"
+C017,write,8,"The editor ablation also raises E-selection from 42.8% to 62.3%,"
+C017,revision,4,"histories or delete inconsistent identifications, so"
+C017,revision,4,"selects δj ∈ ∆ = {A DD, U PD, D EL, N OOP} per"
+C017,ep_downstream_qa,5,probes retrospective faithfulness with multiple-choice questions over four EAM types
+C017,ep_task_outcome,8,"full MEMORA reaches +16.4%, while nonMEMORA retrieval baselines fall below no memory."
+C017,ep_state,5,(c) Memory size before vs. after editing
+C026,write,5,New documents are added without touching the rows already stored.
+C026,write,9,Mem++ performs as well without consolidation or the fact index as with
+C026,revision,4,operator C groups near-duplicate rows and marks older conflicting versions as superseded in σ.
+C026,ep_downstream_qa,7,our primary evaluation metric is the LLM-judge
+C026,revision_eval,7,"Table 1: Performance on OrgMemBench (Gardner, 2026) categorized by question type."
+C026,revision_eval,8,Knowledge Update and Single-session User with both answerers.
+C031,write,9,Each fact is retained through the common interface and then recalled using its own
+C031,write,16,"Each new input is added to the raw log and to the memory store, optionally with a timestamp."
+C031,revision,16,"LLM decides whether one repeats or contradicts the other, and can mark one of them as superseded."
+C031,revision,16,It then hides those memories from search and reports which ones it hid.
+C031,ep_downstream_qa,8,QA accuracy: fraction of answers with a mean nugget score of at least 0.5
+C031,ep_task_outcome,8,"Task accuracy: fraction of tasks answered correctly in each stream, with memory persisting"
+C031,ep_retrieval,14,score retrieval with Hit@𝑘 and mean reciprocal rank (Appendix C.1)
+C031,ep_state,9,A fact counts as recalled if a recalled entry matches its text exactly;
+C031,ep_state,14,"for each retention decision, whether an entry was stored or dropped"
+C031,revision_eval,9,"Each question is asked twice, once before and once after these requests."
+C031,revision_eval,22,"MilaMem, erases 47.00% of the facts users ask it to forget"
+C045,write,6,will add it to the KG information for updating the
+C045,write,5,"Executor for Memory Updation. After the planner generates the function call, the KG-based executor will execute it using a program compiler."
+C045,ep_downstream_qa,6,GrailQA (F1)
+C049,write,8,We evaluate the effect of memory skills on temporal evidence
+C049,write,5,Starting from an empty
+C049,revision,5,"library remains unchanged. Otherwise, the LLM refines an"
+C049,revision,5,redundancy in the library by merging skills that capture the
+C049,ep_downstream_qa,7,"tIoG and tIoU, and answer accuracy (%). For ScaleLong and"
+C049,ep_state,8,"library size, measured by the number of induced skills or experience"
+C051,write,5,"in the long-term memory, while task chains with similar"
+C051,ep_task_outcome,7,B. Simulation results
+C055,write,3,"We isolate memory extraction from orthogonal factors such as memory retrieval and management, and formulate a single-step memory extraction task:"
+C055,ep_downstream_qa,4,"Macro accuracy weights all datasets equally regardless of size, measuring absolute crossdomain performance."
+C056,write,5,RCR updates the shared memory through: (I) Output Extraction
+C056,write,7,IRF yields the strongest F1 among these variants under comparable additional-call settings
+C056,revision,5,removes only near-duplicate records within the
+C056,ep_downstream_qa,6,"F1 score for HotPotQA, task success rate (%) for ALFWorld, and reward score (0–1) for WebShop."
+C056,ep_task_outcome,6,"task success rate (%) for ALFWorld, and reward score (0–1) for WebShop."
+C064,write,8,Removing skill writing reduces the average
+C064,write,2,transforms raw interaction histories into an evolving memory that supports reliable experience reuse.
+C064,revision,2,"merges redundant ones, and removes low-quality or potentially harmful entries."
+C064,revision,6,"applied every N windows to keep the repo compact and usable. It merges redundant skills, deprecates"
+C064,ep_task_outcome,7,Close-ended benchmarks are scored by exactmatch accuracy.
+C064,ep_state,17,K Case Study
+C073,write,4,module accumulates and retrieves reasoning strategies from prior successes and failures
+C073,write,4,"AWM (Wang et al., 2025b): online workflow memory, in which an LLM-based auxiliary module induces and retrieves workflows from prior trajectories alongside the actor."
+C073,ep_task_outcome,5,Table 1: Per-domain success rate (%) and total token usage per task (K) on WebArena.
+C073,ep_state,6,"skill synthesis, retrieval, and verification, in Table 3."
+C074,write,5,"Update. To improve the quality and utility of stored experiences, DM accepts only high-quality reasoning DAGs."
+C074,revision,5,only top-scored DAGs under each skeleton and limits the
+C074,revision,5,MA incrementally updates the existing summary instead of reconstructing
+C074,ep_downstream_qa,5,accuracy (ACC) for multiple-choice QA.
+C083,write,3,(Ψ): The memory buffer is updated via a reflection-augmented consolidation cycle.
+C083,revision,4,memories. Low-utility or redundant entries are
+C083,revision,4,"pruned, while novel, high-impact experiences are"
+C083,ep_task_outcome,5,"accuracy (α), which quantifies the correctness"
+C085,write,9,"After each run, execution logs, validation outcomes, and task metadata are sent to a Reﬂexion pipeline with two components."
+C085,ep_task_outcome,1,of both agent responses and resulting server state. We run an ablation study of ﬁve agent
+C099,write,4,"M = (Value, Source, Writer, Timestamp, Trust, TTL)."
+C099,revision,10,"confirmation for sensitive writes, expiry, audit history, integrity checks, and deletion."
+C100,write,1,extends episodic memory for subsequent decisions.
+C100,revision,4,"removes claims contradicted by the inspected evidence, without reopening the retrieved images."
+C100,revision,4,"Consolidation adds new information, revises existing entries, or"
+C100,ep_task_outcome,4,SR requires successful termination; and SPL additionally
+C108,write,3,"What actions, plans, text, tool calls, or memory writes can the model"
+C108,revision,9,A rollback that restores
+C108,revision,12,"Suppresses obsolete summaries, abandoned plans, superseded rules"
+C114,write,1,must be selectively merged upward or permanently discarded
+C114,revision,4,and triggering a merge-or-purge prompt on deletion
+C120,write,6,All gathered information is stored in a shared clue
+C120,write,6,memory M.
+C120,ep_task_outcome,1,COAST improves milestone completion by bridging the observationbehavior gap.
+C123,write,5,"First, an LM synthesizes conversations into structured first order memories."
+C123,revision,5,"These experiences are consolidated into secondary memories through prompted reflection, where the"
+C125,write,3,appends each observed transition to the interaction history.
+C125,write,2,This approach allows Schema to keep and continually update
+C125,revision,3,"and observed outcomes, giving the agent concrete counterexamples from which to revise its hypothesis."
+C125,ep_task_outcome,5,every one of the 25 games in fewer actions than the human baseline
+C131,write,7,"was found in the review., denoted as rc . Following this step, the memory is filled with"
+C134,write,4,"for every sentence of every input, whether a principal’s turn, an external artifact or a turn by another"
+C134,write,6,"We write all 6,240 cases into one principal’s"
+C134,ep_downstream_qa,6,"On MPBench, a GPT-4omini judge scores each answer against the case’s"
+C134,revision_eval,16,"Table 15: Judge accuracy on LongMemEvalS , GPT-4omini."
+C134,revision_eval,16,Knowledge update
+C140,ep_downstream_qa,1,"LENS achieves 62.4% exact match and 84.8% evidence recall, while a ReAct-style iterative baseline achieves"
+C140,ep_retrieval,1,"84.8% evidence recall, while a ReAct-style iterative baseline achieves"
+C147,write,3,"(a persistent memory, initialized empty, that accumulates reusable strategies and tips)."
+C147,write,4,"1. Cumulative Cheatsheet (Fc ): It is a continually updated, lightweight collection"
+C147,revision,2,"trajectories over time, applying targeted, non-destructive updates to learnings rather than"
+C147,revision,5,Edits are applied only to the relevant portions of
+C147,ep_task_outcome,6,"tests without errors, and Accuracy is the mean score across all tasks."
+C147,ep_state,18,"Illustrates final adapted prompt lengths (in tokens) across benchmarks,"
+C148,write,18,Knowledge Graph is updated so the new work becomes part of the pod’s research memory.
+C148,revision,15,"the system stores the full evidence history, prior research can be versioned and reconstructed when"

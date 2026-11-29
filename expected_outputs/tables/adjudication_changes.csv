@@ -1,0 +1,12 @@
+public_id,item,from,to
+C080,revision_eval_levels,state,
+C008,ep_state,case_study_only,systematic_content
+C049,ep_state,case_study_only,systematic_content
+C040,revision_eval_levels,behavior|state,behavior
+C032,revision_eval_levels,behavior|retrieval,behavior
+C125,ep_state,systematic_content,case_study_only
+C125,ep_downstream_qa,no,yes
+C126,ep_downstream_qa,yes,no
+C039,ep_retrieval,yes,no
+C132,revision_status,implemented,described
+C032,ep_retrieval,yes,no

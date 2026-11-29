@@ -1,0 +1,9 @@
+{
+ "seed": 20261121,
+ "sampled_reports": 29,
+ "primary_route": "cx/gpt-6.1-terra",
+ "primary_prompt_sha256": "679715419ea109fd1ba8b7a380a8a59defc0aa596734e6c7fb010dfd34d5b698",
+ "check_route": "cx/gpt-6-luna",
+ "check_prompt_sha256": "32866108aaa3c235a36e5a32b8fda7b051c6cd18b37c7443ed5c0021a529188e",
+ "retried_reports_with_provider_default_effort": 3
+}

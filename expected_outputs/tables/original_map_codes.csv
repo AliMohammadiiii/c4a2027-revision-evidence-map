@@ -1,0 +1,21 @@
+rq,code,field,value,all,scope_subset,method_subset,evaluated_label,field_uncoded
+RQ1,Admission or writing,operations,add,112,111,108,5,16
+RQ1,Update or supersession,operations,update_supersede,76,75,75,7,16
+RQ1,Deletion or forgetting,operations,delete_forget,32,32,31,4,16
+RQ1,Rollback,operations,rollback,6,6,6,0,16
+RQ1,Graph representation,representations,graph,42,41,41,0,7
+RQ1,Vector index,representations,vector_index,41,40,41,0,7
+RQ2,Downstream question answering,evaluation_modes,downstream_qa,75,73,74,65,12
+RQ2,Memory-state inspection,evaluation_modes,memory_state_inspection,35,35,34,34,12
+RQ2,Future or latent probes,evaluation_modes,future_latent_probes,28,28,27,23,12
+RQ3,User scope,scope,user,38,37,37,2,48
+RQ3,Role scope,scope,role,19,19,19,0,48
+RQ4,Validity intervals,temporal,validity_intervals,1,1,1,0,44
+RQ4,Versioning,temporal,versioning,15,15,13,0,44
+RQ5,Clarification before writing,clarification,before_write_clarification,0,0,0,0,106
+RQ5,Abstention on conflicting writes,clarification,conflicting_write_abstention,0,0,0,0,106
+RQ6,Admission policy,governance,admission_policy,34,34,33,0,41
+RQ6,Access control,governance,access_control,17,17,16,0,41
+RQ6,Provenance,governance,provenance,45,45,43,0,41
+RQ7,Random seeds documented,random_seeds,*,29,29,29,9,113
+RQ7,Statistical tests documented,statistical_tests,*,35,34,34,30,107

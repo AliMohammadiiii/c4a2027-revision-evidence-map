@@ -1,0 +1,63 @@
+{
+ "advances_in_historical_arm": 1,
+ "advances_outside_cohort": 12392,
+ "advances_selected_new": 90,
+ "assessed_reports": 150,
+ "exclude": 5,
+ "exclusion_codes": {
+  "FT03_NO_ELIGIBLE_LLM_AGENT": 2,
+  "FT05_NO_MEMORY_CHANGE_GOVERNANCE_OR_EVALUATION_FOCUS": 1,
+  "FT06_NO_PRIMARY_METHOD_SYSTEM_BENCHMARK_OR_EVALUATION": 1,
+  "FT09_HARDWARE_BIOLOGICAL_OR_COMPUTATIONAL_MEMORY": 1
+ },
+ "historical_reused": 60,
+ "include": 142,
+ "outside_cohort_archival_states": {
+  "DOI_CHECK_REQUIRED": 8,
+  "EXACT_PDF_SCREENING_REFERENCE": 33,
+  "MODEL_ASSESSED_OWNER_VERIFICATION_PENDING": 183,
+  "NO_CONFIRMED_OA_PDF_URL": 3944,
+  "OA_PDF_UNAVAILABLE": 331,
+  "PDF_IDENTITY_CHECK_REQUIRED": 71,
+  "PDF_READY_FOR_FULL_TEXT": 1900,
+  "PDF_UNAVAILABLE": 8,
+  "PDF_VERSION_CHECK_REQUIRED": 17,
+  "PENDING_RETRIEVAL": 5881,
+  "ReadTimeout": 1,
+  "TITLE_CHECK_REQUIRED": 15
+ },
+ "records_advanced": 12483,
+ "records_excluded_at_title_abstract": 17824,
+ "records_screened": 30307,
+ "source": "frozen map flow record and the title/abstract screening progress record",
+ "strata": {
+  "owner_reuse": 60,
+  "ta_priority": 60,
+  "unclear_no_abstract": 6,
+  "unclear_rank_band_1": 8,
+  "unclear_rank_band_2": 8,
+  "unclear_rank_band_3": 8
+ },
+ "strata_by_decision": {
+  "owner_reuse|include": 60,
+  "ta_priority|include": 60,
+  "unclear_no_abstract|exclude": 4,
+  "unclear_no_abstract|include": 2,
+  "unclear_rank_band_1|include": 8,
+  "unclear_rank_band_2|include": 6,
+  "unclear_rank_band_2|uncertain": 2,
+  "unclear_rank_band_3|exclude": 1,
+  "unclear_rank_band_3|include": 6,
+  "unclear_rank_band_3|uncertain": 1
+ },
+ "title_abstract_decision_origin": {
+  "deterministic_abstract_rule": 2132,
+  "gpt-6.1-terra": 28175
+ },
+ "title_abstract_decisions": {
+  "exclude": 17824,
+  "include": 3489,
+  "uncertain": 8994
+ },
+ "uncertain": 3
+}

@@ -1,0 +1,5 @@
+public_id,citation,what,pages
+C002,\cite{liu2026mememo},Benchmark of emotional memory: whether each system correctly updates stored emotional information; update-decision accuracy and erroneous updates scored over updated memory units,"7, 9"
+C036,\cite{zhang2026deltamem},"Memory-updating stage of HaluMem: updated memories classified as correct, hallucinated or omitted against gold",7
+C122,\cite{lv2026allmem},"Human audit of 70 supersession edits made by the system: old state archived, current state kept (precision only)",20--21
+C124,\cite{lilja2026scene},New observations contradict stored scene-map entries; labels and positions of edited or removed entries are scored,7

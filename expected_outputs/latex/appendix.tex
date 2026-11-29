@@ -1,0 +1,531 @@
+\section{Selection flow and strata}\label{app:flow}
+
+The refreshed ledger held 30,307 title-and-abstract records: 17,824 were excluded and 12,483 advanced (3,489 include, 8,994 unclear). Of the advanced records, 90 entered the cohort through the refreshed strata, 1 was already in the historical stratum, and 12,392 were not assessed. Their archival states were: pending retrieval 5,881; no confirmed oa pdf url 3,944; pdf ready for full text 1,900; oa pdf unavailable 331; model assessed owner verification pending 183; pdf identity check required 71; exact pdf screening reference 33; pdf version check required 17; title check required 15; doi check required 8; pdf unavailable 8; readtimeout 1. Full-text exclusions: two without an eligible LLM agent or assistant, one hardware/KV-cache memory, one without a primary contribution, one without a memory-change, governance or evaluation focus. Three reports stayed unresolved and contribute no codes: a speech-interaction framework that keeps history (memory-object boundary), a multi-pass note-taking method (retained-object boundary) and a dialogue information-gain metric (agent boundary).
+
+\begin{table}[h]\centering\footnotesize\caption{Dispositions by selection stratum.}\label{tab:strata_disp}\begin{tabular}{@{}lrrrr@{}}\toprule Stratum & $n$ & Incl. & Excl. & Unres. \\\midrule
+
+Historical author inclusions & 60 & 60 & 0 & 0 \\
+
+Ranked title/abstract inclusions & 60 & 60 & 0 & 0 \\
+
+Unclear, sampled (with abstract) & 24 & 20 & 1 & 3 \\
+
+Unclear, sampled (no abstract) & 6 & 2 & 4 & 0 \\
+
+\bottomrule\end{tabular}\end{table}
+
+\section{Results by stratum}\label{app:strata}
+
+\begin{table}[h]\centering\footnotesize\caption{Ladder level, downstream QA and systematic state inspection by selection stratum (included reports).}\label{tab:strata}\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule Stratum & $n$ & L0 & L1 & L2 & L3 & L4 & L5 & QA & State \\\midrule
+
+historical & 60 & 24 & 9 & 18 & 6 & 1 & 2 & 18 & 10 \\
+
+prioritized & 60 & 11 & 5 & 24 & 15 & 3 & 2 & 46 & 13 \\
+
+unclear sample & 22 & 13 & 1 & 6 & 2 & 0 & 0 & 8 & 3 \\
+
+\bottomrule\end{tabular}\end{table}
+
+\section{Known-item check}\label{app:known}
+
+We compared the ledger and the cohort with closely related works identified independently during the literature check. This checks search sensitivity and shows which prominent works the bounded selection left out; it is not a recall estimate.
+
+\begin{table}[h]\centering\scriptsize\caption{Known-item check.}\label{tab:known}\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xccc@{}}\toprule Work & Ledger & Title/abstract & Cohort \\\midrule
+
+LongMemEval (Wu et al.) & yes & include & yes \\
+
+MemFail (Garg et al.) & yes & include & yes \\
+
+Mem0 (Chhikara et al.) & yes & include & yes \\
+
+A-MEM (Xu et al.) & yes & include & yes \\
+
+LoCoMo-Plus & yes & include & yes \\
+
+HaluMem (Chen et al.) & yes & include & no \\
+
+MemoryAgentBench (Hu et al.) & yes & include & no \\
+
+MemOps (Hao et al.) & yes & include & no \\
+
+Can Agent Memory Systems Track Evolving State? (Fan et al.) & yes & include & no \\
+
+Beyond Downstream QA (Toma et al.) & yes & include & no \\
+
+EvalMem & yes & include & no \\
+
+Zep (Rasmussen et al.) & yes & include & no \\
+
+When Retrieval Is Not Enough: Obsolete Facts in Agent Memory & yes & include & no \\
+
+MemoryBank (Zhong et al.) & yes & include & no \\
+
+TARL (Xiao et al.) & no & -- & no \\
+
+MemConflict (Tao et al.) & yes & include & yes \\
+
+MemTrace: Probing What Final Accuracy Misses (Long et al.) & yes & include & no \\
+
+\bottomrule\end{tabularx}\end{table}
+
+\section{Verification codebook (summary)}\label{app:codebook}
+
+The verification coder received only the codebook and the page-marked text of one report at a time and returned one record per report. Every positive judgment required a verbatim quotation of at most 25 words with its physical page, checked by script against two independent PDF text layers. The unit is the report's own contribution (its system, benchmark or empirical study), not related work.
+
+\textbf{Writing} (absent / described / implemented / evaluated in isolation): information from interactions, observations or tool outputs is written to a store reused later.
+\textbf{Revision} (absent / described / implemented / benchmark target): an operation changes, overwrites, invalidates, merges or removes an \emph{already stored} item. Appending while the old item stays active, retrieval-score decay and prompt truncation are not revision. Types: update/overwrite, supersede/invalidate (old item kept but marked), delete for correction, eviction/pruning/decay, merge/consolidate, rollback. Triggers: new or conflicting information, user or policy request, maintenance.
+\textbf{Endpoints}: downstream answers (questions whose answer depends on earlier information); task outcome (agent success or actions); retrieval (retrieved memory items scored against reference evidence); stored state: none, size/cost only, case study only, or systematic (stored contents, statuses or links measured across test cases). A model-generated answer about memory, a gold state never compared with the store, or a worked example is not state inspection.
+\textbf{Revision-specific evaluation}: test cases contain an information change (update, contradiction, retraction, deletion request, changed preference), and the post-change outcome is reported separately or the whole test set consists of change cases. Levels: behavior (answers or actions after the change), retrieval (which version is retrieved), stored state (the stored record after the change is examined). Evaluation on data that contain change cases but report only an aggregate is recorded separately.
+\textbf{Ladder}: L0 no revision; L1 revision described only; L2 revision run (or targeted by a benchmark) but not evaluated as such; L3 behavior-level; L4 retrieval-level; L5 stored-state-level revision evaluation (highest level reached).
+
+
+\section{Adjudication}\label{app:adjudication}
+
+\begin{table}[h]\centering\footnotesize\caption{Adjudicated disagreements between the original extraction and the verification pass, by item.}\label{tab:adj}\begin{tabular}{@{}p{4.2cm}rrr@{}}\toprule Item & Cases & Upheld & Changed \\\midrule
+
+disagreement with independent human reviewer & 11 & 3 & 8 \\
+
+original update+state co-occurrence & 20 & 20 & 0 \\
+
+revision present disagreement (original positive) & 10 & 10 & 0 \\
+
+state-level revision evaluation (headline) & 6 & 5 & 1 \\
+
+systematic state inspection disagreement & 32 & 30 & 2 \\
+
+\bottomrule\end{tabular}\end{table}
+
+Adjudication covered (i) every report the verification coder placed at the stored-state level, (ii) every report carrying both the original update and state-inspection codes, (iii) every disagreement with the original extraction on systematic state inspection and (iv) every report the original extraction coded with a revision operation that the verification coder did not. Each case was decided by an AI model (the lead model of this study) against both coders' quotations and the verification note, and against the source pages where the note left the decision open; each decision, its basis and its evidence are recorded in the package. In this first round three values changed: one stored-state positive was overturned because the inspected edits were refinements of procedural templates rather than information changes, and two reports were upgraded to systematic state inspection after reading appendix studies that measure stored entries across cases. Disagreements on downstream question answering were not adjudicated case by case: 15 of the 17 reports coded positive only by the original extraction score questions answered from external documents or knowledge graphs, which the verification codebook records as task outcomes; the combined count of answers or task outcomes is therefore insensitive to this definitional difference.
+
+
+After the independent human review, the 11 judgments on which the reviewer and the verification codes disagreed were reconciled against the source: the reviewer's code was adopted in 8 (one stored-state report re-coded as behavior-level because its state verification is claimed but not measured; one retrieval-level report re-coded as behavior-level because its retrieval measure is computed from answer citations; and six endpoint or status codes) and the verification code was kept in 3. Agreement statistics in Table~\ref{tab:reliability} use the codes before this reconciliation.
+
+\section{Agreement statistics}\label{app:agree}
+
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{2.5pt}\caption{Agreement statistics with positives per coding (first/second), raw agreement and Cohen's $\kappa$ with percentile bootstrap 95\% intervals (2,000 resamples, seed 20261128).}\label{tab:agree_full}\begin{tabular}{@{}llrrrl@{}}\toprule Comparison & Item & $n$ & Pos. & Agree & $\kappa$ [95\% CI] \\\midrule
+
+(1) & operations.add & 29 & 25/17 & 0.72 & 0.37 [0.08, 0.65] \\
+
+(1) & operations.update\_supersede & 29 & 15/10 & 0.76 & 0.52 [0.23, 0.79] \\
+
+(1) & operations.delete\_forget & 29 & 7/5 & 0.93 & 0.79 [0.44, 1.00] \\
+
+(1) & operations.merge & 29 & 5/4 & 0.97 & 0.87 [0.47, 1.00] \\
+
+(1) & evaluation\_modes.downstream\_qa & 29 & 20/10 & 0.66 & 0.38 [0.18, 0.66] \\
+
+(1) & evaluation\_modes.memory\_state… & 29 & 7/5 & 0.86 & 0.58 [0.14, 0.89] \\
+
+(1) & evaluation\_modes.future\_laten… & 29 & 6/1 & 0.83 & 0.24 [0.00, 0.65] \\
+
+(1) & governance.provenance & 29 & 7/6 & 0.90 & 0.70 [0.28, 1.00] \\
+
+(1) & governance.admission\_policy & 29 & 6/8 & 0.66 & 0.07 [-0.26, 0.44] \\
+
+(1) & governance.access\_control & 29 & 3/1 & 0.93 & 0.47 [0.00, 1.00] \\
+
+(1) & scope.user & 29 & 9/6 & 0.83 & 0.56 [0.19, 0.85] \\
+
+(1) & temporal.versioning & 29 & 0/0 & 1.00 & n/a \\
+
+(2) & Writing present & 142 & 112/139 & 0.78 & 0.02 [-0.05, 0.14] \\
+
+(2) & Update/supersession present & 142 & 76/73 & 0.87 & 0.73 [0.61, 0.83] \\
+
+(2) & Deletion/forgetting present & 142 & 32/34 & 0.93 & 0.80 [0.67, 0.91] \\
+
+(2) & Downstream QA used & 142 & 75/72 & 0.78 & 0.56 [0.42, 0.69] \\
+
+(2) & State inspection (orig) vs sy… & 142 & 35/25 & 0.78 & 0.33 [0.14, 0.50] \\
+
+(2) & Update and state inspection c… & 142 & 23/14 & 0.85 & 0.35 [0.13, 0.56] \\
+
+(2) & State inspection (orig) vs an… & 142 & 35/51 & 0.84 & 0.64 [0.49, 0.76] \\
+
+(2) & Update and state co-coded (or… & 142 & 23/6 & 0.84 & 0.15 [-0.04, 0.34] \\
+
+(3) & Writing present & 30 & 29/26 & 0.90 & 0.37 [0.00, 1.00] \\
+
+(3) & Revision present & 30 & 17/17 & 0.93 & 0.86 [0.66, 1.00] \\
+
+(3) & Update/supersession present & 30 & 13/13 & 0.93 & 0.86 [0.65, 1.00] \\
+
+(3) & Downstream QA used & 30 & 12/12 & 0.93 & 0.86 [0.65, 1.00] \\
+
+(3) & Task outcome used & 30 & 17/12 & 0.83 & 0.68 [0.40, 0.93] \\
+
+(3) & Retrieval scored & 30 & 5/3 & 0.93 & 0.71 [0.00, 1.00] \\
+
+(3) & Systematic state inspection & 30 & 5/1 & 0.87 & 0.29 [0.00, 0.78] \\
+
+(3) & Revision-specific evaluation & 30 & 3/3 & 1.00 & 1.00 [1.00, 1.00] \\
+
+(3) & State-level revision evaluati… & 30 & 0/0 & 1.00 & n/a \\
+
+(3) & Ladder level (6 categories) & 30 & -- & 0.93 & 0.90 [0.74, 1.00] \\
+
+(3) & State observation (4 categori… & 30 & -- & 0.70 & 0.37 [0.15, 0.60] \\
+
+(4) & Revision present & 30 & 25/25 & 1.00 & 1.00 [1.00, 1.00] \\
+
+(4) & Revision status (4 classes) & 30 & -- & 0.93 & 0.90 [0.76, 1.00] \\
+
+(4) & Downstream QA used & 30 & 21/21 & 0.93 & 0.84 [0.58, 1.00] \\
+
+(4) & Retrieval scored & 30 & 12/10 & 0.93 & 0.86 [0.63, 1.00] \\
+
+(4) & Systematic state inspection & 30 & 11/10 & 0.97 & 0.93 [0.76, 1.00] \\
+
+(4) & State observation (4 classes) & 30 & -- & 0.93 & 0.91 [0.76, 1.00] \\
+
+(4) & Change-case evaluation & 30 & 16/16 & 1.00 & 1.00 [1.00, 1.00] \\
+
+(4) & Stored-state change eval. & 30 & 5/4 & 0.97 & 0.87 [0.47, 1.00] \\
+
+(4) & Change-case levels (exact set) & 30 & -- & 0.90 & 0.86 [0.70, 1.00] \\
+
+(4) & Ladder level (6 categories) & 30 & -- & 0.90 & 0.88 [0.75, 1.00] \\
+
+\bottomrule\end{tabular}\end{table}
+
+\section{Original single-pass map (for comparison)}\label{app:original}
+
+Counts from the original extraction under the frozen schema, before verification. Only the writing, update, downstream-QA and state-inspection codes were re-verified; the others are single-pass AI codes and are not used for any claim. $\kappa$: repeat-extraction agreement ($n=29$) where estimable.
+
+\begin{table}[h]\centering\scriptsize\caption{Original map codes ($n=142$).}\label{tab:orig}\begin{tabular}{@{}lrrrr@{}}\toprule Code & All & Eval.\ label & Field uncoded & $\kappa$ \\\midrule
+
+Admission or writing & 112 & 5 & 16 & 0.37 \\
+
+Update or supersession & 76 & 7 & 16 & 0.52 \\
+
+Deletion or forgetting & 32 & 4 & 16 & 0.79 \\
+
+Rollback & 6 & 0 & 16 & -- \\
+
+Graph representation & 42 & 0 & 7 & -- \\
+
+Vector index & 41 & 0 & 7 & -- \\
+
+Downstream question answering & 75 & 65 & 12 & 0.38 \\
+
+Memory-state inspection & 35 & 34 & 12 & 0.58 \\
+
+Future or latent probes & 28 & 23 & 12 & 0.24 \\
+
+User scope & 38 & 2 & 48 & 0.56 \\
+
+Role scope & 19 & 0 & 48 & -- \\
+
+Validity intervals & 1 & 0 & 44 & -- \\
+
+Versioning & 15 & 0 & 44 & -- \\
+
+Clarification before writing & 0 & 0 & 106 & -- \\
+
+Abstention on conflicting writes & 0 & 0 & 106 & -- \\
+
+Admission policy & 34 & 0 & 41 & 0.07 \\
+
+Access control & 17 & 0 & 41 & 0.47 \\
+
+Provenance & 45 & 0 & 41 & 0.70 \\
+
+Random seeds documented & 29 & 9 & 113 & -- \\
+
+Statistical tests documented & 35 & 30 & 107 & -- \\
+
+\bottomrule\end{tabular}\end{table}
+
+\onecolumn
+
+\section{Included reports}\label{app:reports}
+
+Group: H historical, P ranked, U unclear sample. Rev.: D described only, I implemented, B benchmark target. Endpoints: Q answers, T task outcome, R retrieval, S systematic state inspection (c case study only, z size/cost only). Level: highest ladder level (L0 none, L1 described, L2 run but not evaluated, L3 behavior, L4 retrieval, L5 stored state). Pages: physical pages of the verification anchors for revision evaluation (or state inspection).
+
+{\scriptsize\begin{longtable}{@{}lp{8.2cm}lccccl@{}}\toprule ID & Report & Identifier & Grp & Rev. & Endp. & Lvl & Pages \\\midrule\endhead
+
+C001 & CoAgent: Concurrency Control for Multi-Agent Systems & arXiv 2606.15376 & H & -- & Tz & L0 & 12 \\
+
+C002 & MemEmo: Evaluating Emotion in Memory Systems of Agents & arXiv 2602.23944 & P & B & QRS & L5 & 7,9 \\
+
+C003 & OceanGym: A Benchmark Environment for Underwater Embodied Agents & arXiv 2509.26536 & U & -- & T & L0 & -- \\
+
+C004 & AgentRiskBOM: A Risk-Scoping Security Bill of Materials for Agentic AI Sys… & arXiv 2606.21877 & U & -- & -- & L0 & -- \\
+
+C005 & MemFail: Stress-Testing Failure Modes of LLM Memory Systems & ACL 2026.findings-emnlp.779 & P & I & QRS & L2 & 5,7 \\
+
+C006 & Enabling Personalized Long-term Interactions in LLM-based Agents through P… & arXiv 2510.07925 & P & I & QR & L2 & 5 \\
+
+C007 & TransMem: Transition-Aware Retrieval for Evolving Personal Memory & arXiv 2611.10683 & P & -- & QS & L3 & 7,13 \\
+
+C008 & StructMem: Structured Memory for Long-Horizon Behavior in LLMs & ACL 2026.acl-short.12 & P & -- & QS & L0 & 11 \\
+
+C009 & BackdoorAgent: A Unified Framework for Backdoor Attacks on LLM-based Agents & arXiv 2601.04566 & P & -- & QT & L0 & -- \\
+
+C010 & MSM-Mem: A Universal Medical Structured Multimodal Memory Framework for Me… & arXiv 2608.21810 & P & I & Q & L2 & -- \\
+
+C012 & RACA: Rule-Aligned Collaborative Agents for Evidence-Grounded Breast Ultra… & pure-oai.bham.ac.uk & U & -- & T & L0 & -- \\
+
+C013 & Toward Vibe Medicine: A Self-Evolving Multi-Agent Framework for Clinical D… & arXiv 2606.15504 & P & D & T & L1 & -- \\
+
+C014 & TimlMemBench: A Diagnostic Benchmark for Governed Use of Long-Term Memory… & ACL 2026.findings-emnlp.507 & P & B & QRz & L3 & 7 \\
+
+C015 & Intrinsic Memory Agents: Heterogeneous Multi-Agent LLM Systems through Str… & arXiv 2508.08997 & P & I & Tz & L2 & 6 \\
+
+C016 & Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM… & ACL 2026.acl-long.1150 & P & -- & Q & L0 & -- \\
+
+C017 & MEMORA: Embodied Action Memory from Egocentric Videos for Reasoning and Pl… & ACL 2026.findings-emnlp.1211 & U & I & QTc & L2 & 5,7,45 \\
+
+C018 & CAIM: Development and Evaluation of a Cognitive AI Memory Framework for Lo… & arXiv 2505.13044 & P & I & QRS & L2 & 6,7 \\
+
+C019 & LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflo… & arXiv 2510.04851 & P & -- & T & L0 & -- \\
+
+C020 & EvoGraph-Mem: Failure-Aware Editable Graph Memory for Long-Term Language A… & arXiv 2608.11248 & P & I & Tc & L2 & 6,7 \\
+
+C021 & VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory i… & arXiv 2603.23840 & P & B & Tz & L3 & 7,8 \\
+
+C022 & Agent Memory: Characterization and System Implications of Stateful Long-Ho… & arXiv 2606.06448 & P & I & Qz & L3 & 5,9 \\
+
+C023 & The Judgment Layer: Turning Agent Memory into Wisdom & doi 10.5281/zenodo.22025638 & H & D & -- & L1 & -- \\
+
+C024 & EMemBench: Interactive Benchmarking of Episodic Memory for VLM Agents & ACL 2026.findings-emnlp.905 & U & I & Q & L2 & -- \\
+
+C025 & Amory: Building Coherent Narrative-Driven Agent Memory through Agentic Rea… & ACL 2026.eacl-long.183 & P & I & QRc & L2 & 7 \\
+
+C026 & Mem++: Non-Destructive Memory for Long-Term Organizational LLM Agents & arXiv 2610.02002 & P & I & Q & L3 & 6,7,8 \\
+
+C027 & AstronautBench: Measuring Agent Self-Improvement Across Episodes Through K… & arXiv 2611.26910 & P & D & QTz & L1 & 2 \\
+
+C028 & IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Inf… & arXiv 2607.26072 & P & I & QRz & L2 & 7 \\
+
+C029 & Momento: Evaluating Persistent Memory and Reasoning with Multi-Session Age… & arXiv 2606.00832 & P & B & QT & L2 & 4 \\
+
+C030 & What to Keep, What to Forget: A Rate--Distortion View of Memory Compaction… & arXiv 2607.08032 & U & I & Qz & L2 & 17 \\
+
+C031 & HEAMS: Holistic Evaluation of Agent Memory Systems & arXiv 2611.20144 & P & I & QTRS & L3 & 8,9,22 \\
+
+C032 & MemDerive: A Diagnostic Benchmark for Agent Memory over Evolving Data & arXiv 2610.25373 & P & B & Qz & L3 & 8,9,11 \\
+
+C033 & CatalogAgent: A Supervisor-mediated Self-Learning System Enabling Context… & arXiv 2607.14396 & P & I & Tc & L2 & 6 \\
+
+C034 & MemSyco-Bench: Benchmarking Sycophancy in Agent Memory & arXiv 2607.01071 & P & B & QRz & L4 & 8,21 \\
+
+C035 & Contextual Memory Intelligence -- A Foundational Paradigm for Human-AI Col… & arXiv 2506.05370 & U & D & -- & L1 & -- \\
+
+C036 & DeltaMem: Towards Agentic Memory Management via Reinforcement Learning & arXiv 2604.01560 & P & I & QS & L5 & 7 \\
+
+C037 & LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory & arXiv 2410.10813 & P & B & QRc & L3 & 20,21 \\
+
+C038 & AgentKernel: The Trust-Native Agentic Operating System & arXiv 2609.29647 & P & -- & -- & L0 & -- \\
+
+C039 & Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Pr… & arXiv 2610.30485 & P & B & QTc & L3 & 7,10 \\
+
+C040 & The Epistemics of Agent Memory: Measuring, and Governing, the Consolidatio… & arXiv 2609.33013 & P & I & QTS & L3 & 7,10 \\
+
+C041 & Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory & arXiv 2504.19413 & P & I & Qz & L2 & 14 \\
+
+C042 & LLM-based robot personality simulation and cognitive system & nature.com & U & -- & -- & L0 & -- \\
+
+C043 & StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented A… & ACL 2026.findings-emnlp.992 & P & I & QS & L2 & 5,6 \\
+
+C044 & MERMAIDS: Structured Memory and Evidence Reuse for Reducing Multi-Hop Retr… & assets-eu.researchsquare.com & P & I & QRS & L2 & 4,5 \\
+
+C045 & KG-Agent: An Efficient Autonomous Agent Framework for Complex Reasoning ov… & arXiv 2402.11163 & U & -- & T & L0 & -- \\
+
+C046 & Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Refle… & arXiv 2512.12818 & P & I & Q & L3 & 17,19 \\
+
+C047 & MemConflict: Evaluating Long-Term Memory Systems Under Memory Conflicts & arXiv 2605.20926 & P & B & QRz & L4 & 14,18,19 \\
+
+C049 & VMSA: Video Memory Skill Agent for Long Video Understanding & arXiv 2611.27381 & P & I & QRS & L2 & 8,19 \\
+
+C050 & H-Mem: A Novel Memory Mechanism for Evolving and Retrieving Agent Memory v… & arXiv 2605.15701 & P & I & Qz & L3 & 7,8 \\
+
+C051 & Large Language Model Enhanced Multi-Agent Systems for 6G Communications & arXiv 2312.07850 & U & -- & T & L0 & -- \\
+
+C052 & MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Age… & arXiv 2602.16313 & P & -- & QTc & L0 & 23,27 \\
+
+C053 & Anticipate and Learn: Unleashing Idle-Time Compute in Proactive Agents & arXiv 2605.25971 & U & I & QTz & L2 & 21 \\
+
+C054 & Semantic Anchoring in Agentic Memory: Leveraging Linguistic Structures for… & arXiv 2508.12630 & P & D & Q & L1 & -- \\
+
+C055 & Self-Evolving LLM Memory Extraction Across Heterogeneous Tasks & arXiv 2604.11610 & P & -- & QT & L0 & -- \\
+
+C056 & RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Syste… & arXiv 2508.04903 & P & I & QTc & L2 & 26 \\
+
+C057 & Value-Driven Memory-Augmented Generation for Agentic LLMs: Towards Structu… & ojs.aaai.org & P & D & -- & L1 & -- \\
+
+C059 & HiMem: Hierarchical Long-Term Memory for LLM Long-Horizon Agents & arXiv 2601.06377 & P & I & Qz & L2 & 5 \\
+
+C060 & Convomem Benchmark: Why Your First 150 Conversations Don't Need RAG & arXiv 2511.10523 & P & B & Qz & L3 & 8,11 \\
+
+C062 & Semantic XPath: Structured Agentic Memory Access for Conversational AI & arXiv 2603.01160 & P & I & QRz & L3 & 5 \\
+
+C063 & MemWeaver: Weaving Hybrid Memories for Traceable Long-Horizon Agentic Reas… & arXiv 2601.18204 & P & I & QRz & L2 & 6 \\
+
+C064 & Experience Makes Skillful: Enabling Generalizable Medical Agent Reasoning… & arXiv 2606.09365 & P & I & Tc & L2 & 44 \\
+
+C065 & RAG-Modulo: Solving Sequential Tasks using Experience, Critics, and Langua… & arXiv 2409.12294 & P & -- & T & L0 & -- \\
+
+C066 & A-MEM: Agentic Memory for LLM Agents & arXiv 2502.12110 & P & I & Qc & L2 & 8,9 \\
+
+C067 & REM: What to Store, When to Recall, What to Forget in Experience Memory fo… & arXiv 2610.27377 & H & -- & TRS & L0 & 6,14 \\
+
+C068 & JARVIS-1: Open-World Multi-task Agents with Memory-Augmented Multimodal La… & arXiv 2311.05997 & U & -- & Tz & L0 & 13 \\
+
+C069 & MAPLE: Multi-Agent Adaptive Planning with Long-Term Memory for Table Reaso… & arXiv 2506.05813 & P & I & TS & L2 & 8,9 \\
+
+C071 & Trajectory-Informed Memory Generation for Self-Improving Agent Systems & arXiv 2603.10600 & P & I & T & L2 & -- \\
+
+C072 & Sentient AI in robots and agents: prolegomena for an evidence-based resear… & frontiersin.org & U & -- & -- & L0 & -- \\
+
+C073 & Are Online Skill and Memory Modules Always Worth Their Tokens? A Budget-Co… & ACL 2026.emnlp-main.1657 & U & -- & TS & L0 & 15 \\
+
+C074 & Trace Only What You Need: Structure-Aware On-Demand Hypergraph Memory for… & arXiv 2606.10921 & P & I & Q & L2 & -- \\
+
+C075 & ActMem: Bridging the Gap Between Memory Retrieval and Reasoning in LLM Age… & arXiv 2603.00026 & P & -- & QRc & L0 & 11 \\
+
+C076 & SAMem: State-Aware Memory as a Fine-Grained Memory for LLM Agents in Decis… & ACL 2026.findings-acl.722 & U & I & Tc & L2 & 7,13 \\
+
+C077 & Enhancing Conversational Agents via Task-Oriented Adversarial Memory Adapt… & arXiv 2601.21797 & P & -- & Qc & L0 & 8 \\
+
+C078 & Memadapter: Counterfactual Adaptation Against Memory-induced Sycophancy & arXiv 2610.05162 & U & -- & Q & L3 & 8,22 \\
+
+C080 & SSE-Bio: A Structured Self-Evolving Agent with Agentic Retrieval Policy fo… & arXiv 2608.22132 & U & I & TS & L2 & 19 \\
+
+C081 & Organizational Memory for Agentic Business Process Execution & arXiv 2607.03228 & P & D & Tc & L1 & 14 \\
+
+C082 & Do Conversational Agents Need Explicit Memory? A Controlled Comparison wit… & arXiv 2610.24671 & P & I & Qz & L3 & 9 \\
+
+C083 & Agent Memory with Episodic Retrieval for Financial Decision-Making & ACL 2026.findings-aacl.57 & P & I & Tc & L2 & 22,28 \\
+
+C084 & APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-… & arXiv 2604.14362 & P & -- & QS & L0 & 1,5 \\
+
+C085 & FHIR-AgentEval: a modular sandbox for benchmarking clinical LLM agents wit… & nature.com & U & -- & T & L0 & -- \\
+
+C087 & RippleMem: From Isolated Retrieval to Associative Recollection for Long-Te… & arXiv 2608.13334 & U & -- & Qz & L3 & 8 \\
+
+C088 & ProMemAgent: Long-Horizon Proactive Assistance with Context-Aware Prospect… & arXiv 2610.27400 & P & I & QTR & L4 & 6,7 \\
+
+C089 & ZifaMem: Structured Memory for Persona, Preference, and Emotional Continui… & arXiv 2607.17564 & P & I & Q & L2 & -- \\
+
+C090 & Activity Frames: Deterministic Screen-Activity Compilation for Agent Memor… & arXiv 2608.05784 & U & -- & QS & L0 & 6,7 \\
+
+C091 & ORBIT: A Framework for Multi-Agent Safety and Security Evaluations & arXiv 2609.33102 & U & -- & T & L0 & -- \\
+
+C092 & AI-Powered Gmail Auto-Response Agent : Leveraging LLMs and RAG for Intelli… & ijsrcseit.com & U & -- & Q & L0 & -- \\
+
+C093 & PREPING: Zero-Task Agent Memory Construction via Self-Practice & arXiv 2605.13880 & H & -- & Tc & L0 & 26,27 \\
+
+C094 & Self-Correcting Agentic RAG via Memory-Grounded Failure Localization & ACL 2026.emnlp-main.2183 & H & I & Qc & L2 & 19 \\
+
+C095 & Can Generative Agents Predict Emotion? & arXiv 2402.04232 & H & -- & Qc & L0 & 4,5 \\
+
+C096 & ExLLM & arXiv 2502.12845 & H & I & Tc & L2 & 29 \\
+
+C097 & From Tool Calling to Symbolic Thinking: LLMs in a Persistent Lisp Metaprog… & arXiv 2506.10021 & H & D & -- & L1 & -- \\
+
+C098 & LEAF & arXiv 2610.17734 & H & I & T & L2 & -- \\
+
+C099 & Runtime Authority-Aware Threat Modeling for Agentic AI Systems: A Framewor… & jrtcse.com & H & D & -- & L1 & -- \\
+
+C100 & NavProbe: Evidence-Grounded Reasoning with Active Memory Retrieval for Zer… & arXiv 2609.27526 & H & I & T & L2 & -- \\
+
+C101 & HiMe: Real-Time Self-Hosted Personal Agent Platform for Health Insights wi… & arXiv 2607.21019 & H & I & QTS & L2 & 4 \\
+
+C102 & A Guideline-Augmented Multi-Agent Framework for Schema-as-Code Biomedical… & arXiv 2610.02970 & H & -- & T & L0 & -- \\
+
+C103 & Pi-Bench & arXiv 2605.14678 & H & -- & T & L0 & -- \\
+
+C104 & Agent Mars & arXiv 2602.13291 & H & -- & T & L0 & -- \\
+
+C105 & HACO: Hedged Agent Computing for Reliable LLM Systems & arXiv 2607.19215 & H & I & T & L3 & 7,19 \\
+
+C106 & Inferring Hidden User Models from the Behavior of Personalized LLM Agents & arXiv 2609.03815 & H & -- & QTS & L0 & 19 \\
+
+C107 & A Capability Framework for Evaluating Agentic AI Platforms in Regulated En… & arXiv 2611.24039 & H & D & -- & L1 & -- \\
+
+C108 & State-Aware Runtime for Long-Horizon LLM Agents & doi 10.33774/coe-2026-vt9t2 & H & D & -- & L1 & -- \\
+
+C109 & Agentic Feature Augmentation: Unifying Selection and Generation with Teami… & arXiv 2505.15076 & H & -- & T & L0 & -- \\
+
+C110 & LoongReflect: Boosting Long-Horizon Reflection in Search Agents via Global… & arXiv 2608.11967 & H & I & T & L2 & -- \\
+
+C111 & EvoSci: A Bio-Inspired Multi-Agent Framework for the Evolution of Scientif… & arXiv 2605.24018 & H & I & T & L2 & -- \\
+
+C112 & From Volume to Value: Preference-Aligned Memory Construction for On-Device… & arXiv 2605.18271 & H & -- & Qc & L3 & 8,20 \\
+
+C113 & Intern-S1-MO: Long-horizon Reasoning Agent for Olympiad?Level Mathematical… & arXiv 2512.10739 & H & D & TS & L1 & 9,23 \\
+
+C114 & Conversation Tree Architecture: A Structured Framework for Context-Aware M… & arXiv 2603.21278 & H & D & -- & L1 & -- \\
+
+C115 & Depending on yourself when you should: Mentoring LLM with RL agents to bec… & arXiv 2403.17674 & H & -- & T & L0 & -- \\
+
+C116 & MemTool: Optimizing Short-Term Memory Management for Dynamic Tool Calling… & arXiv 2507.21428 & H & I & Tz & L2 & 8 \\
+
+C117 & EpiBench: Benchmarking Multi-turn Research Workflows for Multimodal Agents & arXiv 2604.05557 & H & -- & QT & L0 & -- \\
+
+C118 & Any Time, Any Space: A World-State-Centric Framework for Agentic Video Gen… & arXiv 2610.20571 & H & -- & Tc & L0 & 6,22 \\
+
+C119 & Evaluating Memory Capability in Continuous Lifelog Scenario & arXiv 2604.11182 & H & I & Qz & L2 & 2 \\
+
+C120 & FlashAdventure: A Benchmark for GUI Agents Solving Full Story Arcs in Dive… & arXiv 2509.01052 & H & -- & Tz & L0 & 6 \\
+
+C121 & MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot… & arXiv 2609.38078 & H & I & T & L3 & 9,28 \\
+
+C122 & All-Mem: Agentic Lifelong Memory via Dynamic Topology Evolution & arXiv 2603.19595 & H & I & QRS & L5 & 20,21 \\
+
+C123 & IMPersona: Evaluating Individual Level LM Impersonation & arXiv 2504.04332 & H & I & Q & L2 & -- \\
+
+C124 & A Scene Language Model for Open-Vocabulary Scene Mapping & arXiv 2609.21400 & H & I & RS & L5 & 7,19 \\
+
+C125 & Schema: Discovering Unknown Environments via Agentic Program Induction & arXiv 2609.39140 & H & I & QTc & L2 & 8,22 \\
+
+C126 & Intelligent Multimodal Retrieval and Reasoning for Geospatial Knowledge Di… & arXiv 2606.15838 & H & -- & -- & L0 & -- \\
+
+C127 & Composite Learning Units: Generalized Learning Beyond Parameter Updates to… & arXiv 2410.08037 & H & I & T & L2 & -- \\
+
+C128 & CoMem: Context Management with A Decoupled Long-Context Model & arXiv 2605.30842 & H & I & Tc & L2 & 14,15 \\
+
+C129 & El Agente: An Autonomous Agent for Quantum Chemistry & arXiv 2505.02484 & H & D & Tz & L1 & 51 \\
+
+C130 & Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory & arXiv 2602.06025 & H & -- & Qz & L3 & 16,19 \\
+
+C131 & GENERATIVE ADVERSARIAL REVIEWS: WHEN LLMS BECOME THE CRITIC & arXiv 2412.10415 & H & -- & T & L0 & -- \\
+
+C132 & Self-Aware Vector Embeddings for Retrieval-Augmented Generation: A Neurosc… & arXiv 2604.20598 & H & D & Rz & L4 & 10,11 \\
+
+C133 & Handoff Debt: The Rediscovery Cost When Coding Agents Take Over Interrupte… & arXiv 2606.02875 & H & -- & Tz & L0 & 7 \\
+
+C134 & SAFE-Mem: Secure Agentic Memory with Fine-Grained Authority and Governance… & arXiv 2610.22959 & H & -- & QTRS & L3 & 15,16 \\
+
+C135 & FARL: A Fully Automated Pipeline of RL Interface and Solver Design & arXiv 2610.15691 & H & I & Tc & L2 & 33 \\
+
+C136 & FutureSim: Replaying World Events to Evaluate Adaptive Agents & arXiv 2605.15188 & H & I & Tc & L2 & 7,9 \\
+
+C137 & Stage-Audit: Auditable Source-Frontier Discovery for Cross-Wiki Tables & arXiv 2605.20478 & H & -- & -- & L0 & -- \\
+
+C138 & OpenLoopEvolve: A Verifiable Self-Evolution Framework for Loop Policies in… & arXiv 2608.09380 & H & I & T & L2 & -- \\
+
+C139 & AI for Service: Proactive Assistance with AI Glasses & arXiv 2510.14359 & H & -- & -- & L0 & -- \\
+
+C140 & LENS: In-Context Search via Latent Evidence Exploration over Dynamic Raw D… & arXiv 2608.16185 & H & -- & QR & L0 & -- \\
+
+C141 & Conversation Chronicles: Towards Diverse Temporal and Relational Dynamics… & arXiv 2310.13420 & H & -- & QS & L0 & 7,9 \\
+
+C142 & When Should Models Change Their Minds? Contextual Belief Management in Lar… & arXiv 2605.30219 & H & B & Q & L3 & 5,8 \\
+
+C143 & ReWind: Understanding Long Videos with Instructed Learnable Memory & arXiv 2411.15556 & H & -- & Qz & L0 & 7 \\
+
+C144 & WiCER: Wiki-memory Compile, Evaluate, Refine Iterative Knowledge Compilati… & arXiv 2605.07068 & H & I & Qz & L2 & 6 \\
+
+C145 & Reading Is Not Using: Retrieval, Judgment, and the Design of AI Financial… & arXiv 2608.24842 & H & -- & QS & L0 & 38,41 \\
+
+C146 & Aethon & arXiv 2604.12129 & H & D & -- & L1 & -- \\
+
+C147 & REVERE & arXiv 2603.20667 & H & I & TS & L2 & 18,19 \\
+
+C148 & FundaPod & arXiv 2605.27864 & H & -- & -- & L0 & -- \\
+
+C149 & No textual match to a pushed memory brief in agent replies & zenodo.org & H & -- & T & L0 & -- \\
+
+\bottomrule\end{longtable}}

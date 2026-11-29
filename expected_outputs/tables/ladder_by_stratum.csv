@@ -1,0 +1,4 @@
+stratum,n,L0_absent,L1_described_only,L2_not_evaluated,L3_behavior,L4_retrieval,L5_state,state_systematic,downstream_qa
+historical,60,24,9,18,6,1,2,10,18
+prioritized,60,11,5,24,15,3,2,13,46
+unclear_sample,22,13,1,6,2,0,0,3,8

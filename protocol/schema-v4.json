@@ -1,0 +1,117 @@
+{
+  "schema_version": 4,
+  "fields": {
+    "operations": [
+      "add",
+      "update_supersede",
+      "delete_forget",
+      "scoped_exception",
+      "temporary_validity_expiry",
+      "merge",
+      "rollback",
+      "other"
+    ],
+    "representations": [
+      "text_facts",
+      "key_value",
+      "graph",
+      "typed_rules",
+      "versioned_store",
+      "interaction_log",
+      "vector_index",
+      "other"
+    ],
+    "evaluation_modes": [
+      "downstream_qa",
+      "memory_state_inspection",
+      "future_latent_probes",
+      "human_evaluation",
+      "other"
+    ],
+    "memory_state_inspected": [
+      "yes",
+      "no_explicit"
+    ],
+    "ground_truth": null,
+    "scope": [
+      "user",
+      "role",
+      "situation",
+      "ownership",
+      "defaults_with_exceptions",
+      "other"
+    ],
+    "temporal": [
+      "timestamps",
+      "validity_intervals",
+      "expiry",
+      "versioning",
+      "temporal_order",
+      "other"
+    ],
+    "clarification": [
+      "before_write_clarification",
+      "conflicting_write_abstention",
+      "read_time_abstention",
+      "generic_dialogue_questioning",
+      "other"
+    ],
+    "governance": [
+      "admission_policy",
+      "write_policy",
+      "provenance",
+      "audit_log",
+      "access_control",
+      "consent",
+      "correction_process",
+      "deletion_policy",
+      "other"
+    ],
+    "threats": [
+      "poisoning",
+      "privacy",
+      "unauthorized_access",
+      "cross_user_leakage",
+      "stale_memory",
+      "conflicting_memory",
+      "other"
+    ],
+    "code": null,
+    "data": null,
+    "model_versions": null,
+    "prompts": null,
+    "dependencies": null,
+    "random_seeds": null,
+    "runs": null,
+    "variance": null,
+    "statistical_tests": null,
+    "reproduction_instructions": null,
+    "datasets_benchmarks": null,
+    "metrics": null,
+    "baselines": null,
+    "conflict_evaluation": [
+      "ambiguous_write_decision",
+      "conflicting_write_decision",
+      "downstream_conflict_qa",
+      "memory_state_after_conflict",
+      "future_latent_conflict",
+      "human_conflict_assessment",
+      "explicit_no_conflict_evaluation",
+      "other"
+    ],
+    "contribution_type": [
+      "method",
+      "system",
+      "benchmark",
+      "empirical_evaluation"
+    ],
+    "sample_sizes": null,
+    "hardware": null,
+    "budget": null
+  },
+  "unknown_value": "unknown",
+  "parent_schema_sha256": "3cc6caf668fdae86894d922b248d436ae3710b1b509a951d0b88cd548cca28cc",
+  "single_primary_fields": [
+    "contribution_type"
+  ]
+}

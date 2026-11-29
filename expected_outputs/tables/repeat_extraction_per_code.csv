@@ -1,0 +1,13 @@
+item,n,both,first_only,second_only,neither,first_pos,second_pos,raw_agreement,positive_agreement,negative_agreement,kappa,kappa_ci_low,kappa_ci_high
+operations.add,29,17,8,0,4,25,17,0.724,0.81,0.5,0.37,0.084,0.651
+operations.update_supersede,29,9,6,1,13,15,10,0.759,0.72,0.788,0.522,0.23,0.789
+operations.delete_forget,29,5,2,0,22,7,5,0.931,0.833,0.957,0.791,0.442,1.0
+operations.merge,29,4,1,0,24,5,4,0.966,0.889,0.98,0.869,0.473,1.0
+evaluation_modes.downstream_qa,29,10,10,0,9,20,10,0.655,0.667,0.643,0.383,0.178,0.659
+evaluation_modes.memory_state_inspection,29,4,3,1,21,7,5,0.862,0.667,0.913,0.583,0.139,0.888
+evaluation_modes.future_latent_probes,29,1,5,0,23,6,1,0.828,0.286,0.902,0.241,0.0,0.651
+governance.provenance,29,5,2,1,21,7,6,0.897,0.769,0.933,0.703,0.281,1.0
+governance.admission_policy,29,2,4,6,17,6,8,0.655,0.286,0.773,0.065,-0.261,0.438
+governance.access_control,29,1,2,0,26,3,1,0.931,0.5,0.963,0.473,0.0,1.0
+scope.user,29,5,4,1,19,9,6,0.828,0.667,0.884,0.557,0.188,0.854
+temporal.versioning,29,0,0,0,29,0,0,1.0,,1.0,,,

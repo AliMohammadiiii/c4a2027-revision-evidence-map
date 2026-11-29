@@ -1,0 +1,9 @@
+item,n,both,first_only,second_only,neither,first_pos,second_pos,raw_agreement,positive_agreement,negative_agreement,kappa,kappa_ci_low,kappa_ci_high
+Writing present,142,110,2,29,1,112,139,0.782,0.876,0.061,0.023,-0.054,0.138
+Update/supersession present,142,65,11,8,58,76,73,0.866,0.872,0.859,0.732,0.612,0.831
+Deletion/forgetting present,142,28,4,6,104,32,34,0.93,0.848,0.954,0.803,0.671,0.909
+Downstream QA used,142,58,17,14,53,75,72,0.782,0.789,0.774,0.563,0.421,0.689
+State inspection (orig) vs systematic state (V1),142,14,21,11,96,35,25,0.775,0.467,0.857,0.329,0.136,0.497
+Update and state inspection co-coded,142,8,15,6,113,23,14,0.852,0.432,0.915,0.353,0.126,0.555
+State inspection (orig) vs any stored-content observation (V1),142,32,3,19,88,35,51,0.845,0.744,0.889,0.639,0.493,0.761
+Update and state co-coded (orig) vs state-level revision evaluation (V1),142,3,20,3,116,23,6,0.838,0.207,0.91,0.15,-0.037,0.338

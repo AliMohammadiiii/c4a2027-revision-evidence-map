@@ -1,0 +1,11 @@
+item,n,both,first_only,second_only,neither,first_pos,second_pos,agree,raw_agreement,positive_agreement,negative_agreement,kappa,kappa_ci_low,kappa_ci_high
+Revision present,30,25,0,0,5,25,25,,1.0,1.0,1.0,1.0,1.0,1.0
+Revision status (4 classes),30,,,,,,,28,0.933,,,0.901,0.757,1.0
+Downstream QA used,30,20,1,1,8,21,21,,0.933,0.952,0.889,0.841,0.583,1.0
+Retrieval scored,30,10,2,0,18,12,10,,0.933,0.909,0.947,0.857,0.627,1.0
+Systematic state inspection,30,10,1,0,19,11,10,,0.967,0.952,0.974,0.927,0.757,1.0
+State observation (4 classes),30,,,,,,,28,0.933,,,0.907,0.763,1.0
+Change-case evaluation,30,16,0,0,14,16,16,,1.0,1.0,1.0,1.0,1.0,1.0
+Stored-state change eval.,30,4,1,0,25,5,4,,0.967,0.889,0.98,0.87,0.474,1.0
+Change-case levels (exact set),30,,,,,,,27,0.9,,,0.859,0.7,1.0
+Ladder level (6 categories),30,,,,,,,27,0.9,,,0.877,0.746,1.0

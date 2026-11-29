@@ -1,0 +1,61 @@
+\newcommand{\TabReliability}{%
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{1.8pt}
+\caption{Agreement between codings: Cohen's $\kappa$ (positives coded by the first/second coding). Raw agreement and bootstrap intervals: Table~\ref{tab:agree_full}. (1) Original extraction vs.\ repeat extraction, original codebook, $n=29$. (2) Original extraction vs.\ blinded verification before adjudication, $n=142$. (3) Verification coder vs.\ independent second coder, verification codebook, $n=30$; both are AI coders of one model family. (4) Verification codes (before reconciliation) vs.\ an independent human reviewer blind to all codes, $n=30$ (10 headline and 20 random reports); in (4) the update row compares revision presence of any type. $^{a}$Original code vs.\ systematic inspection. $^{b}$In (2): original co-occurrence of update and state codes vs.\ stored-state change-case evaluation; n/a: no positive in the sample.}
+\label{tab:reliability}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Item & (1) & (2) & (3) & (4) \\
+\midrule
+Writing present & 0.37 (25/17) & 0.02 (112/139) & 0.37 (29/26) & -- \\
+Update/supersession present & 0.52 (15/10) & 0.73 (76/73) & 0.86 (13/13) & 1.00 (25/25) \\
+Downstream QA used & 0.38 (20/10) & 0.56 (75/72) & 0.86 (12/12) & 0.84 (21/21) \\
+State inspection$^{a}$ & 0.58 (7/5) & 0.33 (35/25) & 0.29 (5/1) & 0.93 (11/10) \\
+Change-case evaluation & -- & -- & 1.00 (3/3) & 1.00 (16/16) \\
+Stored-state change eval.$^{b}$ & -- & 0.15 (23/6) & n/a (0/0) & 0.87 (5/4) \\
+Ladder level (6 classes) & -- & -- & 0.90 & 0.88 \\
+\bottomrule
+\end{tabular}
+\end{table}
+}
+
+\newcommand{\TabStateExamples}{%
+\begin{table}[t]
+\centering\footnotesize
+\caption{Reports that inspect the stored state after an information change (level L5). Pages are physical PDF pages of the coded version.}
+\label{tab:state}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X r@{}}
+\toprule
+Report & Change and state check & p. \\
+\midrule
+\cite{liu2026mememo} & Benchmark of emotional memory: whether each system correctly updates stored emotional information; update-decision accuracy and erroneous updates scored over updated memory units & 7, 9 \\
+\cite{zhang2026deltamem} & Memory-updating stage of HaluMem: updated memories classified as correct, hallucinated or omitted against gold & 7 \\
+\cite{lv2026allmem} & Human audit of 70 supersession edits made by the system: old state archived, current state kept (precision only) & 20--21 \\
+\cite{lilja2026scene} & New observations contradict stored scene-map entries; labels and positions of edited or removed entries are scored & 7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+}
+
+\newcommand{\TabLifecycle}{%
+\begin{table}[t]
+\centering\footnotesize
+\caption{Evidence maturity by memory operation ($n=142$; verified codes after adjudication). A report can document several operations. Run: implemented in a running system or required by a benchmark. Change-case and state count only reports that run the operation: evaluated on cases with an information change, and the stored record inspected after the change. For writing, the last column counts evaluations that isolate writing.}
+\label{tab:lifecycle}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Operation & Reports & Described & Run & Change-case & State \\
+\midrule
+Writing / admission & 139 & 15 & 124 & -- & 49 \\
+Update or overwrite & 62 & 8 & 54 & 19 & 4 \\
+Supersede / invalidate & 25 & 7 & 18 & 9 & 1 \\
+Delete for correction & 24 & 6 & 18 & 9 & 1 \\
+Evict / prune / decay & 15 & 3 & 12 & 1 & 0 \\
+Merge / consolidate & 32 & 5 & 27 & 7 & 1 \\
+Rollback / restore & 6 & 2 & 4 & 1 & 0 \\
+\midrule
+Any revision & 88 & 16 & 72 & 24 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+}

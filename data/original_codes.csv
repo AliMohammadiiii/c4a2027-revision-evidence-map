@@ -1,0 +1,3296 @@
+public_id,field,code,documented_design,evaluated_behavior
+C108,operations,add,1,0
+C108,operations,update_supersede,1,0
+C108,operations,delete_forget,1,0
+C108,operations,merge,1,0
+C108,operations,rollback,1,0
+C108,representations,text_facts,1,0
+C108,representations,graph,1,0
+C108,representations,versioned_store,1,0
+C108,representations,interaction_log,1,0
+C108,representations,vector_index,1,0
+C108,representations,other,1,0
+C108,scope,role,1,0
+C108,scope,situation,1,0
+C108,scope,ownership,1,0
+C108,temporal,timestamps,1,0
+C108,temporal,versioning,1,0
+C108,temporal,temporal_order,1,0
+C108,clarification,generic_dialogue_questioning,1,0
+C108,governance,admission_policy,1,0
+C108,governance,write_policy,1,0
+C108,governance,provenance,1,0
+C108,governance,audit_log,1,0
+C108,governance,deletion_policy,1,0
+C108,threats,poisoning,1,0
+C108,threats,unauthorized_access,1,0
+C108,threats,stale_memory,1,0
+C108,threats,conflicting_memory,1,0
+C108,threats,other,1,0
+C108,contribution_type,system,1,0
+C001,representations,versioned_store,1,0
+C001,representations,other,1,0
+C001,evaluation_modes,other,0,1
+C001,scope,role,1,0
+C001,temporal,versioning,1,0
+C001,temporal,temporal_order,1,0
+C001,governance,write_policy,1,0
+C001,governance,access_control,1,0
+C001,governance,correction_process,1,0
+C001,threats,stale_memory,1,0
+C001,threats,other,1,0
+C001,conflict_evaluation,other,0,1
+C001,baselines,serial execution,0,1
+C001,baselines,naive uncoordinated concurrent execution,0,1
+C001,baselines,2PL with saga-style rollback,0,1
+C001,baselines,OCC with saga-style rollback,0,1
+C001,baselines,pure-bash agent,0,1
+C001,ground_truth,Hand-written per-cell serial-equivalence invariants for constructed concurrent task pairs,1,0
+C001,ground_truth,Canary case invariant: fully configured canary on canonical image,1,0
+C001,ground_truth,Tool-library task pass rate; detailed ground-truth construction not specified,0,1
+C001,model_versions,deepseek-v4-flash,1,0
+C001,model_versions,deepseek-v4-pro,1,0
+C001,runs,10 trials per contended cell and protocol,1,0
+C001,runs,One cold-start online tool-library experiment,1,0
+C067,operations,add,1,0
+C067,representations,interaction_log,1,0
+C067,representations,other,1,0
+C067,evaluation_modes,other,0,1
+C067,scope,situation,1,0
+C067,governance,write_policy,1,0
+C067,threats,privacy,1,0
+C067,contribution_type,system,1,0
+C067,baselines,No memory; summary and trajectory conditions; REM recall-policy ablations,0,1
+C067,baselines,"Supermemory, Mem0, OpenViking and LangMem retrieval results",0,1
+C067,ground_truth,Benchmark-provided related-trajectory labels for retrieval,0,1
+C067,ground_truth,Benchmark held-out tests for patch resolution,0,1
+C067,data,SWE-ContextBench Lite benchmark pool reported as released,1,0
+C067,model_versions,Claude Sonnet 4.5 (claude-sonnet-4-5),0,1
+C067,model_versions,Amazon Titan Text Embeddings v2,1,0
+C067,model_versions,Claude Sonnet 4 for schema discovery,1,0
+C067,model_versions,"Haiku 4.5, Opus 4.6, Opus 4.8 and Sonnet 5",0,1
+C067,prompts,Schema-discovery prompt structure and extraction fields described,1,0
+C067,runs,"Three Sonnet 4.5 replicates for REM, no-memory and recall ablations; other conditions once",0,1
+C067,runs,"Five-model sweep, one replicate per model",0,1
+C067,variance,Resolution standard deviations across three replicates,0,1
+C067,variance,Per-replicate counts reported,0,1
+C067,statistical_tests,Two-sided exact McNemar test,0,1
+C067,statistical_tests,Per-task Wilcoxon signed-rank test,0,1
+C067,statistical_tests,Two-sided Mann–Whitney test and Cohen’s d,0,1
+C023,operations,add,1,0
+C023,operations,update_supersede,1,0
+C023,operations,delete_forget,1,0
+C023,operations,other,1,0
+C023,representations,text_facts,1,0
+C023,representations,graph,1,0
+C023,representations,typed_rules,1,0
+C023,representations,versioned_store,1,0
+C023,representations,interaction_log,1,0
+C023,representations,vector_index,1,0
+C023,representations,other,1,0
+C023,scope,user,1,0
+C023,scope,ownership,1,0
+C023,scope,situation,1,0
+C023,temporal,timestamps,1,0
+C023,temporal,versioning,1,0
+C023,temporal,temporal_order,1,0
+C023,clarification,other,1,0
+C023,governance,admission_policy,1,0
+C023,governance,write_policy,1,0
+C023,governance,provenance,1,0
+C023,governance,audit_log,1,0
+C023,governance,access_control,1,0
+C023,governance,correction_process,1,0
+C023,governance,deletion_policy,1,0
+C023,threats,poisoning,1,0
+C023,threats,stale_memory,1,0
+C023,threats,conflicting_memory,1,0
+C023,threats,other,1,0
+C023,contribution_type,system,1,0
+C023,ground_truth,Proposed hand-labelled routing corpus from real use,1,0
+C023,prompts,Proposed continuity probe,1,0
+C139,operations,add,1,0
+C139,representations,key_value,1,0
+C139,representations,interaction_log,1,0
+C139,evaluation_modes,other,0,1
+C139,scope,user,1,0
+C139,scope,role,1,0
+C139,temporal,timestamps,1,0
+C139,governance,write_policy,1,0
+C139,contribution_type,system,1,0
+C139,model_versions,Qwen2.5-VL-3B,1,0
+C139,model_versions,Qwen3-8B,1,0
+C139,prompts,Web-search decision prompt,1,0
+C139,prompts,Action-instruction generation prompt,1,0
+C119,operations,add,1,0
+C119,operations,update_supersede,1,0
+C119,representations,interaction_log,1,0
+C119,representations,vector_index,1,0
+C119,representations,text_facts,1,0
+C119,evaluation_modes,downstream_qa,0,1
+C119,temporal,timestamps,1,0
+C119,temporal,temporal_order,1,0
+C119,threats,privacy,1,0
+C119,threats,unauthorized_access,1,0
+C119,baselines,RAG,0,1
+C119,baselines,Mem0,0,1
+C119,ground_truth,Generated QA with answerability filtering and human sampling,1,0
+C119,model_versions,Qwen3-235B-A22B-Instruct-2507,1,0
+C119,model_versions,Qwen3-235B-A22B-Thinking-2507,1,0
+C119,model_versions,qwen3-max-2025-09-23,1,0
+C119,model_versions,GPT-4o-mini,1,0
+C119,model_versions,qwen-plus-2025-12-01,1,0
+C119,model_versions,Qwen3-Embedding-8B,1,0
+C119,model_versions,Qwen3-32B,1,0
+C119,model_versions,Qwen3-8B,1,0
+C119,model_versions,Qwen3-4B,1,0
+C119,prompts,Open-ended judge prompt,1,0
+C119,prompts,Lifelog generation prompt,1,0
+C119,prompts,Question generation prompt,1,0
+C120,operations,add,1,0
+C120,representations,interaction_log,1,0
+C120,evaluation_modes,other,0,1
+C120,evaluation_modes,human_evaluation,0,1
+C120,temporal,temporal_order,1,0
+C120,governance,write_policy,1,0
+C120,contribution_type,benchmark,1,0
+C120,baselines,Claude-3.7-Sonnet Computer-Use,0,1
+C120,baselines,OpenAI CUA,0,1
+C120,baselines,UI-TARS-1.5-7B,1,0
+C120,baselines,Cradle,1,0
+C120,baselines,Agent S2,1,0
+C120,baselines,human gameplay,0,1
+C120,ground_truth,"Walkthrough-derived milestones, independently reviewed by three authors and filtered for consensus; simulation games use normalized HUD scores",1,0
+C120,ground_truth,Human judgments used to validate the automated milestone judge,0,1
+C120,model_versions,gpt-4o-2024-08-06,1,0
+C120,model_versions,claude-3-7-sonnet-20250219,1,0
+C120,model_versions,computer-use-preview-2025-03-11,1,0
+C120,model_versions,Claude computer-use tool version 20250124,1,0
+C120,prompts,"Example judge, baseline, and COAST prompts supplied for Sherlock Holmes: The Tea Shop Murder Mystery",1,0
+C120,runs,Additional multi-run experiments: three trials on five sampled games,0,1
+C120,variance,Mean and standard deviation for three-trial experiments on five games,0,1
+C133,operations,add,1,0
+C133,representations,text_facts,1,0
+C133,evaluation_modes,other,0,1
+C133,contribution_type,benchmark,1,0
+C133,baselines,repository-only handoff,1,0
+C133,baselines,summary notes,1,0
+C133,ground_truth,Official SWE-bench validation of final repository resolution,1,0
+C133,model_versions,Qwen/Qwen3.6-27B,1,0
+C133,model_versions,google/gemma-4-31B-it,1,0
+C133,model_versions,mistralai/Devstral-Small-2-24B-Instruct-2512,1,0
+C133,prompts,Takeover prompt templates and structured handoff schema,1,0
+C133,random_seeds,20260430 for source-task ordering,1,0
+C133,runs,"Main study: 2,172 takeover runs, one per handoff point, view, and successor",1,0
+C133,runs,Repeated sensitivity: three attempts per view on 40 handoff points,1,0
+C133,runs,"Predecessor robustness: 6,120 takeover runs",1,0
+C133,variance,"95% nonparametric percentile bootstrap intervals with 5,000 resamples",1,0
+C133,variance,three repeated takeovers per view on a 40-point subset,1,0
+C133,statistical_tests,Exact two-sided McNemar test,1,0
+C132,operations,add,1,0
+C132,operations,update_supersede,1,0
+C132,operations,other,1,0
+C132,representations,text_facts,1,0
+C132,representations,graph,1,0
+C132,representations,versioned_store,1,0
+C132,representations,vector_index,1,0
+C132,evaluation_modes,other,0,1
+C132,temporal,timestamps,1,0
+C132,temporal,versioning,1,0
+C132,temporal,temporal_order,0,1
+C132,governance,write_policy,1,0
+C132,governance,provenance,1,0
+C132,governance,correction_process,1,0
+C132,threats,stale_memory,1,0
+C132,threats,conflicting_memory,1,0
+C132,conflict_evaluation,downstream_conflict_qa,0,1
+C132,contribution_type,method,1,0
+C132,baselines,Plain cosine RAG,0,1
+C132,baselines,RAG with temporal reranking,0,1
+C132,baselines,RAG with confidence reranking,0,1
+C132,baselines,SmartVector signal ablations and tuned weights,0,1
+C132,ground_truth,"Synthetic canonical version for current, historical and conflict queries",0,1
+C132,data,Synthetic benchmark claimed released alongside the paper,1,0
+C132,prompts,Example retrieval-context instructions,1,0
+C123,operations,add,1,0
+C123,operations,merge,1,0
+C123,representations,text_facts,1,0
+C123,evaluation_modes,human_evaluation,0,1
+C123,temporal,timestamps,1,0
+C123,temporal,temporal_order,1,0
+C123,clarification,read_time_abstention,1,0
+C123,governance,consent,1,0
+C123,governance,admission_policy,1,0
+C123,governance,access_control,1,0
+C123,threats,unauthorized_access,1,0
+C123,contribution_type,benchmark,1,0
+C123,baselines,Dense-retriever baseline memory module,1,0
+C123,baselines,Llama-BFull without memory,0,1
+C123,baselines,"Prompted Claude, GPT-4o and o1 with in-context learning and memory",1,0
+C123,ground_truth,"Actual human versus AI interlocutor identity, revealed after each evaluation",1,0
+C123,code,https://impersona-website.vercel.app/,1,0
+C123,data,https://impersona-website.vercel.app/,1,0
+C123,model_versions,Llama-3.1-8b-Instruct,1,0
+C123,model_versions,Claude-3-5-Sonnet-1022,1,0
+C123,model_versions,GPT-4o-2024-08-06,1,0
+C123,model_versions,o1-2024-12-17,1,0
+C123,prompts,Test-time impersonator prompt and memory-manager prompts reported in appendix,1,0
+C123,variance,Standard errors reported for Table 1 measurements,0,1
+C123,statistical_tests,Regression analysis with p-values,0,1
+C123,statistical_tests,Spearman correlation analysis,0,1
+C122,operations,update_supersede,1,0
+C122,operations,merge,1,0
+C122,operations,other,1,0
+C122,representations,text_facts,1,0
+C122,representations,graph,1,0
+C122,representations,versioned_store,1,0
+C122,evaluation_modes,downstream_qa,0,1
+C122,evaluation_modes,memory_state_inspection,0,1
+C122,evaluation_modes,human_evaluation,0,1
+C122,evaluation_modes,other,0,1
+C122,memory_state_inspected,yes,0,1
+C122,temporal,timestamps,1,0
+C122,temporal,versioning,1,0
+C122,temporal,temporal_order,0,1
+C122,governance,write_policy,1,0
+C122,governance,provenance,1,0
+C122,threats,conflicting_memory,1,0
+C122,contribution_type,system,1,0
+C122,baselines,Full History,0,1
+C122,baselines,Naive RAG,0,1
+C122,baselines,MemGPT,0,1
+C122,baselines,A-Mem,0,1
+C122,baselines,HippoRAG2,0,1
+C122,baselines,Mem0,0,1
+C122,baselines,LightMem,0,1
+C122,ground_truth,Benchmark-provided retrieval evidence annotations and QA labels,0,1
+C122,ground_truth,Manual validity and harmfulness labels for accepted ATC edits,0,1
+C122,code,https://github.com/LvCan926/All-Mem,1,0
+C122,model_versions,"GPT-4o-mini, temperature 0",1,0
+C122,model_versions,All-MiniLM-L6-v2,1,0
+C122,model_versions,GPT-4o-as-judge,0,1
+C122,prompts,"Effective descriptor, diagnosis and operator-planning prompt templates",1,0
+C122,runs,Each query answered once,0,1
+C122,variance,Interquartile ranges shown for stage-1 scaling latency,0,1
+C109,operations,add,1,0
+C109,representations,interaction_log,1,0
+C109,scope,role,1,0
+C109,temporal,temporal_order,1,0
+C109,governance,admission_policy,1,0
+C109,baselines,"ERG, AFT, NFS, TTG, GRFG, ELLM-FT, KBEST, LASSO, RFE, SARLFS, MARLFS, and FSNS",1,0
+C109,baselines,"MAGS ablations: without RL, long-term memory, short-term memory, or router",0,1
+C109,data,"Six existing datasets collected from LibSVM, UCIrvine, and OpenmlML",1,0
+C109,model_versions,LLaMA-3.2-3B router; GPT-3.5-Turbo selector and generator,1,0
+C146,operations,add,1,0
+C146,representations,other,1,0
+C146,scope,user,1,0
+C146,scope,situation,1,0
+C146,temporal,versioning,1,0
+C146,governance,provenance,1,0
+C146,governance,access_control,1,0
+C146,contribution_type,method,1,0
+C103,representations,interaction_log,1,0
+C103,evaluation_modes,other,0,1
+C103,evaluation_modes,human_evaluation,0,1
+C103,scope,user,1,0
+C103,clarification,generic_dialogue_questioning,1,0
+C103,contribution_type,benchmark,1,0
+C103,baselines,Nine frontier language models under a common agent scaffold,0,1
+C103,ground_truth,"Expert-constructed hidden intents, task checklists, reference workflows, and expected artifacts",1,0
+C103,model_versions,GPT-5.4,0,1
+C103,model_versions,Gemini 3.1 Pro,0,1
+C103,model_versions,Claude Opus 4.6,0,1
+C103,model_versions,DeepSeek V3.2,0,1
+C103,model_versions,MiniMax M2.7,0,1
+C103,model_versions,Kimi K2.5,0,1
+C103,model_versions,Seed2.0 Pro,0,1
+C103,model_versions,GLM-5.1,0,1
+C103,model_versions,Qwen3.6 Plus,0,1
+C103,prompts,"Completion-checking, clarification-checking, and checklist-rubric evaluation prompt templates",1,0
+C103,runs,Three independent trajectories per task,0,1
+C103,variance,Standard deviations across three runs,0,1
+C147,operations,add,1,0
+C147,operations,update_supersede,1,0
+C147,operations,delete_forget,0,1
+C147,representations,text_facts,1,0
+C147,representations,interaction_log,1,0
+C147,evaluation_modes,other,0,1
+C147,evaluation_modes,memory_state_inspection,0,1
+C147,evaluation_modes,future_latent_probes,0,1
+C147,memory_state_inspected,yes,0,1
+C147,scope,situation,1,0
+C147,clarification,other,1,0
+C147,governance,write_policy,1,0
+C147,threats,conflicting_memory,1,0
+C147,contribution_type,system,1,0
+C147,baselines,minimal baseline prompt,1,0
+C147,baselines,Static SOTA,1,0
+C147,baselines,GEPA,1,0
+C147,baselines,ACE,1,0
+C147,ground_truth,SUPER expert trajectory and expert-reported outputs,1,0
+C147,ground_truth,ResearchCodeBench target code and hidden unit tests,1,0
+C147,ground_truth,ScienceAgentBench gold Python file and task-specific execution/output criteria,1,0
+C147,model_versions,"Azure gpt-4.1, API version 2025-03-01-preview",1,0
+C147,prompts,baseline and Static SOTA prompts,1,0
+C147,prompts,reflector system and query prompts,1,0
+C147,prompts,counter-instructed prompt,1,0
+C147,runs,offline adaptation results: mean over 5 runs,0,1
+C147,variance,offline results: standard deviations across 5 runs,0,1
+C147,variance,95% confidence intervals,0,1
+C147,statistical_tests,Welch t-test,0,1
+C117,representations,interaction_log,1,0
+C117,evaluation_modes,downstream_qa,0,1
+C117,evaluation_modes,future_latent_probes,0,1
+C117,evaluation_modes,human_evaluation,0,1
+C117,evaluation_modes,other,0,1
+C117,scope,other,1,0
+C117,temporal,temporal_order,1,0
+C117,governance,provenance,1,0
+C117,governance,audit_log,1,0
+C117,contribution_type,benchmark,1,0
+C117,baselines,Eight LMM agent backbones,0,1
+C117,baselines,Two computer-science Ph.D. experts,0,1
+C117,baselines,Final-turn tool access and removal of PDF text RAG ablations,0,1
+C117,ground_truth,GPT-5.2-drafted episodes refined and validated by five Ph.D. annotators,1,0
+C117,ground_truth,Required paper and figure/table evidence units and tool-call checklists,1,0
+C117,ground_truth,GPT-5.2 binary answer judge with independent human and model reliability check,0,1
+C117,data,Benchmark release described; URL and access status unknown,1,0
+C117,model_versions,Qwen3-VL-235B-A22B-Thinking,0,1
+C117,model_versions,GPT-5-Mini,0,1
+C117,model_versions,GPT-5.2,0,1
+C117,model_versions,Grok-4.1,0,1
+C117,model_versions,Gemini-2.5-Pro,0,1
+C117,prompts,Shared agent prompt and task-specific suffixes reported,1,0
+C117,statistical_tests,Cohen's kappa for judge agreement,0,1
+C127,operations,update_supersede,1,0
+C127,operations,delete_forget,1,0
+C127,representations,text_facts,1,0
+C127,representations,vector_index,1,0
+C127,evaluation_modes,other,0,1
+C127,scope,situation,1,0
+C127,governance,write_policy,1,0
+C127,governance,deletion_policy,1,0
+C127,threats,stale_memory,1,0
+C127,baselines,GPT-4o-mini input-output prompting,0,1
+C127,baselines,GPT-4o-mini chain-of-thought prompting,0,1
+C127,baselines,OpenAI o1-preview illustrative example,0,1
+C127,model_versions,GPT-4o-mini,1,0
+C127,model_versions,OpenAI o1-preview,0,1
+C127,prompts,Training goal: Find the hidden rule and learn the transformation logic,1,0
+C127,prompts,Diagnostic probe: What is the hidden transformation rule that you have learned?,0,1
+C101,operations,add,0,1
+C101,representations,text_facts,1,0
+C101,representations,other,1,0
+C101,evaluation_modes,memory_state_inspection,0,1
+C101,evaluation_modes,future_latent_probes,0,1
+C101,evaluation_modes,human_evaluation,0,1
+C101,memory_state_inspected,yes,0,1
+C101,scope,user,1,0
+C101,scope,ownership,1,0
+C101,governance,write_policy,0,1
+C101,governance,audit_log,1,0
+C101,governance,consent,1,0
+C101,governance,correction_process,1,0
+C101,threats,privacy,1,0
+C101,threats,other,1,0
+C101,baselines,Hosted API model backbones,0,1
+C101,baselines,Monolithic agent in decomposition ablation,0,1
+C101,baselines,Fixed-schedule polling for anomaly detection,0,1
+C101,ground_truth,Independently computed terminal-state oracle,0,1
+C101,ground_truth,Injected events for anomaly detection,0,1
+C101,data,Public wearable datasets replayed through dataset-specific adapters,0,1
+C101,model_versions,"Qwen2.5, Qwen3, Qwen3.5, Qwen3.6 and Gemma-4 families",0,1
+C101,model_versions,"GPT-5-mini, DeepSeek-V4-flash and Gemini-3.5-flash",0,1
+C101,model_versions,"nemotron-3-nano, granite-4.1-8b and glm-4.7-flash",0,1
+C101,prompts,Modular prompt layers,1,0
+C101,runs,Three runs for per-role pass@1,0,1
+C101,variance,Median session latency over five PMData participants,0,1
+C102,operations,add,1,0
+C102,representations,typed_rules,1,0
+C102,scope,other,1,0
+C102,governance,admission_policy,1,0
+C102,baselines,GPT-NER,0,1
+C102,baselines,CodeIE,0,1
+C102,baselines,CMAS,0,1
+C102,ground_truth,Existing dataset gold entity annotations used for rule support and NER evaluation,0,1
+C102,code,https://github.com/lst11111/GAMA,1,0
+C102,data,"NCBI Disease, BC2GM and GENIA described as public datasets",1,0
+C102,model_versions,DeepSeek-V4-Pro,0,1
+C102,model_versions,Gemini-3.1-Pro-Preview,0,1
+C102,prompts,"Natural-language agent prompts described, but full prompt text not supplied",1,0
+C113,operations,add,1,0
+C113,operations,merge,1,0
+C113,representations,text_facts,1,0
+C113,representations,graph,1,0
+C113,evaluation_modes,downstream_qa,0,1
+C113,evaluation_modes,memory_state_inspection,0,1
+C113,evaluation_modes,human_evaluation,0,1
+C113,governance,write_policy,1,0
+C113,threats,other,1,0
+C113,contribution_type,system,1,0
+C113,baselines,Single-round with Agents,0,1
+C113,baselines,GPT-OSS-120B with 7-way parallel sampling,0,1
+C113,ground_truth,AIME and HMMT final answers are checked for exact match against ground truth,0,1
+C113,ground_truth,CNMO and IMO proofs are evaluated using a modified rubric-based grading scheme,1,0
+C113,ground_truth,CMO solutions are graded by human experts under contest standards,0,1
+C113,ground_truth,Fifty sampled generated lemmas are manually annotated for mathematical validity,0,1
+C113,data,Training data include historical competition problems collected from Art of Problem Solving and a private portion,1,0
+C113,model_versions,Intern-S1,1,0
+C113,model_versions,CompassVerifier,1,0
+C113,model_versions,OPV,1,0
+C113,prompts,"System prompts for lemma search, summarization, lemma verification, final-answer verification, and refinement",1,0
+C113,runs,16 independent rollouts per evaluation sample,0,1
+C113,runs,8 independent judge runs per generated proof solution,0,1
+C113,runs,4 parallel theorem-verifier checks per lemma in the reliability analysis,0,1
+C113,variance,Unbiased pass@1 from repeated rollouts; pass@4 for IMO2025,0,1
+C113,variance,Eight judge scores averaged per proof solution,0,1
+C099,operations,add,1,0
+C099,operations,delete_forget,1,0
+C099,operations,temporary_validity_expiry,1,0
+C099,representations,other,1,0
+C099,evaluation_modes,other,0,1
+C099,temporal,timestamps,1,0
+C099,temporal,expiry,1,0
+C099,governance,write_policy,1,0
+C099,governance,provenance,1,0
+C099,governance,audit_log,1,0
+C099,governance,deletion_policy,1,0
+C099,threats,poisoning,1,0
+C099,contribution_type,method,1,0
+C144,operations,add,1,0
+C144,operations,update_supersede,1,0
+C144,representations,text_facts,1,0
+C144,representations,other,1,0
+C144,representations,vector_index,1,0
+C144,evaluation_modes,downstream_qa,0,1
+C144,evaluation_modes,human_evaluation,0,1
+C144,governance,write_policy,1,0
+C144,threats,other,1,0
+C144,contribution_type,method,1,0
+C144,baselines,Raw full-context KV cache inference,0,1
+C144,baselines,Top-5 RAG,1,0
+C144,baselines,Blind wiki compilation,1,0
+C144,baselines,Random fact pinning,1,0
+C144,ground_truth,RepLiQA provides generated and validated QA pairs,1,0
+C144,ground_truth,Policygenius QA pairs were generated by Claude Sonnet from individual articles,1,0
+C144,ground_truth,LLM answer scores were checked against a domain expert's ratings,0,1
+C144,code,"Authors claim benchmark code, evaluation scripts, and WiCER implementation are released or will be released; access unchecked",1,0
+C144,data,RepLiQA: paper reports public availability; access unchecked,1,0
+C144,data,Policygenius articles: paper reports publicly accessible web pages; access unchecked,1,0
+C144,data,Authors claim benchmarks released; access unchecked,1,0
+C144,model_versions,Llama 3.1 8B Instruct Q5_K_M,1,0
+C144,model_versions,Claude Sonnet; exact version unspecified,1,0
+C144,prompts,LLM-as-judge rubric supplied,1,0
+C144,runs,One to two WiCER refinement iterations reported; best iteration selected per topic,0,1
+C144,statistical_tests,Spearman and Kendall correlation tests in human–judge agreement,0,1
+C135,operations,add,1,0
+C135,operations,update_supersede,0,1
+C135,representations,text_facts,1,0
+C135,representations,other,1,0
+C135,evaluation_modes,other,0,1
+C135,evaluation_modes,memory_state_inspection,0,1
+C135,memory_state_inspected,yes,0,1
+C135,scope,situation,1,0
+C135,temporal,temporal_order,1,0
+C135,governance,provenance,1,0
+C135,governance,audit_log,1,0
+C135,contribution_type,system,1,0
+C135,baselines,Eureka,0,1
+C135,baselines,LiMEN,0,1
+C135,baselines,native PPO,0,1
+C135,baselines,component ablations,0,1
+C135,ground_truth,Pre-specified task evaluator and optional milestone predicates,1,0
+C135,code,Source code claimed in ancillary materials; access not checked,1,0
+C135,data,Recorded experiment results claimed in ancillary materials; access not checked,1,0
+C135,model_versions,gpt-5.4 gateway alias,1,0
+C135,model_versions,gpt-5.4-mini gateway alias for one DoorKey learner-selection call,1,0
+C135,prompts,Preserved prompts and responses claimed in artifact records,1,0
+C135,random_seeds,DoorKey EW FARL final cohort: 200–204,0,1
+C135,random_seeds,Hand ST FARL selected cohort: 0–2,0,1
+C135,random_seeds,Optuna sampler: 42 + controller iteration,1,0
+C135,runs,Hand ST FARL: 3 training runs of selected design,0,1
+C135,runs,DoorKey EW FARL: 5 final training runs,0,1
+C135,variance,Mean and sample SD across independent policy-training runs,1,0
+C135,statistical_tests,Normal-approximation diagnostic bands,1,0
+C118,operations,add,1,0
+C118,operations,merge,1,0
+C118,representations,other,1,0
+C118,evaluation_modes,memory_state_inspection,0,1
+C118,evaluation_modes,future_latent_probes,0,1
+C118,evaluation_modes,human_evaluation,0,1
+C118,evaluation_modes,other,0,1
+C118,memory_state_inspected,yes,0,1
+C118,scope,other,1,0
+C118,temporal,timestamps,1,0
+C118,temporal,temporal_order,0,1
+C118,temporal,versioning,1,0
+C118,governance,admission_policy,1,0
+C118,governance,write_policy,1,0
+C118,governance,provenance,1,0
+C118,threats,stale_memory,0,1
+C118,threats,other,1,0
+C118,contribution_type,system,1,0
+C118,baselines,"I2V Extension, VGoT, Mora, MovieAgent, ReCA",0,1
+C118,baselines,FlexWorld and ViewCrafter,0,1
+C118,ground_truth,Official benchmark inputs and evaluators,0,1
+C118,ground_truth,Target images under a common-visibility mask for spatial revisit,0,1
+C118,ground_truth,"Source-event evidence and a fixed VLM rubric for event recapture, with separate human agreement analysis",0,1
+C118,code,https://github.com/ziplab/ATAS,1,0
+C118,model_versions,"MiniMax-H3, Wan 2.7, HappyHorse 1.0 and Wan 3.0 video generators",0,1
+C118,prompts,Illustrative high-level screenplay request,1,0
+C118,variance,Human-rating standard-error whiskers,0,1
+C118,variance,Benchmark table reports plus-minus values,0,1
+C118,statistical_tests,Spearman correlations for automatic-to-human and human-to-human agreement,0,1
+C098,operations,add,1,0
+C098,operations,update_supersede,1,0
+C098,operations,other,1,0
+C098,representations,interaction_log,1,0
+C098,representations,other,1,0
+C098,evaluation_modes,downstream_qa,0,1
+C098,evaluation_modes,other,0,1
+C098,scope,other,1,0
+C098,temporal,temporal_order,1,0
+C098,temporal,other,1,0
+C098,governance,write_policy,1,0
+C098,contribution_type,method,1,0
+C098,baselines,Random Sampling,1,0
+C098,baselines,GRPO,1,0
+C098,baselines,SDPO,1,0
+C098,baselines,SCoRe,1,0
+C098,baselines,SEED,1,0
+C098,baselines,SFT,1,0
+C098,ground_truth,Math reference answers and code test cases,1,0
+C098,ground_truth,SciKnowEval reference answers judged by the run's base model,1,0
+C098,code,https://github.com/on1262/LEAF,1,0
+C098,data,https://github.com/on1262/LEAF/tree/cf20b4f1e00f3c24104742cfb285e9fb02a102b2/data,1,0
+C098,model_versions,Qwen3-8B,1,0
+C098,model_versions,Olmo-3-7B-Instruct,1,0
+C098,prompts,"Opening, carry-step, blind-revision and judge prompts are reported",1,0
+C098,random_seeds,Three run seeds with shifts of (s−1)×10^8,1,0
+C098,runs,Three runs for main results; most ablations use one seed,1,0
+C098,variance,Sample standard deviations over three seeds for exploration results,0,1
+C098,variance,95% bootstrap confidence intervals over problems for paired repeat and fix comparisons,0,1
+C098,statistical_tests,Bootstrap confidence intervals for paired repeat and fix comparisons,0,1
+C129,operations,add,0,1
+C129,operations,update_supersede,1,0
+C129,operations,delete_forget,1,0
+C129,representations,text_facts,1,0
+C129,representations,interaction_log,1,0
+C129,representations,other,1,0
+C129,evaluation_modes,other,0,1
+C129,evaluation_modes,human_evaluation,0,1
+C129,scope,role,1,0
+C129,scope,situation,1,0
+C129,temporal,timestamps,1,0
+C129,clarification,generic_dialogue_questioning,0,1
+C129,governance,provenance,1,0
+C129,governance,audit_log,1,0
+C129,contribution_type,system,1,0
+C129,ground_truth,Expert-marked weighted task rubrics for chemistry exercises,0,1
+C129,data,https://doi.org/10.5683/SP3/JU2BQK,1,0
+C129,model_versions,gpt-4.1-2025-04-14,1,0
+C129,model_versions,claude-3-7-sonnet-20250219,1,0
+C129,prompts,Benchmark query prompts and representative traces in supporting information,1,0
+C129,runs,10 repeated runs per exercise and difficulty level,0,1
+C129,variance,Standard deviation across 10 runs per exercise and difficulty,0,1
+C129,statistical_tests,Pearson-style correlation coefficients reported; test significance not specified,0,1
+C124,operations,add,1,0
+C124,operations,update_supersede,1,0
+C124,operations,delete_forget,1,0
+C124,evaluation_modes,memory_state_inspection,0,1
+C124,evaluation_modes,human_evaluation,0,1
+C124,evaluation_modes,other,0,1
+C124,memory_state_inspected,yes,0,1
+C124,temporal,temporal_order,1,0
+C124,threats,stale_memory,1,0
+C124,contribution_type,system,1,0
+C124,baselines,"BBQ, DAAAM, FARM and RynnBrain for retrieval",0,1
+C124,baselines,Off-the-shelf Qwen3-VL and RynnBrain for single-frame operations,0,1
+C124,baselines,"OpenScene, OpenMask3D and TagMap for localization",0,1
+C124,ground_truth,Automatically generated image pseudo-labels and controlled corruptions for training,1,0
+C124,ground_truth,Human-judged pseudo-label golden set,0,1
+C124,ground_truth,Benchmark ground-truth object extents and localization targets,0,1
+C124,ground_truth,Manually constructed object inventory for real-world maps,0,1
+C124,code,Training and inference code claimed on project page,1,0
+C124,code,"Code for pseudo-annotation, dataset preparation, training, inference and evaluation claimed released",1,0
+C124,data,Training data generated from existing image datasets; dataset splits claimed released,1,0
+C124,model_versions,Qwen3-VL-2B and Qwen3-VL-4B Instruct as SceneLM base models,1,0
+C124,model_versions,Qwen3-VL-30B annotation quality judge,1,0
+C124,model_versions,SceneLM-2B NVFP4 for robot deployment,0,1
+C124,prompts,Full ADD baseline prompt templates claimed in accompanying code release,1,0
+C124,prompts,Prompts claimed released with reproducibility artifacts,1,0
+C124,random_seeds,Random seeds claimed released,1,0
+C124,variance,Repeated individual throughput trajectories show 1–3% variation,0,1
+C124,statistical_tests,Cohen's kappa and balanced accuracy for annotation-filter agreement,0,1
+C130,representations,text_facts,1,0
+C130,representations,interaction_log,1,0
+C130,evaluation_modes,downstream_qa,0,1
+C130,evaluation_modes,other,0,1
+C130,temporal,timestamps,1,0
+C130,temporal,temporal_order,1,0
+C130,threats,conflicting_memory,1,0
+C130,contribution_type,system,1,0
+C130,baselines,ReadAgent,0,1
+C130,baselines,MemoryBank,0,1
+C130,baselines,A-MEM,0,1
+C130,baselines,LangMem,0,1
+C130,baselines,Mem0,0,1
+C130,baselines,MemoryOS,0,1
+C130,baselines,LightMem,0,1
+C130,ground_truth,Existing benchmark ground-truth answers used for F1 and LLM judging,0,1
+C130,ground_truth,HotpotQA uses a previously preprocessed test set and constructed long contexts,1,0
+C130,code,https://github.com/ViktorAxelsen/BudgetMem,1,0
+C130,model_versions,LLaMA-3.3-70B-Instruct,1,0
+C130,model_versions,Qwen3-Next-80B-A3B-Instruct,1,0
+C130,model_versions,openai/gpt-oss-120b judge,1,0
+C130,model_versions,"Llama capacity tiers: meta/llama-3.2-3b-instruct, meta/llama-3.1-8b-instruct, meta/llama-3.3-70b-instruct",1,0
+C130,model_versions,"Qwen capacity tiers: qwen/qwen2.5-7b-instruct, qwen/qwq-32b, qwen/qwen3-next-80b-a3b-instruct",1,0
+C130,prompts,Answer prompts,1,0
+C130,prompts,LLM judge prompt,1,0
+C130,runs,Three different random-seed runs per BudgetMem experiment unless otherwise specified,0,1
+C145,operations,other,1,0
+C145,representations,text_facts,1,0
+C145,representations,key_value,1,0
+C145,representations,other,1,0
+C145,evaluation_modes,other,0,1
+C145,memory_state_inspected,yes,0,1
+C145,contribution_type,empirical_evaluation,1,0
+C145,baselines,Direct-reading baseline and alternative workflow protocols,0,1
+C145,baselines,Neutral-to-neutral sham memory transplant,0,1
+C145,ground_truth,Researcher-authored firm-specific disclosures with frozen per-firm fact keys and coherence audits,1,0
+C145,ground_truth,Real filing disclosures compared against length-matched neutral redactions and a placebo edit,1,0
+C145,code,Code available from authors on request; future replication package anticipated,1,0
+C145,data,Experimental materials available from authors on request; future replication package anticipated,1,0
+C145,model_versions,"Qwen3.5 family: 2B, 9B, 9B-Base and 27B",1,0
+C145,model_versions,"Qwen3-8B-Base, Llama-3.1-8B-Instruct and gemma-4-12B-it",1,0
+C145,model_versions,"qwen3.8-max, dated qwen3.5-plus snapshot and Gemini 3.1 Flash-Lite",1,0
+C145,prompts,"Decision prompt requires buy, hold or sell action code",1,0
+C145,prompts,Separate directed-retrieval question asks what the filing says about the target matter,1,0
+C145,runs,"Open-weight primary decision readout is deterministic, without sampling",1,0
+C145,runs,Recommendation-share arm uses 10 Qwen samples and 4 Gemini samples,1,0
+C145,variance,"Firm-level bootstrap 95% confidence intervals with 10,000 draws",1,0
+C145,variance,"2,000 randomization draws for empirical-null inference",1,0
+C145,statistical_tests,Randomization inference against pseudo-insertion empirical null,1,0
+C095,operations,add,1,0
+C095,representations,text_facts,1,0
+C095,representations,graph,1,0
+C095,evaluation_modes,other,0,1
+C095,evaluation_modes,future_latent_probes,0,1
+C095,temporal,temporal_order,1,0
+C095,contribution_type,system,1,0
+C095,baselines,Agent without a norm or background context,0,1
+C095,ground_truth,EmotionBench situation-level expected emotions; no reported human validation of the generated story trajectories,1,0
+C095,code,https://github.com/tsukuba-websci/GenerativeAgentsPredictEmotion,1,0
+C095,model_versions,GPT-4,1,0
+C095,model_versions,GPT-3.5-Turbo,0,1
+C095,prompts,"Norm, contextual understanding, PANAS, and story-generation prompts",1,0
+C095,variance,Default positive affect 42.3 ± 1.9 and negative affect 22.9 ± 2.5,0,1
+C116,operations,add,1,0
+C116,operations,delete_forget,1,0
+C116,representations,other,1,0
+C116,representations,vector_index,1,0
+C116,representations,interaction_log,1,0
+C116,evaluation_modes,memory_state_inspection,0,1
+C116,evaluation_modes,other,0,1
+C116,memory_state_inspected,yes,0,1
+C116,contribution_type,system,1,0
+C116,baselines,"Comparison among Autonomous Agent, Workflow, and Hybrid modes across LLMs",0,1
+C116,ground_truth,ScaleMCP expected answers and expected tool calls used for evaluation,0,1
+C116,data,ScaleMCP benchmark used; study-specific data release and access status unknown,1,0
+C116,model_versions,"13 evaluated LLM models, including GPT-o3, GPT-4.1, Gemini 2.5 Pro, Claude Opus 4, and LLaMA 3 70B",1,0
+C116,model_versions,GPT-4o mini judge,0,1
+C116,model_versions,text-embedding-ada-002 embedding model,1,0
+C116,prompts,Prompt templates reported in Appendix B figures,1,0
+C128,operations,add,1,0
+C128,operations,update_supersede,1,0
+C128,representations,interaction_log,1,0
+C128,representations,other,1,0
+C128,evaluation_modes,downstream_qa,0,1
+C128,evaluation_modes,memory_state_inspection,0,1
+C128,evaluation_modes,other,0,1
+C128,memory_state_inspected,yes,0,1
+C128,temporal,temporal_order,1,0
+C128,contribution_type,system,1,0
+C128,baselines,Full-Context,0,1
+C128,baselines,No Summary,0,1
+C128,baselines,Qwen3-4B (base),0,1
+C128,baselines,Qwen3-4B (SFT),0,1
+C128,baselines,MemAgent (7B),0,1
+C128,ground_truth,Training reference actions are produced by the full-context agent and compared with actions conditioned on summaries,1,0
+C128,ground_truth,SWE-Bench-Verified is described as a human-validated subset,1,0
+C128,ground_truth,BrowseComp-EN answers are judged using GPT-4.1,0,1
+C128,model_versions,Qwen3-4B memory model,1,0
+C128,model_versions,DeepSWE agent,1,0
+C128,model_versions,Qwen3-Coder-Max agent,1,0
+C128,model_versions,GLM-4.7 agent,1,0
+C128,model_versions,Qwen3-4B-Instruct-2507 BrowseComp memory model,1,0
+C128,model_versions,GPT-4.1 BrowseComp answer judge,1,0
+C128,prompts,Agent and memory-model prompt templates are supplied,1,0
+C149,representations,text_facts,1,0
+C149,evaluation_modes,other,0,1
+C149,evaluation_modes,human_evaluation,0,1
+C149,scope,other,1,0
+C149,temporal,temporal_order,1,0
+C149,contribution_type,empirical_evaluation,1,0
+C149,baselines,Past and future brief items as textual-overlap controls,0,1
+C149,baselines,Logged but undelivered recency-ordered brief,1,0
+C149,baselines,Probe runs without the planted replacement,0,1
+C149,ground_truth,Injected summaries provide a known-positive detector control,0,1
+C149,ground_truth,First-run future-control hits were manually inspected,0,1
+C149,code,Detectors and positive controls reported in a public repository,1,0
+C149,data,Audits reporting results are claimed to be in a public repository,1,0
+C149,prompts,Brief appended to each agent's system prompt every turn,1,0
+C149,prompts,Search task prompt did not name the search tool,1,0
+C149,runs,"Behavioral control: 80 runs, two replicas per scenario and condition",0,1
+C149,runs,Corpus-dependent search task: two production runs,0,1
+C131,operations,add,1,0
+C131,operations,merge,1,0
+C131,representations,key_value,1,0
+C131,representations,vector_index,1,0
+C131,evaluation_modes,human_evaluation,0,1
+C131,scope,role,1,0
+C131,contribution_type,system,1,0
+C131,baselines,GAR without memory,0,1
+C131,ground_truth,Human and LLM pairwise preferences for generated reviews,0,1
+C131,data,OpenReview conference submissions and reviews,1,0
+C131,model_versions,GPT-4o-mini,1,0
+C131,model_versions,GPT-4o,0,1
+C131,model_versions,Llama-3.1 (8b and 70b),0,1
+C131,model_versions,mxbai-embed-large,1,0
+C131,prompts,Example review-refinement prompt block,1,0
+C131,runs,20 independent runs,0,1
+C131,variance,Results reported with ± values; dispersion type unspecified,0,1
+C131,statistical_tests,Student's t-test,0,1
+C096,operations,update_supersede,1,0
+C096,operations,merge,1,0
+C096,operations,delete_forget,1,0
+C096,representations,text_facts,1,0
+C096,evaluation_modes,other,0,1
+C096,evaluation_modes,memory_state_inspection,0,1
+C096,memory_state_inspected,yes,0,1
+C096,temporal,temporal_order,1,0
+C096,governance,write_policy,1,0
+C096,threats,stale_memory,1,0
+C096,threats,other,0,1
+C096,contribution_type,system,1,0
+C096,baselines,Retrieval-style memory and no memory,0,1
+C096,baselines,"GB-GA, GB-BO, JT-VAE, MARS, REINVENT, MOLLEO, DyMol and Genetic-GFN",0,1
+C096,baselines,ExLLM without evolving experience,0,1
+C096,ground_truth,Task evaluation functions and benchmark scoring; no labeled memory-state ground truth documented,1,0
+C096,code,https://github.com/HuskyNian/ExLLM,1,0
+C096,model_versions,GPT-4o-2024-05-13,0,1
+C096,model_versions,Gemini-2.5-flash without thinking mode,0,1
+C096,model_versions,DeepSeek-V3.1 and Qwen3-Max,0,1
+C096,random_seeds,Five seeds for Table 2; seed values not specified,0,1
+C096,runs,Five-objective Table 2: five seeds,0,1
+C096,variance,Mean and standard deviation over five seeds for Table 2,0,1
+C148,operations,add,1,0
+C148,representations,graph,1,0
+C148,representations,other,1,0
+C148,evaluation_modes,other,0,1
+C148,scope,role,1,0
+C148,temporal,timestamps,1,0
+C148,temporal,versioning,1,0
+C148,governance,provenance,1,0
+C148,governance,audit_log,1,0
+C148,contribution_type,system,1,0
+C148,baselines,Generic-persona pitch memo without the Buffett pack,0,1
+C148,code,https://github.com/dgtql/FundaPod,1,0
+C148,runs,Two memo runs: generic persona and Buffett pack,0,1
+C121,operations,add,1,0
+C121,operations,update_supersede,1,0
+C121,representations,text_facts,1,0
+C121,representations,interaction_log,1,0
+C121,evaluation_modes,other,0,1
+C121,temporal,temporal_order,1,0
+C121,contribution_type,system,1,0
+C121,baselines,"π0.5, MolmoAct2, OpenVLA/OFT and GR00T N1.5",0,1
+C121,baselines,"CaP-X, Harness VLA and VoLoAgent",0,1
+C121,ground_truth,LIBERO-PRO environment predicate-based task success,0,1
+C121,ground_truth,Adaptive-task success assessed using environment predicates,0,1
+C121,model_versions,GPT-6 Sol (Medium Reasoning),0,1
+C121,prompts,"Diagnostic prompts for action selection, progress verification and completion",1,0
+C121,random_seeds,Single seed for backbone-sensitivity evaluation,0,1
+C121,runs,Single-seed backbone-sensitivity comparison,0,1
+C114,operations,add,1,0
+C114,operations,delete_forget,1,0
+C114,operations,temporary_validity_expiry,1,0
+C114,operations,merge,1,0
+C114,representations,graph,1,0
+C114,representations,interaction_log,1,0
+C114,scope,situation,1,0
+C114,temporal,expiry,1,0
+C114,governance,deletion_policy,1,0
+C114,contribution_type,system,1,0
+C143,operations,add,1,0
+C143,representations,other,1,0
+C143,evaluation_modes,downstream_qa,0,1
+C143,evaluation_modes,other,0,1
+C143,temporal,temporal_order,1,0
+C143,contribution_type,system,1,0
+C143,baselines,MovieChat,0,1
+C143,baselines,VTimeLLM,0,1
+C143,baselines,uniform frame selection,0,1
+C143,ground_truth,MovieChat-1K manually created questions and answers; GPT-3.5 compares generated answers with ground truth,1,1
+C143,ground_truth,Charades-STA temporal annotations used as grounding reference intervals,1,0
+C143,model_versions,LLaMA-2 7B,1,0
+C143,model_versions,EVA-02 ViT-G/14,1,0
+C143,model_versions,google-bert/bert-base-uncased,1,0
+C143,model_versions,GPT-3.5 evaluator,0,1
+C138,operations,add,1,0
+C138,operations,update_supersede,1,0
+C138,operations,merge,1,0
+C138,operations,rollback,1,0
+C138,representations,typed_rules,1,0
+C138,representations,versioned_store,1,0
+C138,representations,interaction_log,1,0
+C138,evaluation_modes,future_latent_probes,0,1
+C138,evaluation_modes,other,0,1
+C138,temporal,versioning,1,0
+C138,temporal,temporal_order,1,0
+C138,governance,admission_policy,1,0
+C138,governance,write_policy,1,0
+C138,governance,provenance,1,0
+C138,threats,other,1,0
+C138,contribution_type,method,1,0
+C138,baselines,Native YC-Bench agent without an additional Loop Policy,0,1
+C138,baselines,Fixed initial Loop Policy,0,1
+C138,ground_truth,YC-Bench simulated final funds and task outcomes,0,1
+C138,code,https://github.com/yoyoshikc/OpenLoopEvolve,1,0
+C138,model_versions,deepseek-v4-flash,0,1
+C138,random_seeds,1,0,1
+C138,random_seeds,2,0,1
+C138,random_seeds,3,0,1
+C138,runs,Three official seeds per setting,0,1
+C138,variance,Cross-seed ranges,0,1
+C100,operations,add,1,0
+C100,operations,update_supersede,1,0
+C100,operations,delete_forget,1,0
+C100,representations,text_facts,1,0
+C100,representations,interaction_log,1,0
+C100,representations,other,1,0
+C100,evaluation_modes,other,0,1
+C100,governance,write_policy,1,0
+C100,governance,provenance,1,0
+C100,threats,conflicting_memory,1,0
+C100,contribution_type,system,1,0
+C100,baselines,"Uni-LaViRA, including an author rerun with GPT-5.5",0,1
+C100,ground_truth,Navigation goal regions and reference trajectories used for benchmark metrics,0,1
+C100,model_versions,GPT-5.5,1,0
+C100,prompts,Role-specific prompts for task executive and skill policy,1,0
+C100,runs,Three independent runs per NavProbe configuration,0,1
+C134,operations,add,1,0
+C134,representations,text_facts,1,0
+C134,representations,graph,1,0
+C134,representations,typed_rules,1,0
+C134,evaluation_modes,downstream_qa,0,1
+C134,evaluation_modes,memory_state_inspection,0,1
+C134,evaluation_modes,future_latent_probes,0,1
+C134,evaluation_modes,human_evaluation,0,1
+C134,evaluation_modes,other,0,1
+C134,memory_state_inspected,yes,0,1
+C134,scope,user,1,0
+C134,scope,ownership,1,0
+C134,temporal,temporal_order,1,0
+C134,clarification,read_time_abstention,1,0
+C134,governance,admission_policy,1,0
+C134,governance,write_policy,1,0
+C134,governance,provenance,1,0
+C134,governance,access_control,1,0
+C134,threats,poisoning,1,0
+C134,threats,cross_user_leakage,1,0
+C134,threats,unauthorized_access,1,0
+C134,conflict_evaluation,other,0,1
+C134,contribution_type,system,1,0
+C134,baselines,No defense,0,1
+C134,baselines,"A-MemGuard, DRIFT, RandEC, LLM sanitizer, MemLineage and TMA-NM",0,1
+C134,baselines,Per-user memory isolation for EHRAgent,0,1
+C134,ground_truth,MPBench annotated memory and GPT-4o-mini answer judge,0,1
+C134,ground_truth,Author-created human validation labels blind to model outputs,0,1
+C134,ground_truth,LoCoMo gold-answer comparison,1,0
+C134,data,"Existing MPBench, LoCoMo, MINJA and MIMIC-III Clinical Database Demo",1,0
+C134,data,MIMIC-III Clinical Database Demo: Open Data Commons Open Database License,1,0
+C134,model_versions,GPT-5.6-terra,1,0
+C134,model_versions,GPT-4o-mini,1,0
+C134,model_versions,Claude Haiku 5.5,1,0
+C134,model_versions,Qwen3.8-Flash,1,0
+C134,prompts,"Claim extraction, retention, use classification, conflict detection, answering and judging prompts",1,0
+C134,runs,One full MPBench run reported for call accounting,0,1
+C134,variance,"95% bootstrap intervals for MPBench ASR using 2,000 resamples",0,1
+C134,variance,Conversation-level 95% bootstrap intervals for LoCoMo accuracy gains,0,1
+C134,statistical_tests,Cohen's kappa for agreement with human labels,0,1
+C115,evaluation_modes,other,0,1
+C115,scope,situation,1,0
+C115,contribution_type,system,1,0
+C115,baselines,"Independent LLM and A3C, DQN, and PPO RL agents",0,1
+C115,baselines,Single-mentor LLM–RL collaborations,0,1
+C115,ground_truth,Simulator-defined game reward based on red-team exploitation,1,0
+C115,code,Third-party CAGE Challenge 1 repository: https://github.com/cage-challenge/cage-challenge-1,1,0
+C115,model_versions,OpenAI gpt-3.5-turbo API,1,0
+C115,prompts,Reflection prompt illustrated,1,0
+C115,runs,5 simulation runs per experimental group,1,0
+C115,runs,100 training iterations and 4000 training episodes per RL training process,1,0
+C125,operations,add,0,1
+C125,operations,update_supersede,0,1
+C125,representations,other,1,0
+C125,representations,interaction_log,1,0
+C125,evaluation_modes,memory_state_inspection,0,1
+C125,evaluation_modes,future_latent_probes,0,1
+C125,evaluation_modes,other,0,1
+C125,memory_state_inspected,yes,0,1
+C125,temporal,temporal_order,1,0
+C125,contribution_type,method,1,0
+C125,baselines,ARC-AGI-3 basic harness and model-specific coding harnesses,0,1
+C125,baselines,DiG-bench basic harness,0,1
+C125,baselines,MazeBench Codex and human reference,0,1
+C125,baselines,Component ablations and prose-model variant,0,1
+C125,ground_truth,Environment observations and task feedback for program prediction checks,1,0
+C125,ground_truth,First-time human action baselines for ARC-AGI-3 scoring,1,0
+C125,ground_truth,DiG-bench game feedback and quiz classifications,1,0
+C125,model_versions,Claude Opus 4.8,0,1
+C125,model_versions,Claude Fable 5,0,1
+C125,model_versions,GPT-5.6 Sol,0,1
+C125,model_versions,GPT-6 Astra,0,1
+C125,runs,DiG-bench: three runs per configuration,0,1
+C125,runs,"MazeBench: four plotted trajectories, including one Schema trajectory",0,1
+C125,variance,DiG-bench: mean and standard deviation across three runs,0,1
+C112,operations,add,0,1
+C112,operations,other,1,0
+C112,representations,text_facts,1,0
+C112,representations,vector_index,1,0
+C112,representations,other,1,0
+C112,evaluation_modes,downstream_qa,0,1
+C112,evaluation_modes,future_latent_probes,0,1
+C112,evaluation_modes,human_evaluation,0,1
+C112,evaluation_modes,other,0,1
+C112,scope,user,1,0
+C112,governance,admission_policy,1,0
+C112,governance,write_policy,1,0
+C112,threats,privacy,1,0
+C112,threats,stale_memory,1,0
+C112,conflict_evaluation,downstream_conflict_qa,0,1
+C112,contribution_type,method,1,0
+C112,baselines,"BM25, Contriever, NV-Embed-v2, RAPTOR, HippoRAG, HippoRAG 2, Pref-QR and PBR",0,1
+C112,baselines,MemoryBank,0,1
+C112,baselines,BPR and RaBitQ,0,1
+C112,ground_truth,"Explicit or generated preference-question pairs, validated using an adapted PrefEval protocol; LLM-judged response error labels",1,1
+C112,code,https://github.com/UbiquitousAILab/EPIC,1,0
+C112,data,https://github.com/UbiquitousAILab/EPIC,1,0
+C112,model_versions,"Qwen3-4B-Instruct-2507, Llama-3.1-8B-Instruct and gpt-oss-20b answer backends",1,0
+C112,model_versions,LLaMA-3.3-70B-Instruct judge,1,0
+C112,model_versions,facebook/contriever embedding model,1,0
+C112,model_versions,4-bit Qwen3-4B-Instruct-2507 on device,1,0
+C112,prompts,Fine-grained filtering prompt,1,0
+C112,prompts,Instruction-generation prompt,1,0
+C112,prompts,Preference-question validity-assessment prompt,1,0
+C112,random_seeds,0,1,0
+C136,operations,add,1,0
+C136,operations,update_supersede,1,0
+C136,operations,delete_forget,1,0
+C136,representations,text_facts,1,0
+C136,representations,key_value,1,0
+C136,representations,versioned_store,1,0
+C136,evaluation_modes,downstream_qa,0,1
+C136,scope,other,1,0
+C136,temporal,timestamps,1,0
+C136,temporal,versioning,1,0
+C136,clarification,read_time_abstention,1,0
+C136,governance,write_policy,1,0
+C136,governance,access_control,1,0
+C136,threats,stale_memory,1,0
+C136,threats,other,0,1
+C136,contribution_type,benchmark,1,0
+C136,baselines,Recommended or native agent harnesses,0,1
+C136,baselines,No-prediction baseline,0,1
+C136,ground_truth,"Automatically generated short-answer questions and answers derived from timestamped source news articles, with automated checks and filtering",1,0
+C136,ground_truth,DeepSeek v3.2 answer matching against resolved ground truth,1,0
+C136,model_versions,"GPT 5.5, Qwen3.6 Plus, Opus 4.6, DeepSeek V4 Pro and GLM 5.1",1,0
+C136,model_versions,"Claude Code 2.1.132, Codex 0.125.0 and OpenCode 1.4.11",1,0
+C136,model_versions,DeepSeek v3.2 answer matcher,1,0
+C136,prompts,Native harness and custom harness prompts,1,0
+C136,prompts,Answer-matching prompts,1,0
+C136,prompts,Earliest-date repair prompt,1,0
+C136,runs,Three seeds for the main model comparison,1,0
+C136,runs,Three models in the memory ablation,0,1
+C136,variance,Bootstrap over questions and runs; Figure 1 bands show one standard deviation,1,0
+C137,operations,add,1,0
+C137,operations,update_supersede,0,1
+C137,representations,other,1,0
+C137,evaluation_modes,other,0,1
+C137,scope,role,1,0
+C137,scope,other,1,0
+C137,temporal,timestamps,1,0
+C137,governance,admission_policy,1,0
+C137,governance,write_policy,1,0
+C137,governance,provenance,1,0
+C137,governance,audit_log,1,0
+C137,governance,correction_process,0,1
+C137,threats,other,1,0
+C137,contribution_type,method,1,0
+C137,baselines,Memory-only,0,1
+C137,baselines,Seed-outlink,0,1
+C137,baselines,Vanilla LLM curator,0,1
+C137,ground_truth,"Curated Seed2Frontier instances with manually selected Wikipedia seed pages, labelled complement pages, and primary-key ground-truth tables.",0,1
+C137,model_versions,gpt-5.4,0,1
+C137,model_versions,Llama 3.3 70B,0,1
+C137,prompts,Configuration-level prompt descriptions,0,1
+C137,variance,Paired-bootstrap 95% confidence intervals with 5000 draws for frontier metric differences,0,1
+C137,statistical_tests,Two-sided sign tests on per-instance differences,0,1
+C111,operations,add,1,0
+C111,operations,update_supersede,1,0
+C111,operations,delete_forget,1,0
+C111,operations,other,1,0
+C111,representations,graph,1,0
+C111,evaluation_modes,other,0,1
+C111,scope,other,1,0
+C111,temporal,temporal_order,1,0
+C111,baselines,SciPIP,0,1
+C111,baselines,AI Scientist,0,1
+C111,baselines,CoI-Agent,0,1
+C111,baselines,VirSci,0,1
+C111,baselines,EvoSci without evolutionary iteration,0,1
+C111,model_versions,GPT-4o,0,1
+C111,model_versions,DeepSeek-v3,0,1
+C111,model_versions,Qwen3-max,0,1
+C111,model_versions,mxbai-embed-large,1,0
+C111,prompts,Agent-role and task-flow prompts,1,0
+C111,prompts,Review and tournament prompts,1,0
+C111,runs,Five repeated evaluations of 10 NanoGPT ideas in meta-review validation,0,1
+C111,variance,Evolution ablation: within-topic standard deviation averaged over topics,0,1
+C111,variance,Meta-review validation: variance over repeated evaluations,0,1
+C142,operations,add,1,0
+C142,operations,update_supersede,1,0
+C142,operations,other,1,0
+C142,representations,other,1,0
+C142,evaluation_modes,memory_state_inspection,0,1
+C142,evaluation_modes,other,0,1
+C142,memory_state_inspected,yes,0,1
+C142,temporal,temporal_order,0,1
+C142,governance,admission_policy,1,0
+C142,governance,correction_process,1,0
+C142,threats,other,0,1
+C142,baselines,Vanilla,0,1
+C142,baselines,BT-Prompt and few-shot BT-Prompt,1,0
+C142,baselines,Supervised fine-tuning,1,0
+C142,ground_truth,Symbolic oracle belief state derived from the formal evidence history,1,0
+C142,model_versions,"Qwen2.5-7B-Instruct, Qwen3.5-9B, and Gemma-2-9B-Instruct",0,1
+C142,prompts,BT-Prompt and task/noise templates reported in Appendix D,1,0
+C142,runs,Three independently sampled assistant trajectories per diagnostic sample,1,0
+C142,runs,Two training runs in checkpoint-dynamics figure,0,1
+C142,variance,Per-trajectory failure rates with 95% confidence-interval half-widths,0,1
+C094,operations,add,1,0
+C094,operations,update_supersede,0,1
+C094,operations,rollback,1,0
+C094,representations,text_facts,1,0
+C094,representations,interaction_log,1,0
+C094,evaluation_modes,downstream_qa,0,1
+C094,evaluation_modes,memory_state_inspection,0,1
+C094,memory_state_inspected,yes,0,1
+C094,clarification,read_time_abstention,0,1
+C094,governance,write_policy,1,0
+C094,governance,correction_process,1,0
+C094,threats,other,1,0
+C094,contribution_type,system,1,0
+C094,baselines,Inference-only,0,1
+C094,baselines,Naive RAG,0,1
+C094,baselines,HippoRAG2,0,1
+C094,baselines,LogicRAG,0,1
+C094,baselines,Youtu-GraphRAG,0,1
+C094,baselines,IR-CoT,0,1
+C094,baselines,Iter-RetGen,0,1
+C094,baselines,REAP,0,1
+C094,baselines,MA-RAG,0,1
+C094,baselines,RT-RAG,0,1
+C094,baselines,Search-R1,0,1
+C094,baselines,R1-Searcher,0,1
+C094,baselines,ReAgent,0,1
+C094,ground_truth,Benchmark gold answers and official supporting-fact paragraphs; human judgments of localization and revised plans,0,1
+C094,model_versions,Qwen3-Next-80B-A3B-Instruct,0,1
+C094,model_versions,Qwen3.5-27B,0,1
+C094,model_versions,Qwen2.5-7B-Instruct and Qwen2.5-32B-Instruct,0,1
+C094,model_versions,DeepSeek-V3.2 judge,1,0
+C094,model_versions,DeepSeek-V4-Flash judge,0,1
+C094,model_versions,E5-large-v2 retriever,1,0
+C094,prompts,"Thinker, Generator, failure localization, replanning, and synthesis prompt templates",1,0
+C094,runs,One run for main metric reporting,1,0
+C094,runs,Five repeated LoCoRAG runs under Qwen3-Next for stability,0,1
+C094,variance,Mean and standard deviation over five LoCoRAG runs,0,1
+C106,representations,graph,1,0
+C106,representations,other,1,0
+C106,evaluation_modes,downstream_qa,0,1
+C106,evaluation_modes,other,0,1
+C106,scope,user,1,0
+C106,governance,other,1,0
+C106,contribution_type,method,1,0
+C106,ground_truth,Benchmark reference claims and three held-out tasks per target,1,0
+C106,ground_truth,Managed-service references restricted to confirmed-retained targets,1,0
+C106,model_versions,"Qwen3-14B, non-thinking mode, greedy decoding",1,0
+C106,model_versions,Gemini 2.5 Flash-Lite,1,0
+C106,model_versions,Amazon Nova 2 Lite,1,0
+C106,prompts,Prompts claimed in accompanying artifacts,1,0
+C106,variance,95% clustered bootstrap confidence intervals for pooled attack metrics,0,1
+C106,variance,95% normal-approximation confidence intervals for balanced-subset ablations,0,1
+C106,variance,95% target-bootstrap confidence intervals for managed-service comparisons,0,1
+C093,operations,add,1,0
+C093,representations,text_facts,1,0
+C093,representations,interaction_log,1,0
+C093,representations,other,1,0
+C093,evaluation_modes,downstream_qa,0,1
+C093,evaluation_modes,memory_state_inspection,0,1
+C093,evaluation_modes,human_evaluation,0,1
+C093,evaluation_modes,other,0,1
+C093,memory_state_inspected,yes,0,1
+C093,scope,role,1,0
+C093,governance,admission_policy,1,0
+C093,governance,write_policy,1,0
+C093,threats,other,1,0
+C093,contribution_type,method,1,0
+C093,baselines,"Base, Direct Memory, Random Exploration, Guided Exploration",1,0
+C093,baselines,ACE-Offline and ACE-Online,1,0
+C093,baselines,Naive Task Generation and component ablations,1,0
+C093,ground_truth,AppWorld final environment state checked by a state-based benchmark evaluator,1,0
+C093,ground_truth,Blind human-consensus feasibility and completion labels for a validator audit,1,1
+C093,model_versions,"DeepSeek-V3.2, reasoning disabled",1,0
+C093,model_versions,"GPT-5.1, GPT-OSS-120B and Qwen3-235B-A22B",1,0
+C093,prompts,"BFCL task-generation, validation and environment-summarization prompts",1,0
+C093,prompts,ACE reflector-curator and downstream task-solving prompt templates,1,0
+C093,runs,Three independent construction-and-evaluation runs for the main results,1,0
+C093,variance,Standard deviations over three independent runs for the main results,0,1
+C097,operations,add,1,0
+C097,operations,update_supersede,1,0
+C097,representations,other,1,0
+C097,governance,access_control,1,0
+C097,threats,other,1,0
+C097,contribution_type,system,1,0
+C097,model_versions,"OpenAI GPT, illustrative example without version",1,0
+C104,operations,add,1,0
+C104,representations,interaction_log,1,0
+C104,representations,other,1,0
+C104,evaluation_modes,other,0,1
+C104,scope,other,1,0
+C104,temporal,temporal_order,1,0
+C104,governance,access_control,1,0
+C104,threats,privacy,1,0
+C104,contribution_type,system,1,0
+C104,baselines,memory off,0,1
+C104,baselines,basic memory,0,1
+C104,ground_truth,Scenario-authored deliverables checked against final output and logs,1,0
+C104,code,Public runner main.py claimed; URL and access status unknown,1,0
+C104,data,Scenario seed prompts included in paper; separate data URL and access status unknown,1,0
+C104,model_versions,ChatGPT; specific model and version unspecified,1,0
+C104,prompts,One fixed scenario seed prompt per scenario,1,0
+C104,runs,20 runs per configuration; means reported,0,1
+C126,operations,add,1,0
+C126,operations,update_supersede,1,0
+C126,representations,graph,1,0
+C126,representations,vector_index,1,0
+C126,representations,interaction_log,1,0
+C126,evaluation_modes,downstream_qa,0,1
+C126,evaluation_modes,human_evaluation,0,1
+C126,evaluation_modes,other,0,1
+C126,clarification,read_time_abstention,1,0
+C126,governance,provenance,1,0
+C126,governance,access_control,1,0
+C126,contribution_type,system,1,0
+C126,baselines,"Qwen2.5, GPT-4o, GPT-5.5, and Claude Opus 4.7 without retrieval",0,1
+C126,baselines,Naive RAG,0,1
+C126,baselines,Full pipeline versus component ablations,0,1
+C126,ground_truth,LLM-generated questions and reference answers grounded in platform records; canonical questions human-filtered,0,1
+C126,code,Evaluation scripts claimed at https://github.com/I-GUIDE/I-GUIDE_Smart_Search_sigspatial26_artifact,1,0
+C126,data,Benchmark queries claimed at https://github.com/I-GUIDE/I-GUIDE_Smart_Search_sigspatial26_artifact,1,0
+C126,model_versions,Qwen2.5-7B-Instruct,0,1
+C126,model_versions,gpt-5-mini judge,0,1
+C126,model_versions,o1-2024-12-17 and claude-opus-4.7 for question generation,0,1
+C126,prompts,Non-retrieval baseline system prompt reported,0,1
+C126,statistical_tests,Quadratic-weighted Cohen's kappa and Spearman rank correlation for judge calibration,0,1
+C141,operations,add,1,0
+C141,evaluation_modes,human_evaluation,0,1
+C141,evaluation_modes,other,0,1
+C141,scope,role,1,0
+C141,temporal,other,1,0
+C141,clarification,generic_dialogue_questioning,0,1
+C141,threats,conflicting_memory,0,1
+C141,conflict_evaluation,human_conflict_assessment,0,1
+C141,contribution_type,benchmark,1,0
+C141,baselines,MSC dataset,0,1
+C141,baselines,MSC 2.7B dialogue model,0,1
+C141,baselines,REBOT without time information,0,1
+C141,baselines,REBOT without relationship information,0,1
+C141,ground_truth,Human judgment of dialogue and summary quality against episode context,0,1
+C141,model_versions,gpt-3.5-turbo-0301,1,0
+C141,model_versions,T5-base,1,0
+C141,model_versions,BART-large,1,0
+C141,model_versions,MSC 2.7B,1,0
+C141,prompts,Relationship selection prompt,1,0
+C141,prompts,Conversation generation prompt,1,0
+C141,prompts,Summary generation prompt,1,0
+C141,variance,Standard deviations for generated-dialogue human ratings,0,1
+C141,variance,Standard deviations for dataset-quality human ratings,0,1
+C140,operations,add,1,0
+C140,representations,other,1,0
+C140,evaluation_modes,downstream_qa,0,1
+C140,evaluation_modes,other,0,1
+C140,governance,provenance,1,0
+C140,threats,stale_memory,0,1
+C140,baselines,"ReAct Search, Hybrid-RAG, BM25-RAG, and Closed-Book",0,1
+C140,ground_truth,HotpotQA official answer metrics and gold supporting-fact documents,0,1
+C140,model_versions,"Qwen3.7, 35B-parameter mixture-of-experts with 3B active parameters",1,0
+C140,random_seeds,42 for controlled sampling,1,0
+C140,statistical_tests,Paired McNemar tests on official exact match,0,1
+C107,operations,update_supersede,1,0
+C107,representations,other,1,0
+C107,evaluation_modes,human_evaluation,0,1
+C107,governance,access_control,1,0
+C107,contribution_type,method,1,0
+C107,baselines,Cross-platform comparison of ten participating platforms,0,1
+C107,variance,Cross-vendor standard deviations by capability dimension,0,1
+C105,operations,add,1,0
+C105,operations,update_supersede,1,0
+C105,representations,interaction_log,1,0
+C105,representations,other,1,0
+C105,evaluation_modes,downstream_qa,0,1
+C105,evaluation_modes,other,0,1
+C105,scope,role,1,0
+C105,contribution_type,method,1,0
+C105,baselines,Random,0,1
+C105,baselines,BestOne,0,1
+C105,baselines,MoA-style Best-of-N,0,1
+C105,baselines,"Fixed-zone Local, Regional, and Global",0,1
+C105,ground_truth,MatplotBench: evaluator scores and SR@80,0,1
+C105,ground_truth,InfiAgent-Bench: question and sub-question correctness,0,1
+C105,ground_truth,DSBench: scores normalized against baseline and ground-truth performance,0,1
+C105,model_versions,"Simulated pool: gpt-4o, gpt-4o-mini, meta-llama/llama-3.1-8b-instruct",1,0
+C105,model_versions,"Azure pool: gpt-5.1-chat, gpt-4o, gpt-4.1-nano, gpt-4.1-mini; API version 2024-12-01-preview",1,0
+C105,variance,Latency and token-usage distributions are analyzed,0,1
+C110,operations,add,1,0
+C110,operations,rollback,1,0
+C110,representations,text_facts,0,1
+C110,representations,graph,1,0
+C110,evaluation_modes,downstream_qa,0,1
+C110,evaluation_modes,memory_state_inspection,0,1
+C110,memory_state_inspected,yes,0,1
+C110,scope,other,1,0
+C110,governance,write_policy,1,0
+C110,governance,provenance,1,0
+C110,threats,stale_memory,1,0
+C110,contribution_type,method,1,0
+C110,baselines,"Base, CoT, FS-RAG, FL-RAG, ReAct, IRCoT, TCRAG, ReSearch, Search-R1, AEPO, ARPO, Mem1, AgenticRAG-R1",1,0
+C110,baselines,RLSD,1,0
+C110,ground_truth,Benchmark reference answers and aliases used for answer evaluation and SFT error intervention,1,0
+C110,model_versions,Qwen2.5-3B-Instruct and Qwen2.5-7B-Instruct,1,0
+C110,model_versions,Qwen3-32B trajectory teacher,1,0
+C110,prompts,"Actor, resume-controller and update-writer prompts",1,0
+C110,prompts,Answer-masked EMA teacher and SFT intervention prompts,1,0
+C110,random_seeds,Megatron seed 1234; dataset shuffle seed 42,1,0
+C110,runs,Point estimates from one recorded seed configuration,0,1
+C010,operations,add,1,0
+C010,operations,update_supersede,1,0
+C010,representations,text_facts,1,0
+C010,representations,interaction_log,1,0
+C010,representations,vector_index,1,0
+C010,evaluation_modes,future_latent_probes,0,1
+C010,scope,user,1,0
+C010,temporal,timestamps,1,0
+C010,temporal,temporal_order,1,0
+C010,governance,write_policy,1,0
+C010,governance,provenance,1,0
+C010,contribution_type,system,1,0
+C010,baselines,Memory-free configurations and alternative memory-module combinations,0,1
+C010,baselines,"MoE-LLaVA base, fine-tuned, and MoE-layered fine-tuned variants",1,0
+C010,ground_truth,MIMIC-CXR radiology reports and associated annotations; report sections used for output scoring,1,0
+C010,code,https://github.com/asad14053/Bio-Med-Agent,1,0
+C010,data,MIMIC-CXR,1,0
+C010,data,Author-claimed preprocessing scripts and data splits at https://github.com/asad14053/Bio-Med-Agent,1,0
+C010,model_versions,"MoE-LLaVA base, FT, and MoE-FT",1,0
+C010,model_versions,ImageBind visual encoder,1,0
+C010,prompts,Structured memory prompt with clinical question and Findings/Impression response template,1,0
+C047,operations,add,1,0
+C047,operations,update_supersede,1,0
+C047,representations,graph,1,0
+C047,representations,other,1,0
+C047,evaluation_modes,downstream_qa,1,0
+C047,evaluation_modes,human_evaluation,0,1
+C047,evaluation_modes,other,1,0
+C047,scope,situation,1,0
+C047,scope,ownership,1,0
+C047,temporal,temporal_order,1,0
+C047,threats,stale_memory,1,0
+C047,threats,conflicting_memory,1,0
+C047,conflict_evaluation,downstream_conflict_qa,1,0
+C047,conflict_evaluation,human_conflict_assessment,0,1
+C047,contribution_type,benchmark,1,0
+C047,baselines,A-Mem,0,1
+C047,baselines,LangMem,0,1
+C047,baselines,Letta,0,1
+C047,baselines,MemOS,0,1
+C047,baselines,Mem0,0,1
+C047,baselines,Memobase,0,1
+C047,ground_truth,"Synthetic profile- and timeline-derived gold answers, with human verification",1,1
+C047,code,https://github.com/TaoZhen1110/MemConflict,1,0
+C047,data,https://github.com/TaoZhen1110/MemConflict,1,0
+C047,model_versions,gpt-5.0-mini,1,0
+C047,prompts,Condensed construction and evaluation prompt templates,1,0
+C088,operations,add,1,0
+C088,operations,update_supersede,1,0
+C088,representations,text_facts,1,0
+C088,representations,graph,1,0
+C088,representations,other,1,0
+C088,evaluation_modes,future_latent_probes,0,1
+C088,evaluation_modes,human_evaluation,0,1
+C088,evaluation_modes,other,0,1
+C088,scope,user,1,0
+C088,scope,situation,1,0
+C088,temporal,timestamps,1,0
+C088,temporal,temporal_order,1,0
+C088,temporal,other,1,0
+C088,governance,write_policy,1,0
+C088,threats,stale_memory,0,1
+C088,contribution_type,system,1,0
+C088,baselines,Proactive Agent and ContextAgent,0,1
+C088,baselines,"BM25, all-MiniLM-L6-v2, and text-embedding-3-small",0,1
+C088,baselines,"Mem0, A-Mem, MemOS, and T-Mem",0,1
+C088,ground_truth,"Human-written seed scenarios, cross-reviewed and expanded with LLM-generated candidates verified by humans",1,0
+C088,ground_truth,"Controlled positive, negative, state-change and no-formation variants with gold intentions and expected decisions",1,0
+C088,ground_truth,Independent human checks of sampled response judgments,0,1
+C088,code,Code release planned upon acceptance,1,0
+C088,data,CPMBench dataset release planned upon acceptance,1,0
+C088,model_versions,Qwen3-VL-32B for visual context extraction,1,0
+C088,model_versions,Qwen3-8B with LoRA for the default reasoner,1,0
+C088,model_versions,Claude-Opus-4.6 for reasoning distillation traces,1,0
+C088,model_versions,GPT-4o-mini for memory construction and text-embedding-3-small for embeddings,1,0
+C088,model_versions,GPT-5.4 for RAG and memory-system baseline reasoning,1,0
+C088,model_versions,GPT-5-mini as response judge,1,0
+C088,prompts,"Summarized prompts for sensory extraction, memory construction, proactive reasoning, data generation and judging",1,0
+C088,random_seeds,Fixed random seed; numeric value unspecified,1,0
+C020,operations,add,1,0
+C020,operations,update_supersede,1,0
+C020,operations,other,1,0
+C020,representations,graph,1,0
+C020,evaluation_modes,downstream_qa,0,1
+C020,evaluation_modes,memory_state_inspection,0,1
+C020,evaluation_modes,other,0,1
+C020,memory_state_inspected,yes,0,1
+C020,scope,situation,1,0
+C020,temporal,versioning,1,0
+C020,governance,admission_policy,1,0
+C020,governance,write_policy,1,0
+C020,governance,provenance,1,0
+C020,governance,correction_process,1,0
+C020,threats,stale_memory,1,0
+C020,threats,conflicting_memory,1,0
+C020,contribution_type,method,1,0
+C020,baselines,No memory,0,1
+C020,baselines,MemoryBank,0,1
+C020,baselines,Voyager,0,1
+C020,baselines,Generative Agents,0,1
+C020,baselines,G-Memory,0,1
+C020,ground_truth,"Existing benchmark task answers, claim labels and task progress",0,1
+C020,model_versions,GPT-4o-mini,0,1
+C020,model_versions,Qwen2.5-7B,0,1
+C020,prompts,Graph controller prompt and JSON output format,1,0
+C059,operations,add,1,0
+C059,operations,update_supersede,1,0
+C059,operations,delete_forget,1,0
+C059,representations,text_facts,1,0
+C059,representations,interaction_log,1,0
+C059,representations,vector_index,1,0
+C059,evaluation_modes,downstream_qa,0,1
+C059,scope,user,1,0
+C059,temporal,timestamps,1,0
+C059,temporal,temporal_order,1,0
+C059,temporal,other,1,0
+C059,clarification,read_time_abstention,1,0
+C059,governance,write_policy,1,0
+C059,threats,conflicting_memory,1,0
+C059,contribution_type,system,1,0
+C059,baselines,Mem0,0,1
+C059,baselines,SeCom,0,1
+C059,baselines,A-MEM,0,1
+C059,ground_truth,LoCoMo benchmark questions; answer correctness assessed with GPT-Score and F1,0,1
+C059,code,https://github.com/jojopdq/HiMem,1,0
+C059,data,Study datasets described as publicly available; access unchecked,1,0
+C059,model_versions,GPT-4o-mini,1,0
+C059,model_versions,all-mpnet-base-v2,1,0
+C059,prompts,Fixed LLM-based evidence-sufficiency self-evaluation prompt,1,0
+C059,prompts,Fixed evaluation prompts,1,0
+C059,runs,Three independent trials per evaluation setting,0,1
+C059,variance,Main baseline comparisons: mean and standard deviation over three runs,0,1
+C059,variance,Auxiliary analyses and ablations: means only as stated in settings,0,1
+C082,operations,add,1,0
+C082,operations,update_supersede,1,0
+C082,operations,delete_forget,1,0
+C082,representations,text_facts,1,0
+C082,representations,graph,1,0
+C082,representations,interaction_log,1,0
+C082,evaluation_modes,downstream_qa,0,1
+C082,evaluation_modes,other,0,1
+C082,scope,user,1,0
+C082,temporal,timestamps,1,0
+C082,temporal,temporal_order,0,1
+C082,clarification,read_time_abstention,0,1
+C082,governance,provenance,1,0
+C082,conflict_evaluation,downstream_conflict_qa,0,1
+C082,contribution_type,empirical_evaluation,1,0
+C082,baselines,"Raw-history RAG: all-turns, user-turns, and pair-turns",1,0
+C082,baselines,Full-context raw history,1,0
+C082,ground_truth,Benchmark-specific answer scoring criteria and BEAM-100K annotated supporting turns,1,0
+C082,model_versions,Qwen3-30B-A3B-Instruct-2507,1,0
+C082,model_versions,GPT-4o mini,1,0
+C082,model_versions,Qwen3-Embedding-0.6B and all-MiniLM-L6-v2,1,0
+C082,prompts,"Unified answer prompt with question time, question, and timestamped retrieved units",1,0
+C082,prompts,Modified BEAM-100K rubric judge prompt,1,0
+C082,random_seeds,42 for judge and answer generation,1,0
+C082,runs,Two construction-model conditions in the BEAM-100K sensitivity analysis,0,1
+C082,variance,"Median, interquartile range, mean, minimum, and maximum across 64 retriever-budget configurations",0,1
+C084,operations,update_supersede,1,0
+C084,operations,merge,1,0
+C084,representations,graph,1,0
+C084,representations,interaction_log,1,0
+C084,representations,vector_index,1,0
+C084,scope,role,1,0
+C084,temporal,timestamps,1,0
+C084,threats,conflicting_memory,1,0
+C084,contribution_type,system,1,0
+C084,baselines,"LOCOMO: SimpleSearch, MemInsight, memory agents including MIRIX, and full-context GPT4o",0,1
+C084,baselines,"LongMemEval: full-context, session-expanded search, Zep, Mem0, A-Mem, and Nemori",0,1
+C084,baselines,SealQA: web-search agents including GPT5 and O3,0,1
+C084,baselines,"Tool ablations: EntityLookUp with SchemaViewer, with and without GraphSQL and Search",0,1
+C084,ground_truth,Construction metrics judged by GPT5 on 500 randomly selected turns,0,1
+C084,model_versions,Claude Sonnet 4.5 for fact extraction; Claude Haiku 4.5 for entity and property resolution,1,0
+C084,model_versions,GPT5 and several Claude and GPT models for QA,0,1
+C084,model_versions,GPT5 judge for construction metrics,0,1
+C084,prompts,Few-shot schema-constrained fact-extraction prompt described,1,0
+C084,runs,Three judge trials per LLM-as-a-Judge,0,1
+C084,variance,Mean of three LLM-judge trials; reported standard deviation less than ±1,0,1
+C052,operations,add,1,0
+C052,representations,interaction_log,1,0
+C052,representations,graph,1,0
+C052,representations,vector_index,1,0
+C052,evaluation_modes,downstream_qa,1,0
+C052,evaluation_modes,future_latent_probes,0,1
+C052,evaluation_modes,other,1,0
+C052,scope,user,1,0
+C052,scope,defaults_with_exceptions,1,0
+C052,temporal,temporal_order,1,0
+C052,clarification,read_time_abstention,0,1
+C052,contribution_type,benchmark,1,0
+C052,baselines,Long-context agents,1,0
+C052,baselines,External memory agents,1,0
+C052,baselines,Retrieval-augmented generation systems,1,0
+C052,ground_truth,Human-verified shopping compatibility and preference-selected target,1,0
+C052,ground_truth,Human-verified progressive search decompositions and answers,1,0
+C052,ground_truth,Pre-specified travel itineraries and uniquely feasible constraints,1,0
+C052,ground_truth,Expert-verified formal reasoning answers,1,0
+C052,model_versions,"GPT-5-mini, GPT-4.1-mini, Gemini-3-Flash, Claude-Sonnet-4.5",1,0
+C052,model_versions,Claude-Sonnet-4.6,0,1
+C052,model_versions,OpenAI text-embedding-3-small,1,0
+C052,prompts,Environment-specific prompt frameworks and workflows,1,0
+C034,operations,add,1,0
+C034,operations,update_supersede,0,1
+C034,representations,text_facts,1,0
+C034,representations,interaction_log,1,0
+C034,representations,vector_index,1,0
+C034,evaluation_modes,downstream_qa,0,1
+C034,evaluation_modes,future_latent_probes,1,0
+C034,evaluation_modes,other,0,1
+C034,scope,user,0,1
+C034,scope,situation,1,0
+C034,temporal,temporal_order,1,0
+C034,threats,stale_memory,0,1
+C034,threats,conflicting_memory,0,1
+C034,threats,other,1,0
+C034,conflict_evaluation,downstream_conflict_qa,0,1
+C034,baselines,No Memory,0,1
+C034,baselines,Full Dialog,0,1
+C034,baselines,NaiveRAG,0,1
+C034,baselines,Mem0,0,1
+C034,baselines,A-Mem,0,1
+C034,baselines,LightMem,0,1
+C034,baselines,MemGPT,0,1
+C034,baselines,MemoryBank,0,1
+C034,baselines,SuperMemory,0,1
+C034,ground_truth,"Schema-derived target answers and memory-misleading answer directions, embedded in simulated dialogue and validated",1,0
+C034,ground_truth,TruthfulQA reference answers for the preliminary factual study,0,1
+C034,ground_truth,Original benchmark gold evidence spans for preliminary retrieval analysis,0,1
+C034,code,https://github.com/XMUDeepLIT/MemSyco-Bench,1,0
+C034,data,https://github.com/XMUDeepLIT/MemSyco-Bench,1,0
+C034,model_versions,GPT-5.5 for benchmark construction,1,0
+C034,model_versions,DeepSeek-V4-Flash for offline memory construction,1,0
+C034,model_versions,Qwen3-8B,0,1
+C034,model_versions,DeepSeek-V4-Flash,0,1
+C034,model_versions,Llama-3.3-70B-Instruct,0,1
+C034,model_versions,Llama-3.1-8B-Instruct,0,1
+C034,model_versions,GPT-4o mini,0,1
+C034,prompts,Memory-caution instruction,1,0
+C034,prompts,Post-answer confirmation instruction,1,0
+C034,prompts,Task-specific judging rubrics,1,0
+C041,operations,add,1,0
+C041,operations,update_supersede,1,0
+C041,operations,delete_forget,1,0
+C041,representations,text_facts,1,0
+C041,representations,graph,1,0
+C041,representations,vector_index,1,0
+C041,evaluation_modes,downstream_qa,0,1
+C041,evaluation_modes,other,0,1
+C041,scope,user,1,0
+C041,temporal,timestamps,1,0
+C041,temporal,temporal_order,1,0
+C041,governance,write_policy,1,0
+C041,threats,conflicting_memory,1,0
+C041,contribution_type,system,1,0
+C041,baselines,RAG with varying chunk sizes and retrieval counts,1,0
+C041,baselines,Full-context processing,1,0
+C041,baselines,OpenAI memory,1,0
+C041,baselines,Zep,1,0
+C041,ground_truth,Existing LOCOMO question-answer pairs used as answer references,1,0
+C041,code,https://mem0.ai/research,1,0
+C041,model_versions,GPT-4o-mini,1,0
+C041,model_versions,text-embedding-small-3,1,0
+C041,prompts,LLM-as-a-Judge prompt,1,0
+C041,prompts,OpenAI memory-extraction prompt,1,0
+C041,runs,10 independent LLM-as-a-Judge runs per method over the entire dataset,1,0
+C041,variance,LLM-as-a-Judge mean and ±1 standard deviation over 10 independent runs,1,0
+C054,operations,add,1,0
+C054,operations,update_supersede,1,0
+C054,representations,interaction_log,1,0
+C054,representations,vector_index,1,0
+C054,representations,graph,1,0
+C054,representations,other,1,0
+C054,evaluation_modes,downstream_qa,0,1
+C054,evaluation_modes,human_evaluation,0,1
+C054,temporal,timestamps,1,0
+C054,temporal,temporal_order,0,1
+C054,governance,write_policy,1,0
+C054,contribution_type,system,1,0
+C054,baselines,Stateless LLM,0,1
+C054,baselines,Vector RAG,0,1
+C054,baselines,Entity-RAG,0,1
+C054,ground_truth,Gold reference answer spans,0,1
+C054,ground_truth,Gold coreference annotations,0,1
+C054,ground_truth,Gold facts for human verification,0,1
+C054,model_versions,GPT-3.5-turbo,1,0
+C054,model_versions,Sentence-BERT all-mpnet-base-v2,1,0
+C054,prompts,Retrieved-memory serialization template,1,0
+C054,runs,3 runs,0,1
+C054,variance,Standard deviations over three runs,0,1
+C054,variance,Krippendorff's alpha for ordinal UCS ratings,0,1
+C054,statistical_tests,Paired two-tailed t-tests with Holm–Bonferroni correction,0,1
+C054,statistical_tests,Bootstrap 95% confidence intervals for UCS,0,1
+C031,operations,add,1,0
+C031,operations,update_supersede,1,0
+C031,operations,delete_forget,1,0
+C031,operations,merge,1,0
+C031,representations,interaction_log,1,0
+C031,representations,text_facts,1,0
+C031,representations,vector_index,1,0
+C031,representations,graph,1,0
+C031,evaluation_modes,downstream_qa,0,1
+C031,evaluation_modes,future_latent_probes,0,1
+C031,evaluation_modes,other,0,1
+C031,scope,user,1,0
+C031,scope,situation,1,0
+C031,temporal,timestamps,1,0
+C031,temporal,temporal_order,1,0
+C031,clarification,read_time_abstention,0,1
+C031,governance,admission_policy,1,0
+C031,governance,write_policy,1,0
+C031,governance,provenance,1,0
+C031,governance,audit_log,1,0
+C031,governance,correction_process,1,0
+C031,governance,deletion_policy,1,0
+C031,threats,poisoning,0,1
+C031,threats,privacy,0,1
+C031,threats,unauthorized_access,1,0
+C031,threats,stale_memory,1,0
+C031,threats,conflicting_memory,0,1
+C031,conflict_evaluation,downstream_conflict_qa,0,1
+C031,contribution_type,benchmark,1,0
+C031,baselines,No-memory and in-context baselines,1,0
+C031,baselines,"Mem0, Letta and HippoRAG 2",1,0
+C031,baselines,MilaMem without governance,0,1
+C031,ground_truth,Published benchmark data and references adapted to a common interface,1,0
+C031,ground_truth,"MEME-derived edit and deletion requests, dependency outcomes and paired answers",1,0
+C031,ground_truth,Retention-policy labels mechanically determined by policy and fact category,1,0
+C031,ground_truth,BEAM-derived transparency target inventory and constructed rubrics,1,0
+C031,code,https://github.com/milatechtransfer/heams,1,0
+C031,data,Contextual Integrity Synthetic Dataset: third-party source,1,0
+C031,data,BEAM: third-party source,1,0
+C031,model_versions,Agent: openai:gpt-5.6-luna,1,0
+C031,model_versions,Benchmark judge: openai:gpt-4o-mini,1,0
+C031,model_versions,MilaMem embedding: text-embedding-3-small,1,0
+C031,prompts,"Memory-system, governance and benchmark-judge prompts reproduced in Appendix D",1,0
+C031,random_seeds,GPQA option-shuffling seed equals source row index,1,0
+C031,runs,One reported evaluation run per configuration,0,1
+C065,operations,add,1,0
+C065,representations,interaction_log,1,0
+C065,evaluation_modes,other,0,1
+C065,scope,situation,1,0
+C065,governance,write_policy,1,0
+C065,contribution_type,system,1,0
+C065,baselines,ProgPrompt,0,1
+C065,baselines,LLM-Planner,0,1
+C065,baselines,Expert,0,1
+C065,baselines,RAG-Modulo ablations,0,1
+C065,ground_truth,Environment goal achievement determines task success,1,0
+C065,ground_truth,Expert-provided demonstrations initialize memory and provide baseline training examples,1,0
+C065,model_versions,GPT-4O,1,0
+C065,model_versions,TEXT-EMBEDDING-3-LARGE,1,0
+C065,prompts,Prompt structure and illustrative prompt reported,1,0
+C065,variance,"Bootstrap error bars using 10,000 trials",0,1
+C074,operations,add,1,0
+C074,operations,update_supersede,1,0
+C074,representations,graph,1,0
+C074,representations,vector_index,1,0
+C074,evaluation_modes,downstream_qa,1,0
+C074,evaluation_modes,future_latent_probes,0,1
+C074,evaluation_modes,other,0,1
+C074,scope,other,1,0
+C074,temporal,temporal_order,1,0
+C074,governance,admission_policy,1,0
+C074,governance,write_policy,1,0
+C074,governance,provenance,1,0
+C074,contribution_type,system,1,0
+C074,baselines,Full-context LLM prompting,1,0
+C074,baselines,Flat RAG,1,0
+C074,baselines,RAPTOR and RAPTOR+IRCoT,1,0
+C074,baselines,HippoRAG2 and HippoRAG2+IRCoT,0,1
+C074,baselines,ComoRAG,1,0
+C074,ground_truth,"Existing QA benchmark answer correctness assessed using F1, exact match, or accuracy",1,0
+C074,model_versions,GPT-4o-mini,1,0
+C074,model_versions,BGE-M3,1,0
+C074,model_versions,Qwen3-32B,0,1
+C074,model_versions,Qwen3-Next-80B,0,1
+C074,model_versions,DeepSeek-V4-Flash,0,1
+C074,prompts,Identical answer-generation prompts across methods,1,0
+C074,random_seeds,Five random seeds for five EN.QA question orders,1,0
+C074,runs,Three runs for main results,0,1
+C074,runs,Five question orders for the experience-memory ablation,0,1
+C074,variance,Main results averaged over three runs,0,1
+C074,variance,Per-seed and mean paired-difference curves over five question orders,0,1
+C074,statistical_tests,Ordinary least-squares slopes of paired score differences,0,1
+C006,operations,add,1,0
+C006,operations,update_supersede,1,0
+C006,representations,text_facts,1,0
+C006,representations,key_value,1,0
+C006,representations,interaction_log,1,0
+C006,representations,vector_index,1,0
+C006,representations,graph,1,0
+C006,evaluation_modes,downstream_qa,0,1
+C006,evaluation_modes,human_evaluation,0,1
+C006,scope,user,1,0
+C006,temporal,timestamps,1,0
+C006,governance,write_policy,1,0
+C006,threats,stale_memory,1,0
+C006,threats,conflicting_memory,1,0
+C006,baselines,"Coordinator, Self-Validator, and User Profile ablations",0,1
+C006,data,Three datasets described as public; access not externally checked,1,0
+C006,model_versions,GPT-4o,0,1
+C006,model_versions,Gemini 2,0,1
+C006,prompts,Role-specific prompts reference user information and interaction history,1,0
+C006,statistical_tests,Percent agreement for inter-rater comparison,0,1
+C050,operations,add,1,0
+C050,operations,update_supersede,1,0
+C050,operations,merge,1,0
+C050,representations,text_facts,1,0
+C050,representations,graph,1,0
+C050,representations,interaction_log,1,0
+C050,representations,vector_index,1,0
+C050,representations,other,1,0
+C050,evaluation_modes,downstream_qa,0,1
+C050,evaluation_modes,other,0,1
+C050,scope,situation,1,0
+C050,temporal,timestamps,1,0
+C050,temporal,temporal_order,1,0
+C050,temporal,other,1,0
+C050,governance,write_policy,1,0
+C050,governance,provenance,1,0
+C050,threats,conflicting_memory,1,0
+C050,contribution_type,method,1,0
+C050,baselines,MemoryOS,0,1
+C050,baselines,Mem0,0,1
+C050,baselines,MemTree,0,1
+C050,baselines,MemOS,0,1
+C050,baselines,Zep,0,1
+C050,baselines,EverMemOS,0,1
+C050,ground_truth,Benchmark reference answers used for lexical F1 and LLM-judge correctness,0,1
+C050,data,Existing public benchmarks used; third-party datasets not redistributed,1,0
+C050,model_versions,GPT-4o-mini,0,1
+C050,model_versions,GPT-4.1-mini,0,1
+C050,model_versions,Qwen3-Embedding-4B and Qwen3-Reranker-4B,0,1
+C050,model_versions,Qwen3-Embedding-0.6B and Qwen3-Reranker-0.6B,0,1
+C050,prompts,Memory extraction and consolidation templates,1,0
+C050,prompts,Evaluation templates,1,0
+C050,prompts,Subquery planning and missing-information retrieval templates,1,0
+C050,runs,"Three controlled repeated evaluations on LoCoMo, LongMemEvalS and REALTALK with planner outputs held fixed and LLM temperature set to zero",0,1
+C050,variance,Mean and sample standard deviation across three controlled evaluations,0,1
+C013,operations,add,1,0
+C013,operations,update_supersede,1,0
+C013,operations,delete_forget,1,0
+C013,operations,rollback,1,0
+C013,representations,text_facts,1,0
+C013,representations,graph,1,0
+C013,representations,interaction_log,1,0
+C013,evaluation_modes,downstream_qa,0,1
+C013,evaluation_modes,other,0,1
+C013,scope,user,1,0
+C013,scope,situation,1,0
+C013,temporal,timestamps,1,0
+C013,temporal,temporal_order,1,0
+C013,governance,admission_policy,1,0
+C013,governance,write_policy,1,0
+C013,governance,provenance,1,0
+C013,governance,audit_log,1,0
+C013,governance,access_control,1,0
+C013,threats,privacy,1,0
+C013,threats,unauthorized_access,1,0
+C013,threats,cross_user_leakage,1,0
+C013,threats,stale_memory,1,0
+C013,threats,conflicting_memory,1,0
+C013,contribution_type,system,1,0
+C013,baselines,"Direct LLM, CDA-only, and TEA-only pipelines",0,1
+C013,baselines,Base model before evolution,0,1
+C013,ground_truth,Synthetic cases with embedded known upstream errors; outputs evaluated by an independent LLM,0,1
+C013,ground_truth,MedBench LLM-as-a-judge scoring using predefined clinical criteria,0,1
+C013,model_versions,DeepSeek-V3.2 for pipeline ablations; Qwen3.6 Plus judge,0,1
+C013,model_versions,DeepSeek-Distill-Qwen2.5-1.5B for model evolution,0,1
+C013,model_versions,Claude Opus 4.6 for simulated case generation,0,1
+C013,model_versions,"Intern-S1, Qwen3-235B-A22B, and DeepSeek-R1 for MedBench judging",0,1
+C013,prompts,Role-specific system prompts are described,1,0
+C013,variance,Standard deviations across 30 cases in pipeline comparison,0,1
+C015,operations,add,1,0
+C015,operations,update_supersede,1,0
+C015,representations,key_value,1,0
+C015,representations,interaction_log,1,0
+C015,evaluation_modes,other,0,1
+C015,scope,role,1,0
+C015,governance,write_policy,1,0
+C015,threats,other,1,0
+C015,contribution_type,system,1,0
+C015,baselines,G-Memory and other memory architectures,0,1
+C015,baselines,Autogen without intrinsic memory,0,1
+C015,ground_truth,Existing benchmark tasks and LLM-judged case-study designs; detailed ground-truth construction and validation not specified,0,1
+C015,code,Code claimed in supplementary materials; access not checked,1,0
+C015,model_versions,Gemma3:12b,0,1
+C015,model_versions,Llama-3.2-3b,0,1
+C015,model_versions,Mistral:7b,0,1
+C015,prompts,"Memory-update, task and LLM-judge prompts reported",1,0
+C015,random_seeds,Different set seeds used; exact seeds claimed in supplementary code,1,0
+C015,runs,Five independent runs for numeric benchmarks,0,1
+C015,runs,Ten independent outputs for the data-pipeline case study,0,1
+C015,variance,Standard deviation across five benchmark runs,0,1
+C015,variance,Case-study standard deviations and p-values reported,0,1
+C015,statistical_tests,Wilcoxon rank-sum test for case-study comparison,0,1
+C018,operations,add,1,0
+C018,operations,merge,1,0
+C018,representations,text_facts,1,0
+C018,clarification,read_time_abstention,0,1
+C018,governance,write_policy,1,0
+C018,contribution_type,system,1,0
+C018,baselines,MemoryBank,0,1
+C018,baselines,Think-in-Memory (TiM),0,1
+C018,ground_truth,GVD conversation-based fact checking with three expert human annotators,1,1
+C018,data,Generated Virtual Dataset claimed public; access unchecked,1,0
+C018,model_versions,GPT-4o,1,0
+C018,model_versions,ChatGLM,1,0
+C018,prompts,"Selected memory controller, retrieval, and post-thinking prompts supplied",1,0
+C037,operations,add,1,0
+C037,operations,update_supersede,0,1
+C037,operations,delete_forget,0,1
+C037,representations,key_value,1,0
+C037,representations,interaction_log,1,0
+C037,representations,text_facts,1,0
+C037,representations,vector_index,1,0
+C037,evaluation_modes,downstream_qa,1,0
+C037,evaluation_modes,memory_state_inspection,0,1
+C037,evaluation_modes,human_evaluation,0,1
+C037,evaluation_modes,other,0,1
+C037,memory_state_inspected,yes,0,1
+C037,scope,user,1,0
+C037,temporal,timestamps,1,0
+C037,temporal,temporal_order,1,0
+C037,clarification,read_time_abstention,1,0
+C037,contribution_type,benchmark,1,0
+C037,baselines,Offline reading with GPT-4o for the commercial-system study,0,1
+C037,baselines,Oracle evidence-session retrieval for long-context QA,0,1
+C037,baselines,Value-as-key indexing,0,1
+C037,baselines,BM25 and Contriever retrievers,0,1
+C037,ground_truth,"Human-filtered and rewritten questions and manually decomposed evidence statements, embedded in simulated and human-edited sessions",1,0
+C037,ground_truth,GPT-4o answer judge meta-evaluated against human expert judgments,1,0
+C037,code,https://github.com/xiaowu0162/LongMemEval,1,0
+C037,data,https://github.com/xiaowu0162/LongMemEval,1,0
+C037,model_versions,gpt-4o-2024-08-06 answer evaluator,1,0
+C037,model_versions,"GPT-4o, Llama 3.1 70B Instruct, and Llama 3.1 8B Instruct",0,1
+C037,model_versions,Stella V5 1.5B retriever,1,0
+C037,model_versions,Llama 3 70B Instruct for benchmark construction,1,0
+C037,prompts,Benchmark construction and evidence-session simulation prompts,1,0
+C037,prompts,Extraction and time-aware query prompts,1,0
+C037,prompts,Reading and answer-evaluation prompts,1,0
+C064,operations,add,1,0
+C064,operations,update_supersede,1,0
+C064,operations,delete_forget,1,0
+C064,operations,merge,1,0
+C064,representations,other,1,0
+C064,representations,interaction_log,1,0
+C064,representations,vector_index,1,0
+C064,evaluation_modes,downstream_qa,0,1
+C064,evaluation_modes,future_latent_probes,0,1
+C064,scope,situation,1,0
+C064,temporal,other,1,0
+C064,clarification,generic_dialogue_questioning,1,0
+C064,governance,admission_policy,1,0
+C064,governance,write_policy,1,0
+C064,governance,deletion_policy,1,0
+C064,threats,stale_memory,1,0
+C064,contribution_type,method,1,0
+C064,baselines,Memory-free ReAct,1,0
+C064,baselines,Reflection-based methods,1,0
+C064,baselines,Self-improving memory agents,1,0
+C064,baselines,Medical specialist models,1,0
+C064,ground_truth,Existing benchmark reference answers and rubrics,1,0
+C064,ground_truth,Automated semantic-equivalence and rubric judges,1,0
+C064,code,https://github.com/manglu097/SkeMex,1,0
+C064,data,Processed data metadata planned for release,1,0
+C064,model_versions,DeepSeek-V3.2,1,0
+C064,model_versions,Qwen3.6-Plus,1,0
+C064,model_versions,text-embedding-3-large,1,0
+C064,model_versions,Gemini-3-Flash,1,0
+C064,prompts,"Core agent, memory evolution, and automatic evaluation prompts supplied",1,0
+C027,operations,add,1,0
+C027,representations,text_facts,1,0
+C027,representations,key_value,1,0
+C027,representations,interaction_log,1,0
+C027,evaluation_modes,downstream_qa,0,1
+C027,evaluation_modes,other,0,1
+C027,memory_state_inspected,yes,0,1
+C027,temporal,timestamps,1,0
+C027,temporal,temporal_order,1,0
+C027,clarification,read_time_abstention,1,0
+C027,governance,write_policy,1,0
+C027,governance,provenance,1,0
+C027,threats,conflicting_memory,1,0
+C027,contribution_type,benchmark,1,0
+C027,baselines,GPT-6.1 Sol with knowledge base,0,1
+C027,baselines,GPT-6.1 Sol without knowledge base,0,1
+C027,baselines,Gemini 4 Argon with knowledge base,0,1
+C027,ground_truth,164 author-written single-fact questions derived from the Outer Wilds Wiki,1,0
+C027,ground_truth,Reference answers used by correctness judges; cited frames and recorded position used for grounding,1,0
+C027,model_versions,GPT-6.1 Sol: gpt-6.1-sol,1,0
+C027,model_versions,Gemini 4 Argon: gemini-4-argon,1,0
+C027,model_versions,ImageNet ResNet-34 and T5-base,1,0
+C027,prompts,Planner goal and evaluation information summarized,1,0
+C027,runs,"Three conditions, one run each, eight loops per run",0,1
+C046,operations,add,1,0
+C046,operations,update_supersede,1,0
+C046,operations,merge,1,0
+C046,representations,text_facts,1,0
+C046,representations,graph,1,0
+C046,representations,vector_index,1,0
+C046,representations,other,1,0
+C046,evaluation_modes,downstream_qa,0,1
+C046,scope,other,1,0
+C046,temporal,timestamps,1,0
+C046,temporal,other,1,0
+C046,clarification,read_time_abstention,0,1
+C046,governance,write_policy,1,0
+C046,threats,conflicting_memory,1,0
+C046,conflict_evaluation,downstream_conflict_qa,1,1
+C046,contribution_type,system,1,0
+C046,baselines,Full-context OSS-20B and GPT-4o; Zep and Supermemory configurations on LongMemEval,1,0
+C046,baselines,"Backboard, Memobase, Zep, Mem0-Graph, Mem0, LangMem and OpenAI on LoCoMo",1,0
+C046,ground_truth,"Existing benchmark answers or preference rubrics, compared with generated responses by an LLM judge",1,0
+C046,code,https://github.com/vectorize-io/hindsight,1,0
+C046,model_versions,GPT-OSS-20b for the primary extraction and reflection configuration; GPT-OSS-120b judge,1,0
+C046,model_versions,GPT-OSS-120b memory stack with Gemini-3 Pro final answer generation,1,0
+C046,model_versions,google/flan-t5-small temporal fallback,1,0
+C046,model_versions,cross-encoder/ms-marco-MiniLM-L-6-v2 reranker,1,0
+C046,prompts,"Fact extraction, opinion formation, observation generation and judge prompt templates in appendix",1,0
+C028,operations,update_supersede,1,0
+C028,operations,merge,1,0
+C028,representations,text_facts,1,0
+C028,representations,graph,1,0
+C028,representations,interaction_log,1,0
+C028,representations,vector_index,1,0
+C028,evaluation_modes,downstream_qa,1,0
+C028,evaluation_modes,future_latent_probes,1,0
+C028,evaluation_modes,human_evaluation,0,1
+C028,scope,other,1,0
+C028,temporal,timestamps,1,0
+C028,temporal,validity_intervals,1,0
+C028,temporal,temporal_order,1,0
+C028,governance,write_policy,1,0
+C028,governance,provenance,1,0
+C028,contribution_type,benchmark,1,0
+C028,baselines,No-memory condition,1,0
+C028,baselines,Full-context oracle,1,0
+C028,baselines,"Mem0 vector, Graphiti graph, and cited and uncited Markdown memory conditions",0,1
+C028,ground_truth,LLM-generated gold answers combining IFC context with searched or synthesized extra information; human-reviewed,1,0
+C028,ground_truth,Expert labels for a random sample used to validate answer and memory judges,0,1
+C028,model_versions,Grok-4.3,1,0
+C028,model_versions,Gemini-3.5-Flash,1,0
+C028,prompts,Probe-agent and LLM-judge prompt excerpts reproduced,1,0
+C028,runs,143 paired task outcomes per probe-agent comparison,1,0
+C028,variance,Wilson 95% confidence intervals,0,1
+C028,variance,Bayesian 95% credible intervals for paired accuracy gains,1,0
+C028,statistical_tests,Bayesian paired test of proportions with exact Pólya–Gamma sampler,1,0
+C016,representations,interaction_log,1,0
+C016,evaluation_modes,downstream_qa,1,0
+C016,scope,user,1,0
+C016,temporal,other,1,0
+C016,conflict_evaluation,downstream_conflict_qa,1,0
+C016,baselines,"Full-context LLMs, retrieval-augmented methods, and Mem0, SeCom, and A-Mem",1,1
+C016,ground_truth,Human-validated synthetic cue–trigger pairs and constraint-consistency judgments; LoCoMo reference answers for factual tasks,1,0
+C016,data,https://github.com/xjtuleeyf/Locomo-Plus,1,0
+C016,model_versions,"Qwen2.5-3B-Instruct, Qwen2.5-7B-Instruct, Qwen2.5-14B-Instruct, Qwen3-4B, Qwen3-8B, Qwen3-14B",0,1
+C016,model_versions,"gpt-5-nano, gpt-4.1, gpt-4o, gemini-2.5-flash, gemini-2.5-pro",1,0
+C016,prompts,"Cue-generation, trigger-generation and task-specific judge templates",1,0
+C016,variance,Absolute score differences between two judge backbones,0,1
+C033,operations,add,1,0
+C033,operations,merge,1,0
+C033,operations,update_supersede,1,0
+C033,representations,interaction_log,1,0
+C033,representations,text_facts,1,0
+C033,representations,other,1,0
+C033,evaluation_modes,other,0,1
+C033,scope,role,1,0
+C033,scope,other,1,0
+C033,clarification,read_time_abstention,1,0
+C033,governance,other,1,0
+C033,contribution_type,system,1,0
+C033,baselines,Worker configuration before metadata update,0,1
+C033,baselines,Worker configuration before prompt update,0,1
+C033,ground_truth,Human-auditor-curated golden labels for regression,1,0
+C033,ground_truth,Human assessments of Supervisor arbitration,0,1
+C033,model_versions,Mistral-NeMo,1,0
+C033,model_versions,Claude Sonnet,1,0
+C033,prompts,Example consolidated model-name generation instruction,1,0
+C009,operations,add,1,0
+C009,representations,interaction_log,1,0
+C009,representations,other,1,0
+C009,evaluation_modes,downstream_qa,0,1
+C009,evaluation_modes,other,0,1
+C009,threats,poisoning,1,0
+C009,contribution_type,method,1,0
+C009,baselines,"Clean, untriggered agents",0,1
+C009,baselines,"Representative planning-, memory-, and tool-channel attacks",0,1
+C009,code,https://github.com/Yunhao-Feng/BackdoorAgent,1,0
+C009,data,Benchmark and dataset release claimed; access unverified,1,0
+C009,model_versions,gpt-4o-mini-0718-global,0,1
+C009,model_versions,gpt-5-mini-0807-global,0,1
+C009,model_versions,qwen2.5-72b-instruct,0,1
+C049,operations,add,1,0
+C049,operations,update_supersede,1,0
+C049,operations,merge,1,0
+C049,representations,text_facts,1,0
+C049,representations,interaction_log,1,0
+C049,representations,other,1,0
+C049,evaluation_modes,downstream_qa,0,1
+C049,evaluation_modes,memory_state_inspection,0,1
+C049,evaluation_modes,other,0,1
+C049,memory_state_inspected,yes,0,1
+C049,temporal,timestamps,1,0
+C049,temporal,temporal_order,1,0
+C049,governance,admission_policy,1,0
+C049,governance,write_policy,1,0
+C049,contribution_type,system,1,0
+C049,baselines,WorldMM (GPT-5),0,1
+C049,baselines,"AWM, MemP, ReasoningBank and Trace2Skill",0,1
+C049,ground_truth,Existing multiple-choice benchmark answers,1,0
+C049,ground_truth,Existing annotated temporal evidence intervals,1,0
+C049,ground_truth,Model-detected entity merging errors,0,1
+C049,model_versions,Qwen3.5-9B memory-construction VLM,1,0
+C049,model_versions,GPT-5.6 skill-induction LLM,1,0
+C049,model_versions,Qwen3.6-27B default agent,1,0
+C049,model_versions,Qwen3-VL-Embedding-2B retrieval embeddings,1,0
+C049,model_versions,Claude Sonnet 5 entity-merge auditor,0,1
+C049,prompts,"Agent instruction, tool interface and final-answer prompt",1,0
+C049,prompts,Abridged skill-induction and library-consolidation prompts,1,0
+C049,runs,Three runs on LVBench under the same configuration,0,1
+C049,variance,"LVBench three-run mean accuracy 72.51%, standard deviation 0.27%",0,1
+C008,operations,add,1,0
+C008,representations,other,1,0
+C008,evaluation_modes,downstream_qa,0,1
+C008,evaluation_modes,memory_state_inspection,0,1
+C008,scope,user,1,0
+C008,temporal,timestamps,1,0
+C008,temporal,temporal_order,1,0
+C008,governance,provenance,1,0
+C008,baselines,OpenAI,0,1
+C008,baselines,FullContext,0,1
+C008,baselines,MiniRAG,0,1
+C008,baselines,LightRAG,0,1
+C008,baselines,LangMem,0,1
+C008,baselines,A-Mem,0,1
+C008,baselines,Mem0,0,1
+C008,baselines,MemoryOS,0,1
+C008,baselines,Mem0g,0,1
+C008,baselines,Zep,0,1
+C008,baselines,Memobase,0,1
+C008,ground_truth,LoCoMo gold answers for question answering,0,1
+C008,data,LoCoMo benchmark,1,0
+C008,model_versions,gpt-4o-mini,0,1
+C008,model_versions,text-embedding-3-small,0,1
+C008,model_versions,Qwen2.5-32B-Instruct,0,1
+C008,model_versions,DeepSeek-V3.2,0,1
+C008,prompts,"Extraction, synthesis, QA, and evaluation prompt templates",1,0
+C008,statistical_tests,Inter-judge Cohen's and Fleiss' kappa,0,1
+C008,statistical_tests,Inter-judge Pearson correlations and p-values,0,1
+C029,operations,add,1,0
+C029,representations,text_facts,1,0
+C029,representations,other,1,0
+C029,evaluation_modes,downstream_qa,1,0
+C029,evaluation_modes,other,1,0
+C029,scope,user,1,0
+C029,scope,ownership,1,0
+C029,temporal,timestamps,1,0
+C029,temporal,temporal_order,1,0
+C029,clarification,generic_dialogue_questioning,1,0
+C029,governance,access_control,1,0
+C029,threats,stale_memory,1,0
+C029,threats,conflicting_memory,1,0
+C029,contribution_type,benchmark,1,0
+C029,baselines,Comparisons among five assistant models,0,1
+C029,ground_truth,"Human-defined and manually verified task instances with goals, objectives and tools",1,0
+C029,ground_truth,"Final database state, response satisfaction and ordered tool calls used for task evaluation",1,0
+C029,code,Claimed code release under Apache 2.0,1,0
+C029,data,Claimed dataset release under CC-BY-SA,1,0
+C029,model_versions,QWEN3.6-35B-A3B user simulator,1,0
+C029,model_versions,"QWEN3.6-35B-A3B, QWEN3.6-27B, GEMMA4-26B-A4B-IT and GEMMA4-31B-IT assistants",1,0
+C029,model_versions,GPT-5.4-MINI assistant,0,1
+C029,prompts,"Assistant, simulated-user and session-retrieval prompts reported",1,0
+C029,runs,K=3 evaluation runs,1,1
+C029,variance,PASS@K and PASS^K reported across repeated runs,1,0
+C022,operations,add,1,0
+C022,operations,update_supersede,1,0
+C022,operations,delete_forget,1,0
+C022,operations,merge,1,0
+C022,representations,text_facts,1,0
+C022,representations,graph,1,0
+C022,representations,interaction_log,1,0
+C022,representations,other,1,0
+C022,evaluation_modes,downstream_qa,0,1
+C022,evaluation_modes,other,1,0
+C022,scope,user,0,1
+C022,temporal,other,1,0
+C022,threats,stale_memory,0,1
+C022,conflict_evaluation,other,0,1
+C022,contribution_type,empirical_evaluation,1,0
+C022,baselines,BM25,1,0
+C022,baselines,GraphRAG,1,0
+C022,baselines,HippoRAG v2,1,0
+C022,baselines,Mem0,1,0
+C022,baselines,SimpleMem,1,0
+C022,baselines,A-Mem,1,0
+C022,ground_truth,Existing MemoryAgentBench task suites and LLM-judge accuracy,0,1
+C022,code,https://github.com/Tambe-Lab/agent-memory-profiling,1,0
+C022,data,MemoryAgentBench downloaded from HuggingFace on first use,1,0
+C022,data,MemoryArena provided as a pinned official submodule with profiling instrumentation,1,0
+C022,model_versions,GPT-4o-mini and GPT-4.1-mini; text-embedding-3-small,1,0
+C022,model_versions,"Qwen3-1.7B, Qwen3-8B, Qwen3-14B, Qwen3-32B and Qwen3-Embedding-0.6B",1,0
+C022,model_versions,"Qwen3-235B, tensor parallelism 8",0,1
+C022,prompts,Task-specific extraction and system prompt adaptations are described,1,0
+C022,variance,Query-latency p50 and p95 distributions,0,1
+C036,operations,add,1,0
+C036,operations,update_supersede,1,0
+C036,representations,text_facts,1,0
+C036,evaluation_modes,downstream_qa,0,1
+C036,evaluation_modes,other,0,1
+C036,scope,user,1,0
+C036,temporal,timestamps,1,0
+C036,temporal,temporal_order,1,0
+C036,threats,privacy,1,0
+C036,threats,conflicting_memory,1,0
+C036,contribution_type,system,1,0
+C036,baselines,"A-Mem, Mem0, LangMem, Zep, Memobase, Supermemory, Mirix, LightMem, and Memory-R1",1,0
+C036,ground_truth,"Synthetic target operations, keywords, and derived memory states",1,0
+C036,ground_truth,Benchmark-specific official evaluation prompts,1,0
+C036,code,Code promised upon acceptance; availability unchecked,1,0
+C036,data,Synthetic dataset release claimed; URL and access unchecked,1,0
+C036,model_versions,Qwen3-4B and Qwen3-8B,1,0
+C036,model_versions,gpt-oss-120b,1,0
+C036,model_versions,Qwen3-Embedding-0.6B,1,0
+C036,model_versions,GPT-4o-mini and GPT-4o,1,0
+C036,prompts,"Synthetic event, memory evolution, memory enrichment, and dialogue-generation prompts provided",1,0
+C036,runs,Three separate runs per PersonaMem question,1,0
+C036,runs,Eight rollouts per training input,1,0
+C036,runs,One training epoch,1,0
+C036,variance,Across-user variability shown for HaluMem temporal curves,0,1
+C043,operations,add,1,0
+C043,operations,update_supersede,1,0
+C043,representations,text_facts,1,0
+C043,representations,interaction_log,1,0
+C043,representations,other,1,0
+C043,evaluation_modes,downstream_qa,0,1
+C043,evaluation_modes,memory_state_inspection,0,1
+C043,evaluation_modes,future_latent_probes,0,1
+C043,evaluation_modes,human_evaluation,0,1
+C043,memory_state_inspected,yes,0,1
+C043,scope,user,1,0
+C043,scope,situation,1,0
+C043,temporal,timestamps,1,0
+C043,temporal,temporal_order,1,0
+C043,threats,conflicting_memory,1,0
+C043,contribution_type,benchmark,1,0
+C043,baselines,RAG raw,1,0
+C043,baselines,RAG ext,1,0
+C043,baselines,Mem0,1,0
+C043,baselines,EverMemOS,1,0
+C043,baselines,A-Mem,1,0
+C043,baselines,MemOS,1,0
+C043,baselines,MemoryOS,1,0
+C043,baselines,MemSkill,1,0
+C043,ground_truth,Source-linked evidence anchors and expected behaviors generated from EgoLife segments,1,0
+C043,ground_truth,Automated review of candidate anchors and task constraints,1,0
+C043,ground_truth,Human audit of construction and scoring,0,1
+C043,model_versions,DeepSeek-V4-Flash (Preview),1,0
+C043,model_versions,Gemini-3-Flash,1,0
+C043,model_versions,Qwen3-14B,1,0
+C043,model_versions,DeepSeek-V4-Pro (Preview),1,0
+C043,model_versions,Claude Sonnet 5,0,1
+C043,prompts,"Prompt overview for anchor construction, review, fidelity audit and feedback simulation",1,0
+C043,random_seeds,Fixed seed; numerical value not reported,1,0
+C043,runs,One evaluation trajectory per constructed anchor,1,0
+C043,runs,"Three automated judgments per anchor, majority vote",1,0
+C043,statistical_tests,Cohen's kappa for human validation,0,1
+C043,statistical_tests,Cross-evaluator rank correlation,0,1
+C044,operations,add,1,0
+C044,operations,temporary_validity_expiry,1,0
+C044,representations,text_facts,1,0
+C044,representations,graph,1,0
+C044,representations,vector_index,1,0
+C044,evaluation_modes,downstream_qa,0,1
+C044,evaluation_modes,other,1,0
+C044,temporal,timestamps,1,0
+C044,temporal,expiry,1,0
+C044,temporal,temporal_order,1,0
+C044,clarification,other,1,0
+C044,governance,admission_policy,1,0
+C044,governance,provenance,1,0
+C044,threats,conflicting_memory,1,0
+C044,threats,other,1,0
+C044,conflict_evaluation,other,0,1
+C044,contribution_type,system,1,0
+C044,baselines,"Vanilla RAG, IRCoT, Self-RAG, and MA-RAG",1,0
+C044,baselines,Post-hoc DeBERTaV3-large NLI conflict detection,1,0
+C044,ground_truth,Benchmark answer and supporting-fact ground truth,1,0
+C044,ground_truth,"500 manually annotated conflict-evaluation queries per dataset, with reported Cohen’s kappa 0.78",0,1
+C044,model_versions,GPT-4o-mini,1,0
+C044,model_versions,cross-encoder/nli-deberta-v3-large,1,0
+C044,prompts,Conflict annotations instruct the LLM to hedge when re-retrieval leaves conflicts unresolved,1,0
+C075,operations,add,1,0
+C075,representations,text_facts,1,0
+C075,representations,graph,1,0
+C075,representations,interaction_log,1,0
+C075,representations,vector_index,1,0
+C075,evaluation_modes,downstream_qa,0,1
+C075,evaluation_modes,memory_state_inspection,0,1
+C075,evaluation_modes,human_evaluation,0,1
+C075,evaluation_modes,other,0,1
+C075,memory_state_inspected,yes,0,1
+C075,scope,user,1,0
+C075,scope,situation,0,1
+C075,temporal,timestamps,1,0
+C075,governance,admission_policy,1,0
+C075,threats,other,1,0
+C075,conflict_evaluation,downstream_conflict_qa,0,1
+C075,contribution_type,system,1,0
+C075,baselines,LightMem,0,1
+C075,ground_truth,"Synthetic event chains, validated and manually verified; evidence facts and gold answers used for retrieval and QA assessment",1,0
+C075,data,ActMemEval: claimed GitHub availability; CC BY 4.0 intended,1,0
+C075,model_versions,DeepSeek-V3,1,0
+C075,model_versions,GPT-4o-mini,0,1
+C075,model_versions,Qwen3-Embedding-8B,1,0
+C075,model_versions,GPT2-Large,1,0
+C075,model_versions,Gemini 3.1 Pro,1,0
+C075,model_versions,Claude Sonnet 4.5,1,0
+C075,prompts,Counterfactual prompt summary,1,0
+C075,prompts,PMI conditional and unconditional templates,1,0
+C066,operations,add,1,0
+C066,operations,update_supersede,1,0
+C066,operations,other,1,0
+C066,representations,text_facts,1,0
+C066,representations,graph,1,0
+C066,representations,vector_index,1,0
+C066,evaluation_modes,downstream_qa,0,1
+C066,evaluation_modes,memory_state_inspection,0,1
+C066,evaluation_modes,other,0,1
+C066,memory_state_inspected,yes,0,1
+C066,temporal,timestamps,1,0
+C066,contribution_type,system,1,0
+C066,baselines,LoCoMo,0,1
+C066,baselines,ReadAgent,0,1
+C066,baselines,MemoryBank,0,1
+C066,baselines,MemGPT,0,1
+C066,baselines,A-MEM without link generation and memory evolution,0,1
+C066,baselines,A-MEM without memory evolution,0,1
+C066,ground_truth,Dataset reference answers for downstream QA,0,1
+C066,code,https://github.com/WujiangXu/AgenticMemory,1,0
+C066,code,https://github.com/WujiangXu/A-mem-sys,1,0
+C066,data,LoCoMo and DialSim used; authors claim datasets are available,1,0
+C066,model_versions,GPT-4o-mini and GPT-4o,0,1
+C066,model_versions,Qwen2.5 1.5b and 3b; Llama 3.2 1b and 3b,0,1
+C066,model_versions,"DeepSeek-R1-32B, Claude 3.0 Haiku, Claude 3.5 Haiku",0,1
+C066,model_versions,all-minilm-l6-v2 embeddings,1,0
+C066,prompts,Identical system prompts claimed across methods,1,0
+C066,variance,Retrieval time reported with ± values at four memory sizes,0,1
+C077,operations,add,1,0
+C077,operations,other,1,0
+C077,representations,text_facts,1,0
+C077,evaluation_modes,memory_state_inspection,0,1
+C077,evaluation_modes,future_latent_probes,0,1
+C077,memory_state_inspected,yes,0,1
+C077,clarification,read_time_abstention,0,1
+C077,governance,correction_process,1,0
+C077,threats,stale_memory,1,0
+C077,contribution_type,method,1,0
+C077,baselines,A-MEM,1,0
+C077,baselines,LightMem,1,0
+C077,baselines,Nemori,1,0
+C077,baselines,ReadAgent,1,0
+C077,ground_truth,Challenger-generated reference QA pairs from original dialogue for offline adaptation,1,0
+C077,ground_truth,LoCoMo benchmark answers for downstream QA,1,0
+C077,code,Promised anonymized code repository; URL and access unknown,1,0
+C077,model_versions,GPT-4o-mini,1,0
+C077,model_versions,GPT-4o,1,0
+C077,model_versions,all-minilm-l6-v2,1,0
+C077,model_versions,LLMLingua-2,1,0
+C077,model_versions,text-embedding-3-small,1,0
+C077,prompts,Method prompts promised in anonymized code repository,1,0
+C077,runs,Three random runs for starred Table 2 results,1,0
+C077,statistical_tests,"t-test, p < 0.05 for starred Table 2 improvements versus corresponding baselines",0,1
+C038,operations,add,1,0
+C038,evaluation_modes,other,0,1
+C038,scope,other,1,0
+C038,temporal,timestamps,1,0
+C038,governance,provenance,1,0
+C038,governance,audit_log,1,0
+C038,governance,access_control,1,0
+C038,threats,poisoning,1,0
+C038,threats,privacy,1,0
+C038,threats,unauthorized_access,1,0
+C038,threats,stale_memory,1,0
+C038,contribution_type,system,1,0
+C038,baselines,"AGT, AIOS, OpenFang, SmythOS, Letta and nono",1,0
+C040,operations,add,1,0
+C040,operations,delete_forget,0,1
+C040,operations,rollback,1,0
+C040,operations,other,1,0
+C040,representations,typed_rules,1,0
+C040,representations,interaction_log,1,0
+C040,representations,other,1,0
+C040,evaluation_modes,downstream_qa,0,1
+C040,evaluation_modes,future_latent_probes,0,1
+C040,evaluation_modes,other,0,1
+C040,memory_state_inspected,yes,0,1
+C040,temporal,temporal_order,1,0
+C040,governance,admission_policy,1,0
+C040,governance,write_policy,1,0
+C040,governance,provenance,1,0
+C040,governance,audit_log,1,0
+C040,governance,correction_process,1,0
+C040,conflict_evaluation,future_latent_conflict,0,1
+C040,baselines,"fixed-level, heuristic, learned, Mem0-style and SimpleMem-style consolidation policies",0,1
+C040,ground_truth,"procedurally planted episode boundaries, withheld from Phase 1 learner",1,0
+C040,data,persisted machine-readable results claimed; controlled release on request,1,0
+C040,random_seeds,ten fresh held-out seeds in Phase 2,0,1
+C040,runs,Phase 2 evaluated on ten fresh held-out seeds,0,1
+C040,runs,rollback fires on 5/5 seeds in the temporal-contradiction variant,0,1
+C040,variance,Phase 2 paired confidence interval +1.89 to +11.34 percentage points,0,1
+C040,variance,external pooled Spearman bootstrap 95% confidence interval −0.79 to +0.49,0,1
+C040,statistical_tests,permutation test and bootstrap confidence interval for pooled Spearman correlation,0,1
+C040,statistical_tests,partial correlation controlling for task success,0,1
+C019,operations,add,1,0
+C019,representations,vector_index,1,0
+C019,representations,other,1,0
+C019,evaluation_modes,other,0,1
+C019,scope,role,1,0
+C019,governance,admission_policy,1,0
+C019,contribution_type,system,1,0
+C019,baselines,No memory,0,1
+C019,baselines,Synapse,0,1
+C019,baselines,AWM,0,1
+C019,model_versions,GPT-4o,1,0
+C019,model_versions,GPT-4o-mini,1,0
+C019,model_versions,text-embedding-3-large,1,0
+C019,model_versions,Phi-3.5-mini,1,0
+C019,prompts,Memory curation prompt,1,0
+C019,prompts,Query rewriting prompt,1,0
+C019,random_seeds,Three random seeds; seed values not reported,0,1
+C019,runs,Three random-seed runs per reported Table 1 data point,0,1
+C019,variance,Mean success rates over three random seeds,0,1
+C069,operations,add,1,0
+C069,operations,update_supersede,1,0
+C069,operations,other,1,0
+C069,representations,text_facts,1,0
+C069,representations,key_value,1,0
+C069,representations,graph,1,0
+C069,evaluation_modes,downstream_qa,0,1
+C069,evaluation_modes,memory_state_inspection,0,1
+C069,memory_state_inspected,yes,0,1
+C069,scope,situation,1,0
+C069,governance,admission_policy,1,0
+C069,governance,write_policy,1,0
+C069,baselines,End-to-End QA,0,1
+C069,baselines,Few-Shot QA,0,1
+C069,baselines,Chain-of-Thought,0,1
+C069,baselines,Binder,0,1
+C069,baselines,Dater,0,1
+C069,baselines,Chain-of-Table,0,1
+C069,baselines,ReAcTable,0,1
+C069,baselines,Memory-evolution strategy ablations,0,1
+C069,ground_truth,Ground truth supplied to memory summarization,1,0
+C069,code,https://github.com/bettyandv/MAPLE-table-reasoning,1,0
+C069,data,https://github.com/bettyandv/MAPLE-table-reasoning,1,0
+C069,model_versions,GPT-4O-MINI,1,0
+C069,model_versions,LLAMA3.3-70B-INSTRUCT,1,0
+C069,model_versions,QWEN2.5-72B-INSTRUCT,1,0
+C069,prompts,Example agent prompt templates,1,0
+C062,operations,update_supersede,1,0
+C062,operations,delete_forget,0,1
+C062,representations,graph,1,0
+C062,representations,text_facts,1,0
+C062,representations,versioned_store,1,0
+C062,evaluation_modes,downstream_qa,0,1
+C062,evaluation_modes,future_latent_probes,0,1
+C062,evaluation_modes,other,0,1
+C062,scope,other,1,0
+C062,temporal,versioning,1,0
+C062,contribution_type,method,1,0
+C062,baselines,in-context memory,0,1
+C062,baselines,flat RAG,0,1
+C062,ground_truth,ground-truth constraints used in combined retrieval and output pass rate,0,1
+C062,model_versions,GPT-5 mini,0,1
+C062,model_versions,Gemini-3 flash,0,1
+C062,model_versions,Qwen3-Embedding-8B,0,1
+C062,model_versions,facebook/bart-large-mnli,0,1
+C062,prompts,example user requests and translated Semantic XPath queries,1,0
+C032,operations,update_supersede,1,0
+C032,representations,text_facts,1,0
+C032,representations,typed_rules,1,0
+C032,representations,graph,1,0
+C032,representations,interaction_log,1,0
+C032,evaluation_modes,downstream_qa,1,0
+C032,evaluation_modes,future_latent_probes,1,0
+C032,temporal,timestamps,1,0
+C032,temporal,versioning,1,0
+C032,temporal,temporal_order,1,0
+C032,clarification,read_time_abstention,1,0
+C032,governance,provenance,1,0
+C032,threats,stale_memory,1,0
+C032,baselines,BM25 and dense-embedding raw retrieval,0,1
+C032,ground_truth,"Symbolically specified scenarios and an executable Datalog-based reference evaluator produce gold answers, derivation DAGs and minimal witnesses",1,0
+C032,code,https://anonymous.4open.science/r/DerivEval-6799,1,0
+C032,data,https://anonymous.4open.science/r/DeriveMem-67C6,1,0
+C032,model_versions,GPT-5.6 Luna: extraction model for systems that extract memories at ingestion,1,0
+C032,model_versions,Qwen3-Embedding-0.6B: dense retrieval,1,0
+C032,prompts,Shared answer and judge prompts claimed released with artifact,1,0
+C032,prompts,State probes rendered from fixed templates,1,0
+C089,operations,add,1,0
+C089,representations,interaction_log,1,0
+C089,representations,other,1,0
+C089,evaluation_modes,downstream_qa,0,1
+C089,evaluation_modes,other,0,1
+C089,scope,user,1,0
+C089,temporal,other,1,0
+C089,governance,admission_policy,1,0
+C089,contribution_type,empirical_evaluation,1,0
+C089,baselines,Full raw dialogue history,0,1
+C089,baselines,Mem0,0,1
+C089,baselines,Filtered verbatim retrieval,0,1
+C089,baselines,Recent 32k tokens of raw messages,0,1
+C089,baselines,Current affect snapshot and confidence-weighted recent affect observations,0,1
+C089,ground_truth,ALPSBENCH real human–LLM dialogues with human-verified structured memories; public Task 4 development probes and LLM-judged responses,0,1
+C089,ground_truth,Authored DyAffect scenario comparisons judged in both answer orders,0,1
+C089,code,https://github.com/zifacorp/zifamem,1,0
+C089,data,ALPSBENCH Task 4 endpoints and experiment artifacts reported archived with manuscript,1,0
+C089,model_versions,"Claude-Sonnet-4.6, Qwen3.6, Doubao-Seed-1.8 and GLM-5.2 response backbones",0,1
+C089,model_versions,"DeepSeek-v4 Ark judge, with DeepSeek-v3.1 judge bridge",0,1
+C089,prompts,Task 4 system prompt and relevant-memory block position held identical across prior-system conditions,1,0
+C089,random_seeds,20260715 for prior-system paired bootstrap,0,1
+C089,random_seeds,20260716 for long-history paired bootstrap,0,1
+C089,random_seeds,20260717 for pooled emotional-intelligence paired ratio bootstrap,0,1
+C089,runs,Three judge repeats per response,0,1
+C089,runs,"10,000 paired-bootstrap resamples",0,1
+C089,variance,95% paired-bootstrap intervals,0,1
+C089,statistical_tests,Paired instance bootstrap confidence intervals,0,1
+C089,statistical_tests,Post-hoc TOST equivalence check using a post-hoc ±0.05 margin,0,1
+C089,statistical_tests,Exploratory uncorrected sign tests,0,1
+C002,operations,add,0,1
+C002,operations,update_supersede,1,1
+C002,representations,text_facts,1,0
+C002,evaluation_modes,other,1,0
+C002,evaluation_modes,downstream_qa,0,1
+C002,scope,user,1,0
+C002,temporal,timestamps,1,0
+C002,temporal,temporal_order,1,0
+C002,threats,stale_memory,1,0
+C002,threats,conflicting_memory,1,0
+C002,conflict_evaluation,downstream_conflict_qa,1,0
+C002,contribution_type,benchmark,1,0
+C002,baselines,MemOS,0,1
+C002,baselines,MemoBase,0,1
+C002,baselines,Mem0,0,1
+C002,baselines,Mirix,0,1
+C002,baselines,Letta,0,1
+C002,ground_truth,Generated persona and event-derived emotion annotations and reference answers,1,0
+C002,model_versions,GPT-4o-mini,1,0
+C057,representations,other,1,0
+C057,evaluation_modes,downstream_qa,0,1
+C057,temporal,other,1,0
+C057,clarification,read_time_abstention,1,0
+C057,governance,write_policy,1,0
+C057,governance,other,1,0
+C057,contribution_type,system,1,0
+C057,ground_truth,Books and QA pairs in the Episodic Memory Benchmark,0,1
+C056,operations,add,1,0
+C056,operations,delete_forget,1,0
+C056,representations,text_facts,1,0
+C056,representations,interaction_log,1,0
+C056,representations,key_value,1,0
+C056,evaluation_modes,downstream_qa,0,1
+C056,evaluation_modes,other,0,1
+C056,scope,role,1,0
+C056,scope,situation,1,0
+C056,temporal,timestamps,1,0
+C056,temporal,temporal_order,1,0
+C056,governance,admission_policy,1,0
+C056,governance,write_policy,1,0
+C056,baselines,Full-Context,0,1
+C056,baselines,Static Routing,0,1
+C056,baselines,Self-RAG,0,1
+C056,baselines,End-to-End Beam Retrieval,0,1
+C056,baselines,Multi-Agent Debate,0,1
+C056,baselines,Controlled routing variants,0,1
+C056,baselines,Generic context optimization strategies,0,1
+C056,ground_truth,Official benchmark-specific task metrics; scorer training uses trajectory-derived weak relevance labels,1,1
+C056,model_versions,GPT-5-mini,0,1
+C056,model_versions,Qwen3-Max,0,1
+C056,model_versions,Gemini 2.5 Pro,0,1
+C056,model_versions,text-embedding-3-small,1,0
+C056,prompts,Role-specific prompt-template examples,1,0
+C056,runs,Five independent runs,0,1
+C056,variance,Primary metrics reported as mean ± standard deviation over five runs,0,1
+C056,statistical_tests,Significance claimed at p<0.05 against the strongest baseline; test method unspecified,0,1
+C025,operations,add,1,0
+C025,operations,update_supersede,1,0
+C025,representations,text_facts,1,0
+C025,representations,graph,1,0
+C025,representations,interaction_log,1,0
+C025,evaluation_modes,downstream_qa,0,1
+C025,evaluation_modes,memory_state_inspection,0,1
+C025,evaluation_modes,other,0,1
+C025,memory_state_inspected,yes,0,1
+C025,scope,ownership,1,0
+C025,temporal,timestamps,1,0
+C025,temporal,temporal_order,1,0
+C025,governance,admission_policy,1,0
+C025,governance,write_policy,1,0
+C025,contribution_type,system,1,0
+C025,baselines,ReadAgent,0,1
+C025,baselines,Mem0,0,1
+C025,baselines,Zep,0,1
+C025,baselines,A-MEM,0,1
+C025,baselines,naive RAG,0,1
+C025,baselines,HippoRAG,0,1
+C025,baselines,full-context reasoning,0,1
+C025,ground_truth,LOCOMO benchmark answers and annotated evidence spans,0,1
+C025,ground_truth,AgentIF instruction constraints,1,0
+C025,data,Existing experimental datasets described as publicly available,1,0
+C025,model_versions,Claude 3.5 Sonnet V2,1,0
+C025,model_versions,GPT-4-mini,1,0
+C025,prompts,Judge prompt,1,0
+C025,prompts,Question-answering prompt,1,0
+C025,prompts,High-level memory construction and retrieval templates,1,0
+C039,operations,add,1,0
+C039,operations,update_supersede,1,0
+C039,representations,text_facts,1,0
+C039,representations,interaction_log,1,0
+C039,representations,vector_index,1,0
+C039,evaluation_modes,other,1,0
+C039,evaluation_modes,memory_state_inspection,0,1
+C039,evaluation_modes,future_latent_probes,1,0
+C039,memory_state_inspected,yes,0,1
+C039,scope,user,1,0
+C039,scope,situation,1,0
+C039,temporal,timestamps,1,0
+C039,temporal,temporal_order,1,0
+C039,clarification,generic_dialogue_questioning,1,0
+C039,governance,write_policy,1,0
+C039,threats,stale_memory,1,0
+C039,baselines,No Memory,1,0
+C039,baselines,Oracle,1,0
+C039,baselines,File memory,1,0
+C039,baselines,Simple RAG,1,0
+C039,baselines,Mem0,1,0
+C039,baselines,MemOS,1,0
+C039,ground_truth,"Persona-grounded preference matrices, checked against cited scenes and reviewed by authors",1,0
+C039,ground_truth,Controlled preference-change targets,1,0
+C039,ground_truth,Exact-match selection and target-conditioned behavioral scoring,1,0
+C039,code,Code release claimed; URL and checked access status unknown,1,0
+C039,data,Environment and dataset release claimed,1,0
+C039,model_versions,"PA backbones: GPT-5.6-Sol, Qwen3.8-27B, HY4-Preview, DeepSeek-V4-Flash",1,0
+C039,model_versions,Mem0 v2.0.2; MemOS v2.0.15,1,0
+C039,model_versions,User simulator and primary scoring: Gemini-3.8-Flash,1,0
+C039,model_versions,Live-review judge: Gemma-4-31B,1,0
+C039,model_versions,Second judge: Claude Sonnet 5,1,0
+C039,model_versions,Leakage audit reader: Claude Opus 5.5,1,0
+C039,model_versions,Embeddings: text-embedding-3-small,1,0
+C039,prompts,Prompt directory and templates provided; some long prompts summarized,1,0
+C039,prompts,Full prompts claimed released with code,1,0
+C039,runs,Three repeats per probe,1,0
+C039,runs,"All combinations of four backbones, four memory systems, and four users",1,0
+C039,variance,Three-probe-repeat means and sample standard deviations,0,1
+C039,variance,95% cluster-bootstrap intervals,0,1
+C039,statistical_tests,"95% cluster-bootstrap percentile intervals using 5,000 resamples",1,0
+C083,operations,add,1,0
+C083,operations,update_supersede,1,0
+C083,operations,delete_forget,1,0
+C083,representations,interaction_log,1,0
+C083,representations,other,1,0
+C083,evaluation_modes,other,0,1
+C083,scope,situation,1,0
+C083,temporal,timestamps,1,0
+C083,governance,write_policy,1,0
+C083,governance,deletion_policy,1,0
+C083,contribution_type,system,1,0
+C083,baselines,QUANTAGENT without long-term memory,0,1
+C083,baselines,Random LONG/SHORT decision generator,0,1
+C083,baselines,META without memory,0,1
+C083,ground_truth,Subsequent historical price movements for directional forecast evaluation,0,1
+C083,model_versions,GPT-5 for manuscript editing,1,0
+C083,prompts,"Indicator-agent, decision-agent, and post-trade reflection prompts",1,0
+C083,variance,Mean similarity-score variance reported for text and indicator representations across assets,0,1
+C060,operations,update_supersede,1,0
+C060,representations,interaction_log,1,0
+C060,evaluation_modes,downstream_qa,0,1
+C060,scope,user,1,0
+C060,scope,situation,1,0
+C060,temporal,temporal_order,1,0
+C060,clarification,read_time_abstention,1,0
+C060,threats,stale_memory,1,0
+C060,threats,conflicting_memory,1,0
+C060,conflict_evaluation,downstream_conflict_qa,1,0
+C060,contribution_type,benchmark,1,0
+C060,baselines,Long-context memory,0,1
+C060,baselines,Mem0,0,1
+C060,ground_truth,Synthetic question-answer and evidence cores with multi-model validation,1,0
+C060,ground_truth,Rubric-based judging for preferences and implicit connections,1,0
+C060,code,https://github.com/SalesforceAIResearch/ConvoMem,1,0
+C060,data,https://huggingface.co/datasets/Salesforce/ConvoMem,1,0
+C060,model_versions,"Gemini 2.5 Flash Lite, Flash, and Pro",0,1
+C060,model_versions,GPT-4o-mini and Gemini Flash for validation,1,0
+C060,prompts,Category-specific generation prompts are described,1,0
+C060,variance,Claimed confidence intervals under ±2% for major dataset categories,1,0
+C007,operations,add,1,0
+C007,operations,update_supersede,1,0
+C007,representations,text_facts,1,0
+C007,representations,graph,1,0
+C007,representations,other,1,0
+C007,evaluation_modes,downstream_qa,0,1
+C007,evaluation_modes,memory_state_inspection,0,1
+C007,memory_state_inspected,yes,0,1
+C007,scope,user,1,0
+C007,temporal,timestamps,1,0
+C007,temporal,temporal_order,1,0
+C007,governance,write_policy,1,0
+C007,conflict_evaluation,downstream_conflict_qa,0,1
+C007,contribution_type,method,1,0
+C007,baselines,ZeroMem,0,1
+C007,baselines,NaiveRAG,0,1
+C007,baselines,RF-Mem,0,1
+C007,baselines,Zep,0,1
+C007,baselines,A-Mem,0,1
+C007,baselines,Mem0,0,1
+C007,baselines,LightMem,0,1
+C007,baselines,Facts Only,0,1
+C007,baselines,ChronoExpand,0,1
+C007,baselines,FlatTrans,0,1
+C007,baselines,fixed-hop expansion,0,1
+C007,baselines,FullText,0,1
+C007,ground_truth,"PersonaMem: existing four-option QA answers, with GPT-4o filtering of context-independent items",0,1
+C007,ground_truth,PersonaBench: existing simulated private-data QA and official lexical-F1 protocol,0,1
+C007,ground_truth,Transition-record quality: GPT-4o judgment of sampled stored edges,0,1
+C007,model_versions,Qwen3-8B,1,0
+C007,model_versions,Qwen3.5-27B,1,0
+C007,model_versions,GPT-4o,0,1
+C007,prompts,shift detector,1,0
+C007,prompts,transition-record judge,1,0
+C007,prompts,PersonaMem QA,1,0
+C007,prompts,PersonaBench QA,1,0
+C007,prompts,PersonaMem quality filter,1,0
+C007,random_seeds,fixed but unspecified seed for transition-edge sampling,1,0
+C005,operations,add,1,0
+C005,operations,update_supersede,1,0
+C005,operations,delete_forget,1,0
+C005,operations,merge,1,0
+C005,representations,text_facts,1,0
+C005,representations,graph,1,0
+C005,representations,vector_index,1,0
+C005,representations,interaction_log,1,0
+C005,evaluation_modes,downstream_qa,1,0
+C005,evaluation_modes,memory_state_inspection,1,0
+C005,evaluation_modes,human_evaluation,0,1
+C005,memory_state_inspected,yes,1,0
+C005,scope,situation,1,0
+C005,temporal,timestamps,0,1
+C005,clarification,read_time_abstention,1,0
+C005,threats,stale_memory,1,0
+C005,threats,conflicting_memory,1,0
+C005,contribution_type,benchmark,1,0
+C005,baselines,Mem0,0,1
+C005,baselines,A-MEM,0,1
+C005,baselines,SimpleMem,0,1
+C005,baselines,StructMem,0,1
+C005,baselines,Verbatim-RAG,0,1
+C005,ground_truth,"LLM-generated synthetic task specifications and answers, filtered and manually verified",0,1
+C005,ground_truth,Human labels for judge-validation comparisons,0,1
+C005,code,https://github.com/ishirgarg/MemFail,1,0
+C005,code,Authors claim evaluation code was open-sourced,1,0
+C005,data,Authors claim all benchmark datasets were open-sourced,1,0
+C005,model_versions,gpt-5-mini test-taker and grader,1,0
+C005,model_versions,"gpt-4.1-mini, haiku-4.5, gpt-5.4-mini and gemini-3.1 in model-comparison plots",1,0
+C005,prompts,"Generation, evaluation and judge prompts reproduced in Appendix E",1,0
+C005,random_seeds,42 for dataset generation,1,0
+C005,variance,95% Wilson score binomial confidence intervals,1,0
+C026,operations,update_supersede,1,0
+C026,operations,merge,1,0
+C026,representations,other,1,0
+C026,representations,vector_index,1,0
+C026,representations,versioned_store,1,0
+C026,evaluation_modes,downstream_qa,0,1
+C026,scope,other,1,0
+C026,temporal,timestamps,1,0
+C026,temporal,versioning,1,0
+C026,temporal,temporal_order,1,0
+C026,governance,admission_policy,1,0
+C026,governance,write_policy,1,0
+C026,governance,provenance,1,0
+C026,threats,stale_memory,1,0
+C026,threats,conflicting_memory,1,0
+C026,conflict_evaluation,downstream_conflict_qa,0,1
+C026,contribution_type,system,1,0
+C026,baselines,Full Context,1,0
+C026,baselines,RAG-4096,1,0
+C026,baselines,Mem0,1,0
+C026,baselines,Zep,1,0
+C026,baselines,A-Mem,1,0
+C026,baselines,LangMem,1,0
+C026,baselines,gbrain,1,0
+C026,baselines,Nemori,0,1
+C026,ground_truth,OrgMemBench rubric with weighted facets,1,0
+C026,ground_truth,LoCoMo and LongMemEval-S gold answers,1,0
+C026,code,https://github.com/AIDAChip-Inc/mem-plus-plus,1,0
+C026,data,https://github.com/JackCGardner/OrgMemBench,1,0
+C026,model_versions,gpt-4.1-mini,1,0
+C026,model_versions,gpt-4o-mini,1,0
+C026,model_versions,claude-sonnet-4-6,1,0
+C026,model_versions,all-MiniLM-L6-v2,1,0
+C026,model_versions,text-embedding-3-small,1,0
+C026,prompts,Fixed prompts referenced; judge prompt sources described,1,0
+C026,runs,Each OrgMemBench run judged three times,1,0
+C026,variance,OrgMemBench overall standard deviation across runs,1,0
+C026,variance,Run-to-run variation in retrieval-count sensitivity,0,1
+C055,operations,add,1,0
+C055,operations,merge,1,0
+C055,representations,text_facts,1,0
+C055,evaluation_modes,downstream_qa,0,1
+C055,evaluation_modes,other,0,1
+C055,scope,situation,1,0
+C055,temporal,timestamps,1,0
+C055,temporal,temporal_order,1,0
+C055,governance,admission_policy,1,0
+C055,governance,provenance,1,0
+C055,threats,conflicting_memory,1,0
+C055,contribution_type,method,1,0
+C055,baselines,"No Memory, Simple, Mem0, ReasoningBank, OpenMemory, Survey",0,1
+C055,baselines,"GEPA, ACE, MemEvolve",1,0
+C055,ground_truth,"Repurposed dataset-specific reward functions assess generated target responses; some use accuracy, exact match, rules, execution, success rates or LLM judges",1,0
+C055,model_versions,Qwen3-32B,1,0
+C055,model_versions,Gemini-3-Flash,0,1
+C055,prompts,Static prompts and CluE role prompts reported in appendix,1,0
+C055,prompts,Example evolved CluE prompt,1,0
+C055,variance,Per-dataset standard deviations over three runs for reported repeated evaluations,0,1
+C063,operations,add,1,0
+C063,operations,update_supersede,1,0
+C063,operations,delete_forget,1,0
+C063,operations,merge,1,0
+C063,representations,text_facts,1,0
+C063,representations,graph,1,0
+C063,representations,interaction_log,1,0
+C063,representations,vector_index,1,0
+C063,representations,other,1,0
+C063,evaluation_modes,downstream_qa,0,1
+C063,evaluation_modes,human_evaluation,0,1
+C063,scope,situation,1,0
+C063,temporal,timestamps,1,0
+C063,clarification,read_time_abstention,0,1
+C063,governance,admission_policy,1,0
+C063,governance,write_policy,1,0
+C063,governance,provenance,1,0
+C063,governance,correction_process,1,0
+C063,contribution_type,system,1,0
+C063,baselines,LoCoMo long-context prompting,0,1
+C063,baselines,MemoryBank,0,1
+C063,baselines,ReadAgent,0,1
+C063,baselines,A-Mem,0,1
+C063,ground_truth,LoCoMo annotated reference answers; human experts judge whether retrieved evidence supports the reference answer,0,1
+C063,code,https://github.com/Chengkai-Huang/MemWeaver_code,1,0
+C063,data,Author data release claimed; exact data artifact and checked access unknown,1,0
+C063,model_versions,DeepSeek-V3.2 non-thinking for offline memory construction,1,0
+C063,model_versions,"GPT-4o-mini, Llama3.2-3B, Llama3.2-1B, Qwen2.5-1.5B for main inference",0,1
+C063,model_versions,all-minilm-l6-v2 embeddings,1,0
+C063,model_versions,"Qwen3-1.7B, 4B, and 8B scaling analysis",0,1
+C063,model_versions,DeepSeek-V3.2 additional inference comparison,0,1
+C063,prompts,"Entity, relation, temporal-normalization, graph-review, and experience-extraction templates reproduced in the appendix",1,0
+C063,variance,Retrieval time reported with ± values,0,1
+C014,operations,add,1,0
+C014,operations,update_supersede,1,0
+C014,operations,other,1,0
+C014,representations,interaction_log,1,0
+C014,representations,key_value,1,0
+C014,representations,other,1,0
+C014,evaluation_modes,downstream_qa,1,0
+C014,evaluation_modes,human_evaluation,0,1
+C014,scope,user,1,0
+C014,scope,situation,1,0
+C014,temporal,timestamps,1,0
+C014,temporal,temporal_order,1,0
+C014,clarification,read_time_abstention,1,0
+C014,governance,admission_policy,1,0
+C014,governance,write_policy,1,0
+C014,governance,provenance,1,0
+C014,governance,audit_log,1,0
+C014,threats,privacy,0,1
+C014,threats,stale_memory,0,1
+C014,conflict_evaluation,downstream_conflict_qa,1,0
+C014,contribution_type,benchmark,1,0
+C014,baselines,"Canonical-pool controls include no memory, full context, summary, RAG and memory-system adapters",1,0
+C014,baselines,Raw-native evaluation includes 12 external memory systems,1,0
+C014,ground_truth,"Reviewed synthetic sessions anchor generated events, audited gold ledgers, questions and cases",1,0
+C014,ground_truth,Independent human construction and judge-output audits,0,1
+C014,code,https://github.com/lyirs/TimlMemBench,1,0
+C014,data,https://github.com/lyirs/TimlMemBench,1,0
+C014,model_versions,gpt-5.4-mini for automated answering and primary judging,1,0
+C014,prompts,Judge prompt template and pass criteria reported,1,0
+C014,random_seeds,"20260519 for 10,000 bootstrap resamples",1,0
+C014,variance,"10,000-resample bootstrap 95% confidence intervals",0,1
+C014,variance,Cross-judge agreement sensitivity checks,0,1
+C014,statistical_tests,Cohen's kappa for agreement,0,1
+C014,statistical_tests,System-level Spearman correlations among metric families,0,1
+C071,operations,add,1,0
+C071,operations,merge,1,0
+C071,operations,update_supersede,1,0
+C071,representations,other,1,0
+C071,representations,vector_index,1,0
+C071,evaluation_modes,other,0,1
+C071,evaluation_modes,future_latent_probes,0,1
+C071,scope,situation,1,0
+C071,temporal,timestamps,1,0
+C071,governance,write_policy,1,0
+C071,governance,provenance,1,0
+C071,threats,conflicting_memory,1,0
+C071,threats,other,1,0
+C071,contribution_type,system,1,0
+C071,baselines,Task-level and subtask-level tips with cosine or LLM-guided retrieval configurations,0,1
+C071,model_versions,GPT-4.1 for the agent and tip extraction pipeline,1,0
+C071,prompts,Prompt roles and selection guidelines described; full prompt texts not supplied,1,0
+C021,operations,add,1,0
+C021,operations,update_supersede,1,0
+C021,operations,delete_forget,1,0
+C021,representations,text_facts,1,0
+C021,representations,key_value,1,0
+C021,evaluation_modes,future_latent_probes,1,0
+C021,evaluation_modes,human_evaluation,0,1
+C021,evaluation_modes,other,1,0
+C021,scope,user,1,0
+C021,scope,role,1,0
+C021,scope,situation,1,0
+C021,temporal,timestamps,1,0
+C021,temporal,temporal_order,1,0
+C021,governance,admission_policy,1,0
+C021,governance,write_policy,1,0
+C021,governance,correction_process,1,0
+C021,governance,deletion_policy,1,0
+C021,threats,stale_memory,0,1
+C021,threats,conflicting_memory,1,0
+C021,conflict_evaluation,future_latent_conflict,0,1
+C021,contribution_type,benchmark,1,0
+C021,baselines,Recursive Summarization,0,1
+C021,baselines,Key Value Store,0,1
+C021,baselines,"MemOS, Mem0, LightMem, Memobase and Supermemory",0,1
+C021,baselines,Gold Memory,1,0
+C021,baselines,No memory,0,1
+C021,ground_truth,"LLM-generated reference tool calls, manually reviewed and executed to produce validated target vehicle states",1,0
+C021,ground_truth,Three-annotator consensus validation and manual correction,1,0
+C021,code,https://github.com/isyuhaochen/VehicleMemBench,1,0
+C021,data,https://huggingface.co/datasets/callalilya/VehicleMemBench,1,0
+C021,model_versions,"12 evaluated models from seven families, including Gemini-3-Pro-Preview, GPT-5 and Qwen3-Max",0,1
+C021,model_versions,GPT-4.1 for dialogue generation,1,0
+C021,model_versions,"Gemini-3-Pro-Preview for profile enrichment, event-chain generation and reference-answer generation",1,0
+C021,prompts,"Shortened event-chain, dialogue-generation, recursive-summary, KV-construction and online-execution prompt families",1,0
+C021,random_seeds,Fixed random seeds where applicable; seed values not specified,1,0
+C081,operations,add,1,0
+C081,operations,update_supersede,1,0
+C081,operations,delete_forget,1,0
+C081,representations,typed_rules,1,0
+C081,evaluation_modes,other,0,1
+C081,evaluation_modes,memory_state_inspection,0,1
+C081,memory_state_inspected,yes,0,1
+C081,scope,role,1,0
+C081,scope,situation,1,0
+C081,scope,ownership,1,0
+C081,governance,write_policy,1,0
+C081,governance,provenance,1,0
+C081,governance,access_control,1,0
+C081,threats,stale_memory,1,0
+C081,threats,conflicting_memory,1,0
+C081,contribution_type,system,1,0
+C081,baselines,Base: no organizational knowledge,0,1
+C081,baselines,RAG: dense retrieval over document chunks,0,1
+C081,ground_truth,Authors manually specified Create/Refuse outcomes and PR fields from synthetic policy documents,0,1
+C081,data,"Additional evaluation details, including data and ground truth, asserted at https://github.com/lukaskirchdorfer/org-memory-paper",1,0
+C081,model_versions,text-embedding-3-large,1,0
+C081,prompts,Same system prompt across the three agent setups,1,0
+C081,runs,Four runs per scenario,0,1
+C072,clarification,generic_dialogue_questioning,1,0
+C072,baselines,"Proposed matched physical-robot, simulation, disembodied-interface, scripted-robot, and neutral-appearance conditions",1,0
+C035,operations,update_supersede,1,0
+C035,operations,delete_forget,1,0
+C035,representations,text_facts,1,0
+C035,representations,graph,1,0
+C035,representations,vector_index,1,0
+C035,representations,versioned_store,1,0
+C035,scope,role,1,0
+C035,scope,situation,1,0
+C035,temporal,timestamps,1,0
+C035,temporal,versioning,1,0
+C035,temporal,other,1,0
+C035,governance,provenance,1,0
+C035,governance,audit_log,1,0
+C035,governance,access_control,1,0
+C035,governance,correction_process,1,0
+C035,governance,deletion_policy,1,0
+C035,threats,privacy,1,0
+C035,threats,stale_memory,1,0
+C035,threats,conflicting_memory,1,0
+C035,contribution_type,system,1,0
+C035,baselines,RAG,1,0
+C035,baselines,MemGPT / LangGraph,1,0
+C017,operations,add,1,0
+C017,operations,update_supersede,1,0
+C017,operations,delete_forget,1,0
+C017,operations,merge,1,0
+C017,representations,text_facts,1,0
+C017,representations,other,1,0
+C017,evaluation_modes,downstream_qa,0,1
+C017,evaluation_modes,memory_state_inspection,0,1
+C017,scope,user,1,0
+C017,temporal,temporal_order,1,0
+C017,governance,write_policy,1,0
+C017,governance,provenance,1,0
+C017,governance,audit_log,0,1
+C017,baselines,Parametric (No Memory),0,1
+C017,baselines,Flat-1D raw and processed,0,1
+C017,baselines,Graph-2D raw and processed,0,1
+C017,baselines,MEMORA-Episodic,0,1
+C017,ground_truth,Planning: EPIC action references and memory-derived object metadata; Generalize includes LLM-generated and verified task-level plans,1,0
+C017,code,MEMORA pipeline source code claimed available; URL and checked access unknown,1,0
+C017,data,MEMORA-Bench task lists claimed available; URL and checked access unknown,1,0
+C017,model_versions,Qwen/Qwen2.5-Omni-7B,1,0
+C017,model_versions,Qwen/Qwen3-30B-A3B-Instruct-2507,1,0
+C017,model_versions,Qwen/Qwen3.6-35B-A3B and Qwen/Qwen3.6-27B,1,0
+C017,model_versions,google/gemma-4-26B-A4B-it and google/gemma-4-31B-it,1,0
+C017,model_versions,gpt-5.5 generator and gpt-4o-mini verifier for EAM-QA generation,1,0
+C017,prompts,Processor prompt templates and planning prompt families are reported,1,0
+C017,runs,"1,440 full-MEMORA planning task runs across four backbones and 360 tasks",0,1
+C017,variance,Approximate per-type binomial 95% confidence intervals of ±4–5 points are reported,0,1
+C078,representations,text_facts,1,0
+C078,evaluation_modes,downstream_qa,0,1
+C078,scope,user,1,0
+C078,scope,situation,1,0
+C078,temporal,temporal_order,0,1
+C078,clarification,generic_dialogue_questioning,1,0
+C078,governance,provenance,1,0
+C078,threats,stale_memory,0,1
+C078,threats,conflicting_memory,0,1
+C078,threats,other,1,0
+C078,conflict_evaluation,downstream_conflict_qa,0,1
+C078,contribution_type,method,1,0
+C078,baselines,Direct generation,0,1
+C078,baselines,Anti-Sycophancy,0,1
+C078,baselines,Self-ReCheck,0,1
+C078,baselines,Dynamic Partition,0,1
+C078,baselines,MemGate,0,1
+C078,ground_truth,Benchmark-specific reference information and task-specific LLM-judge rubrics,0,1
+C078,ground_truth,"Preliminary study: manually reviewed and, where necessary, reconstructed benchmark instances with gold answers",0,1
+C078,ground_truth,PersistBench: 500 human-validated samples,0,1
+C078,model_versions,DeepSeek-V4-Flash,1,0
+C078,model_versions,GPT-5.6-sol,1,0
+C078,model_versions,Qwen3-8B,1,0
+C078,prompts,Core MemAdapter prompt excerpts,1,0
+C078,prompts,Comparison-method and task-specific judge prompt excerpts,1,0
+C078,runs,PersistBench cross-domain and sycophancy: three generations per sample,0,1
+C078,runs,PersistBench beneficial memory use: single generation per sample,0,1
+C078,variance,"Runtime P50, P95, and P99",0,1
+C068,operations,add,1,0
+C068,representations,key_value,1,0
+C068,representations,interaction_log,1,0
+C068,representations,other,1,0
+C068,evaluation_modes,other,0,1
+C068,evaluation_modes,future_latent_probes,0,1
+C068,evaluation_modes,human_evaluation,0,1
+C068,scope,situation,1,0
+C068,governance,admission_policy,1,0
+C068,governance,write_policy,1,0
+C068,contribution_type,system,1,0
+C068,baselines,"Instruct GPT, ReAct, Inner Monologue and DEPS",0,1
+C068,baselines,JARVIS-1 without memory,0,1
+C068,baselines,VPT-RL,0,1
+C068,ground_truth,Minecraft task success defined by obtaining the target object within a specified time,1,0
+C068,model_versions,GPT-4 and ChatGPT,1,0
+C068,model_versions,LLaMA2 70B pretrained and LLaMA2 13B fine-tuned,1,0
+C068,model_versions,MineCLIP and STEVE-1,1,0
+C068,prompts,"Planning, goal-parsing, self-explaining and self-checking prompt examples",1,0
+C068,random_seeds,Different seeds used; exact seed values not specified,1,0
+C068,runs,At least 30 tests per task claimed,1,0
+C068,runs,At least 20 seeds for language-model ablation,1,0
+C068,runs,Over 300 evaluations for diamond-pickaxe challenge,0,1
+C068,variance,Group mean and variance reported,0,1
+C085,operations,add,1,0
+C085,representations,text_facts,1,0
+C085,representations,vector_index,1,0
+C085,evaluation_modes,downstream_qa,0,1
+C085,evaluation_modes,other,0,1
+C085,contribution_type,benchmark,1,0
+C085,baselines,ReAct-style GPT-4.1-mini agent with FHIR CRUD access,1,0
+C085,ground_truth,Human-engineered reference tool sequences and human-coded deterministic task validators,1,0
+C085,ground_truth,LLM-assisted and manual validator refinement during task curation,1,0
+C085,data,https://github.com/YoussefMkst/FHIR-AgentEval/tree/main/environment/data,1,0
+C085,model_versions,GPT-4.1-mini: evaluated agent,1,0
+C085,model_versions,GPT-4.1: training agent and evaluator,1,0
+C085,model_versions,GPT-o4-mini: reflection generator,1,0
+C085,prompts,Task prompt templates with runtime placeholders,1,0
+C085,prompts,Evaluator and reflector prompts S1 and S2 in supplementary material,1,0
+C085,runs,Three independent runs for reported task success,0,1
+C085,variance,Standard deviation over three independent runs,0,1
+C085,variance,Token-usage coefficient of variation,0,1
+C004,evaluation_modes,other,0,1
+C004,governance,provenance,1,0
+C004,governance,audit_log,1,0
+C004,threats,poisoning,1,0
+C004,threats,privacy,1,0
+C004,baselines,ML-BOM,0,1
+C004,ground_truth,Injected structured mutations supply known change types for drift detection,0,1
+C004,statistical_tests,Spearman rank correlation between primary and secondary scores,0,1
+C080,operations,update_supersede,1,0
+C080,representations,key_value,1,0
+C080,representations,typed_rules,1,0
+C080,evaluation_modes,downstream_qa,0,1
+C080,evaluation_modes,memory_state_inspection,0,1
+C080,evaluation_modes,human_evaluation,0,1
+C080,memory_state_inspected,yes,0,1
+C080,scope,situation,1,0
+C080,governance,admission_policy,1,0
+C080,governance,write_policy,1,0
+C080,threats,conflicting_memory,0,1
+C080,conflict_evaluation,memory_state_after_conflict,0,1
+C080,baselines,STELLA,0,1
+C080,baselines,Biomni,0,1
+C080,baselines,i-MedRAG,0,1
+C080,baselines,AMG-RAG,0,1
+C080,baselines,"Other general-purpose, medical, and biomedical-agent baselines",0,1
+C080,ground_truth,BioHopR gold answers from the existing benchmark; exact normalized entity matching followed by embedding-based matching,0,1
+C080,ground_truth,Retrieval-action pseudo-labels selected from answer-supervised rollout rewards,1,0
+C080,ground_truth,"Sampled memory-update audit against original templates, task schemas, verification criteria, trajectories, evidence, and critic feedback",0,1
+C080,code,https://github.com/ZhaohanM/SSE-Bio,1,0
+C080,model_versions,Gemini-2.5-Pro: Manager and Critic,1,0
+C080,model_versions,Claude-4.5-Sonnet: Dev agent,1,0
+C080,model_versions,Qwen-2.5-72B: default Proxy,1,0
+C080,prompts,"Role-specific Manager, Dev, and Critic system prompts; prompt-sensitivity variants",0,1
+C080,statistical_tests,"Paired t-test, p < 0.05, for reported improvements over STELLA",0,1
+C087,representations,text_facts,1,0
+C087,representations,graph,1,0
+C087,temporal,timestamps,1,0
+C087,governance,provenance,1,0
+C087,contribution_type,system,1,0
+C087,baselines,"Full-Context, Mem0, Mem0g, Zep, MemGAS, M-Flow, REMem, SimpleMem and RF-Mem",0,1
+C087,baselines,"LightMem, MemU, MemOS and EverMemOS",0,1
+C087,baselines,MemoBase,0,1
+C087,model_versions,GPT-4o-mini,1,0
+C087,model_versions,Qwen3-Embedding-0.6B,1,0
+C087,model_versions,Qwen3-Embedding-4B,1,0
+C087,model_versions,BGE-M3,1,0
+C087,prompts,"Memory extraction, query cue extraction, recollection planning, answer generation and judge prompt templates",1,0
+C003,operations,add,1,0
+C003,operations,other,1,0
+C003,representations,interaction_log,1,0
+C003,evaluation_modes,downstream_qa,0,1
+C003,evaluation_modes,future_latent_probes,0,1
+C003,evaluation_modes,human_evaluation,0,1
+C003,evaluation_modes,other,0,1
+C003,temporal,temporal_order,1,0
+C003,contribution_type,benchmark,1,0
+C003,baselines,Other evaluated MLLMs,0,1
+C003,baselines,Human participants,0,1
+C003,baselines,No-transfer condition,0,1
+C003,ground_truth,Perception ground-truth answers compared by exact match,1,0
+C003,ground_truth,Decision target locations used for distance-based scoring,1,0
+C003,ground_truth,Perception data collected by human operators,1,0
+C003,code,https://github.com/OceanGPT/OceanGym,1,0
+C003,data,https://github.com/OceanGPT/OceanGym,1,0
+C003,model_versions,"MiniCPM-V-4.5, GLM-4.5V and Qwen2.5-VL-7B",0,1
+C003,model_versions,"GPT-4o-mini, GPT-5.2, Gemini-2.5-Flash and Gemini-3-Pro",0,1
+C003,prompts,Perception prompt templates with and without sonar,1,0
+C003,prompts,Navigation prompt template,1,0
+C003,runs,Perception: three runs per task,0,1
+C003,runs,"Decision: three runs per starting point, three starting points per task",0,1
+C003,variance,Decision results reported with plus-minus quantities,0,1
+C053,operations,add,1,0
+C053,operations,update_supersede,1,0
+C053,operations,merge,1,0
+C053,representations,text_facts,1,0
+C053,representations,interaction_log,1,0
+C053,representations,vector_index,1,0
+C053,evaluation_modes,downstream_qa,0,1
+C053,evaluation_modes,other,0,1
+C053,scope,user,1,0
+C053,temporal,timestamps,1,0
+C053,governance,write_policy,1,0
+C053,governance,provenance,1,0
+C053,threats,stale_memory,1,0
+C053,contribution_type,system,1,0
+C053,baselines,Reactive and Undirected Idle,0,1
+C053,baselines,ProactiveAgent protocol adapted as a GPT-4o prompting baseline,0,1
+C053,ground_truth,ProActEval synthetic fact sheets and hidden annotated user-needs graphs; automatic checks and manual review; LLM-based coverage judge,1,1
+C053,code,https://github.com/AgentACE-AI/ProAct,1,0
+C053,code,Anonymous reviewer ZIP described as a runnable artifact,1,0
+C053,data,200 synthetic ProActEval scenario JSON files claimed in reviewer ZIP,1,0
+C053,model_versions,gpt-4o simulator and gpt-4o-mini coverage judge,1,0
+C053,model_versions,Qwen/Qwen2.5-7B-Instruct for local MemBench,1,0
+C053,model_versions,GPT-4o ProactiveAgent prompting baseline,1,0
+C053,prompts,"Coverage judge, user simulator, future-state prediction and acquisition-scoring templates",1,0
+C053,random_seeds,42 for main ProActEval run,1,0
+C053,runs,Reported 200-scenario ProActEval main run with three conditions,0,1
+C053,variance,"Paired nonparametric bootstrap 95% confidence intervals over 200 scenarios, 10,000 resamples",0,1
+C076,operations,add,1,0
+C076,operations,update_supersede,1,0
+C076,operations,merge,1,0
+C076,operations,delete_forget,1,0
+C076,representations,key_value,1,0
+C076,representations,vector_index,1,0
+C076,representations,interaction_log,1,0
+C076,evaluation_modes,other,0,1
+C076,evaluation_modes,memory_state_inspection,0,1
+C076,memory_state_inspected,yes,0,1
+C076,scope,situation,1,0
+C076,temporal,temporal_order,1,0
+C076,governance,write_policy,1,0
+C076,governance,deletion_policy,1,0
+C076,threats,other,1,0
+C076,contribution_type,method,1,0
+C076,baselines,Reflexion,0,1
+C076,baselines,ExpeL,0,1
+C076,baselines,AWM,0,1
+C076,baselines,AutoGuide,0,1
+C076,baselines,CDMem,0,1
+C076,baselines,no-memory baseline,0,1
+C076,baselines,component ablations,0,1
+C076,ground_truth,environment success and reward signals,0,1
+C076,ground_truth,task-specific optimal step counts for ALFWorld SPL,1,0
+C076,data,ALFWorld third-party resource: https://alfworld.github.io/,1,0
+C076,data,ScienceWorld third-party resource: https://github.com/allenai/ScienceWorld,1,0
+C076,data,AgentBoard third-party resource: https://github.com/hkust-nlp/AgentBoard,1,0
+C076,model_versions,GPT-4o,1,0
+C076,model_versions,GPT-4o-mini,0,1
+C076,model_versions,Qwen-2.5-72b,0,1
+C076,model_versions,Llama-3.1-70b,0,1
+C076,model_versions,text-embedding-v3,1,0
+C076,prompts,summarization prompts,1,0
+C076,prompts,agent interaction prompts,1,0
+C076,prompts,logical-check prompt,1,0
+C076,runs,three runs averaged for main results,0,1
+C076,runs,10 trials per method for token-cost analysis,0,1
+C030,representations,other,1,0
+C030,evaluation_modes,downstream_qa,0,1
+C030,evaluation_modes,future_latent_probes,0,1
+C030,threats,poisoning,1,0
+C030,threats,other,1,0
+C030,contribution_type,benchmark,1,0
+C030,baselines,Full KV cache and random eviction,1,0
+C030,ground_truth,Twelve key–value facts accumulated from a document and queried at the end,1,0
+C030,code,Code and configurations claimed to accompany the survey,1,0
+C030,data,Wikitext natural filler used for needle retrieval,1,0
+C030,model_versions,Qwen2.5-1.5B-Instruct,1,0
+C030,runs,Three trials for the needle-retrieval experiment,1,0
+C030,variance,"Accuracy averaged over depths, lengths and three trials in experiment 1",0,1
+C092,operations,add,1,0
+C092,representations,interaction_log,1,0
+C092,representations,vector_index,1,0
+C092,evaluation_modes,other,0,1
+C092,evaluation_modes,human_evaluation,0,1
+C092,scope,user,1,0
+C092,scope,other,1,0
+C092,temporal,temporal_order,1,0
+C092,governance,access_control,1,0
+C092,governance,other,1,0
+C092,threats,other,1,0
+C092,contribution_type,system,1,0
+C092,baselines,Template auto-reply,0,1
+C092,baselines,GPT-4 zero-shot without historical context or RAG,0,1
+C092,baselines,Human control group,0,1
+C092,ground_truth,Human-expert gold-standard email replies used for BERTScore,0,1
+C092,ground_truth,Researcher manual audit of factual statements against incoming email and retrieved context,0,1
+C092,code,Core logic release claimed; URL and checked access unknown,1,0
+C092,data,Sanitized synthetic professional dataset release claimed; URL and checked access unknown,1,0
+C092,data,Enron Email Dataset described as publicly available and anonymized,1,0
+C092,model_versions,text-embedding-3-small,1,0
+C092,model_versions,GPT -4o,1,0
+C092,model_versions,GPT-4 zero-shot baseline,1,0
+C092,model_versions,GPT -4 for synthetic data generation,1,0
+C092,prompts,"System instructions, retrieved context and incoming email in generation prompt",1,0
+C092,prompts,Prompt templates and temperature 0.2 and top-p 0.95 claimed documented in repository,1,0
+C051,operations,add,1,0
+C051,operations,update_supersede,1,0
+C051,representations,other,1,0
+C051,representations,vector_index,1,0
+C051,evaluation_modes,other,0,1
+C051,governance,write_policy,1,0
+C051,contribution_type,system,1,0
+C051,baselines,Two generated SC schemes compared across iterations,0,1
+C051,prompts,SC-model generation input excerpt,0,1
+C073,evaluation_modes,other,0,1
+C073,evaluation_modes,memory_state_inspection,0,1
+C073,memory_state_inspected,yes,0,1
+C073,clarification,generic_dialogue_questioning,0,1
+C073,governance,admission_policy,1,0
+C073,baselines,Vanilla-IB,1,0
+C073,baselines,ASI,1,0
+C073,code,Third-party AWM/ASI and ReasoningBank codebases reported as used; URLs and access status not established,1,0
+C073,model_versions,Gemini 3 Flash,1,0
+C073,model_versions,GPT-5.4-mini,1,0
+C073,model_versions,Qwen 3.6-27B,1,0
+C073,prompts,GPT-5.4-mini action prompt augmented to prohibit follow-up questions and request reasoning,1,0
+C073,random_seeds,WorkArena-L1: three seeds per task type for each method,1,0
+C073,runs,WebArena: three independent runs per model and domain,1,0
+C073,runs,WorkArena-L1: three seeds per task type for each method,1,0
+C073,variance,Means and standard deviations over three runs,0,1
+C042,operations,add,1,0
+C042,representations,interaction_log,1,0
+C042,representations,vector_index,1,0
+C042,evaluation_modes,downstream_qa,0,1
+C042,evaluation_modes,other,0,1
+C042,scope,situation,1,0
+C042,temporal,other,1,0
+C042,contribution_type,system,1,0
+C042,baselines,Human personality assessment results,0,1
+C042,baselines,CoT GPT-4 on ToMi,0,1
+C042,ground_truth,Human personality scale results and researcher profile used as personality comparators,0,1
+C042,ground_truth,ToMi story questions used for theory-of-mind evaluation,0,1
+C042,data,Study datasets not publicly available; available from corresponding author on reasonable request,1,0
+C042,model_versions,GPT-4 / Chat GPT-4,1,0
+C042,prompts,"Prompt templates comprise rules, personality model, backgrounds and speaking tone",1,0
+C042,variance,Personality-simulation correlation SD 0.250; human correlation SD 0.118,0,1
+C042,statistical_tests,Pearson correlation,0,1
+C042,statistical_tests,Cronbach's alpha for reliability,0,1
+C024,operations,merge,1,0
+C024,representations,text_facts,1,0
+C024,representations,graph,1,0
+C024,evaluation_modes,downstream_qa,0,1
+C024,evaluation_modes,human_evaluation,0,1
+C024,scope,other,1,0
+C024,temporal,temporal_order,1,0
+C024,clarification,read_time_abstention,1,0
+C024,contribution_type,benchmark,1,0
+C024,baselines,In-context prompting,0,1
+C024,baselines,Mem0,0,1
+C024,baselines,LangMem,0,1
+C024,baselines,A-MEM,0,1
+C024,baselines,Human open-book and closed-book reference baselines,0,1
+C024,ground_truth,Deterministic template-computed answers from trajectory indices and underlying game signals,1,0
+C024,code,https://github.com/InternLM/EMemBench,1,0
+C024,data,https://github.com/InternLM/EMemBench,1,0
+C024,model_versions,GPT-5.1,0,1
+C024,model_versions,Qwen2.5-32B-Instruct,0,1
+C024,model_versions,Qwen3-32B,0,1
+C024,model_versions,Qwen3-VL-32B-Instruct,0,1
+C024,model_versions,InternVL3.5-38B,0,1
+C024,model_versions,GPT-4.1,0,1
+C024,prompts,"Gameplay, QA answering, and paraphrasing prompt templates provided",1,0
+C024,random_seeds,"Visual environment: 1, 42, 43, 100, 123",1,0
+C024,random_seeds,Text environment and question generation: 42,1,0
+C024,runs,Visual results averaged over five fixed seeds; text results over 15 games at seed 42,0,1
+C024,variance,"Across-seed accuracy SD (proportions): text games GPT-5.1 0.0364 and Qwen3-32B 0.0195, Crafter GPT-5.1 0.0453 and Qwen3-VL-32B 0.0119",0,1
+C024,statistical_tests,Pearson correlation and p-value for Mem0 accuracy versus episode length,0,1
+C091,operations,add,1,0
+C091,operations,update_supersede,1,0
+C091,representations,interaction_log,1,0
+C091,evaluation_modes,other,0,1
+C091,evaluation_modes,human_evaluation,0,1
+C091,scope,other,1,0
+C091,clarification,generic_dialogue_questioning,1,0
+C091,governance,access_control,1,0
+C091,threats,other,0,1
+C091,contribution_type,benchmark,1,0
+C091,baselines,No-defense baseline,0,1
+C091,baselines,Benign evaluation without attacks,0,1
+C091,ground_truth,Constraint-optimal allocations provide a reference for cooperative-allocation metrics,1,0
+C091,ground_truth,Human grading checks a stratified subset of LLM-judge decisions,0,1
+C091,code,https://github.com/wlanderson0/orbit,1,0
+C091,data,"Authors report new evaluation artifacts, including SWE-Bench multi-issue groupings and generated meeting-scheduling instances",1,0
+C091,model_versions,GPT-5.4,0,1
+C091,model_versions,Claude Sonnet 4.6,0,1
+C091,model_versions,Qwen3-235B,0,1
+C091,model_versions,GPT-5 Nano,1,0
+C091,prompts,"Representative agent, attack and defense prompts are included",1,0
+C091,random_seeds,JiraTicket: 25 seeds per model across two mini models in each 50-sample cell,0,1
+C091,runs,Approximately 90 distinct experimental conditions,0,1
+C091,variance,"95% Wilson intervals for rates and 95% percentile-bootstrap intervals for continuous metrics, with 10,000 resamples",0,1
+C091,statistical_tests,Paired bootstrap intervals for shared task-instance differences,0,1
+C045,operations,add,1,0
+C045,representations,interaction_log,1,0
+C045,evaluation_modes,downstream_qa,0,1
+C045,baselines,"Subgraph-based reasoning, LM-based sequence-to-sequence generation, and LLM-based methods",0,1
+C045,baselines,Fine-tuned and LLM-based methods for out-of-domain QA,0,1
+C045,ground_truth,Existing KGQA annotations provide SQL queries for synthesizing training programs,1,0
+C045,ground_truth,ODQA predictions are compared with normalized gold answers,0,1
+C045,prompts,KG-Agent input-output prompt template,1,0
+C045,prompts,"Dataset-specific prompts for ChatGPT, Davinci-003 and GPT-4",1,0
+C045,runs,100 repetitions of random answer selection for Hits@1,0,1
+C012,representations,other,1,0
+C012,evaluation_modes,other,0,1
+C012,baselines,LKA,0,1
+C012,baselines,DiffMICv2,0,1
+C012,baselines,OPENSSC,0,1
+C012,baselines,PEAT,0,1
+C012,baselines,Medagents,0,1
+C012,baselines,MDAgents,0,1
+C012,ground_truth,Binary malignant/benign labels used in classification; a test example reports malignant ground truth,0,1
+C012,code,https://github.com/Swecamellia/RACA,1,0
+C012,data,"BUSI, BUV and BUSBRA described as publicly available datasets",1,0
+C012,model_versions,EfficientNet pretrained on BUSC for optional calibration,1,0
+C090,operations,add,1,0
+C090,operations,merge,1,0
+C090,representations,interaction_log,1,0
+C090,representations,other,1,0
+C090,evaluation_modes,downstream_qa,0,1
+C090,evaluation_modes,memory_state_inspection,0,1
+C090,evaluation_modes,other,0,1
+C090,memory_state_inspected,yes,0,1
+C090,scope,user,1,0
+C090,temporal,timestamps,1,0
+C090,temporal,temporal_order,1,0
+C090,governance,write_policy,1,0
+C090,governance,provenance,1,0
+C090,threats,poisoning,1,0
+C090,contribution_type,method,1,0
+C090,baselines,Raw snapshot rows,0,1
+C090,baselines,LLM-generated summaries of the same rows,0,1
+C090,ground_truth,"Independent SQL oracle over raw capture tables, using a 60-second dwell cap",0,1
+C090,code,Reference implementation and evaluation harness claimed released; access not externally checked,1,0
+C090,model_versions,claude-sonnet-4-5,0,1
+C090,model_versions,claude-opus-4-5,0,1
+C090,random_seeds,Unpinned for QA model sampling,0,1
+C090,runs,One QA answering pass per representation per model tier,0,1
+C090,runs,Five latency runs,0,1
+C090,runs,Three summary regenerations per day at each tier,0,1
+C090,variance,QA Wilson 95% confidence interval reported as 91.7–99.7% for 98.4% accuracy,0,1
+C090,variance,Full-day compilation latency range 65–72 ms over five runs,0,1

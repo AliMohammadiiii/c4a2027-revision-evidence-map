@@ -1,0 +1,27 @@
+public_id,check_type,classified_by
+C005,write_fidelity,AI (lead model) from verification evidence; post hoc
+C008,write_fidelity,AI (lead model) from verification evidence; post hoc
+C018,write_fidelity,AI (lead model) from verification evidence; post hoc
+C031,write_fidelity,AI (lead model) from verification evidence; post hoc
+C043,write_fidelity,AI (lead model) from verification evidence; post hoc
+C067,write_fidelity,AI (lead model) from verification evidence; post hoc
+C073,write_fidelity,AI (lead model) from verification evidence; post hoc
+C084,write_fidelity,AI (lead model) from verification evidence; post hoc
+C090,write_fidelity,AI (lead model) from verification evidence; post hoc
+C106,write_fidelity,AI (lead model) from verification evidence; post hoc
+C113,write_fidelity,AI (lead model) from verification evidence; post hoc
+C134,write_fidelity,AI (lead model) from verification evidence; post hoc
+C141,write_fidelity,AI (lead model) from verification evidence; post hoc
+C002,edit_correctness,AI (lead model) from verification evidence; post hoc
+C036,edit_correctness,AI (lead model) from verification evidence; post hoc
+C040,edit_correctness,AI (lead model) from verification evidence; post hoc
+C080,edit_correctness,AI (lead model) from verification evidence; post hoc
+C122,edit_correctness,AI (lead model) from verification evidence; post hoc
+C124,edit_correctness,AI (lead model) from verification evidence; post hoc
+C145,edit_correctness,AI (lead model) from verification evidence; post hoc
+C147,edit_correctness,AI (lead model) from verification evidence; post hoc
+C007,conflict_or_link,AI (lead model) from verification evidence; post hoc
+C044,conflict_or_link,AI (lead model) from verification evidence; post hoc
+C049,conflict_or_link,AI (lead model) from verification evidence; post hoc
+C101,end_state_vs_gold,AI (lead model) from verification evidence; post hoc
+C069,descriptive_profile,AI (lead model) from verification evidence; post hoc
